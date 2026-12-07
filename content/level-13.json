@@ -1,0 +1,1572 @@
+{
+ "level": 13,
+ "cefr": "C1",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Persuasion and Debate",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Building an argument",
+     "goal": "I can build a structured, persuasive argument.",
+     "explanation": "A strong argument is built from a clear premise, supporting points and signposting that helps the audience follow: My first point concerns..., Building on that,... Finally... Avoid logical fallacies such as attacking the person instead of the idea. State your assertion, support it and anticipate rebuttals.",
+     "vocabulary": [
+      {
+       "word": "premise",
+       "meaning": "statement an argument is based on",
+       "example": "The premise is flawed.",
+       "id": "premis"
+      },
+      {
+       "word": "assertion",
+       "meaning": "a confident statement",
+       "example": "That is a bold assertion.",
+       "id": "pernyataan tegas"
+      },
+      {
+       "word": "rebuttal",
+       "meaning": "answer to an argument",
+       "example": "She prepared a rebuttal.",
+       "id": "sanggahan"
+      },
+      {
+       "word": "valid",
+       "meaning": "logically sound",
+       "example": "That is a valid point.",
+       "id": "sahih"
+      },
+      {
+       "word": "fallacy",
+       "meaning": "false or flawed reasoning",
+       "example": "It is a common fallacy.",
+       "id": "kekeliruan logika"
+      },
+      {
+       "word": "persuade",
+       "meaning": "to convince",
+       "example": "He tried to persuade the jury.",
+       "id": "membujuk"
+      }
+     ],
+     "grammar": {
+      "point": "cohesive devices and signposting",
+      "rule": "Signposting: First/My first point concerns..., Building on that..., Turning to..., In contrast..., Finally... Cohesive devices: furthermore, consequently, nevertheless, by contrast. Logical structure: premise → evidence → conclusion.",
+      "examples": [
+       "My first point concerns cost; turning to safety, the evidence is clear.",
+       "Building on that, the proposal is also fair."
+      ],
+      "exercises": [
+       {
+        "q": "My ___ point concerns cost.",
+        "options": [
+         "firstly of",
+         "one to",
+         "first",
+         "start"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "___ on that, the proposal is also fair.",
+        "options": [
+         "Built",
+         "Build",
+         "To build",
+         "Building"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "___ to the question of safety, the evidence is clear.",
+        "options": [
+         "Turning",
+         "Turned",
+         "Turn",
+         "To turned"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Debater",
+        "t": "Ladies and gentlemen, my first point concerns cost. The premise of the opposition is that the policy is unaffordable, but the evidence shows otherwise."
+       },
+       {
+        "s": "Debater",
+        "t": "Building on that, the proposal is also fair. Turning to safety, the data are clear. In short, the policy is valid, affordable and just."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the debater's first point concern?",
+        "options": [
+         "Safety",
+         "Cost",
+         "Fairness",
+         "History"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "How does she describe the policy?",
+        "options": [
+         "Valid, affordable and just",
+         "Unfair",
+         "Dangerous",
+         "Expensive"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Deliver a two-minute argument on a topic of your choice. Use clear signposting.",
+      "model_answer": "My first point concerns cost: the policy would save money in the long term. Building on that, it would also improve health. Turning to the opposition's claim, their premise is flawed because it ignores the evidence. In short, the case is strong.",
+      "useful_phrases": [
+       "My first point concerns...",
+       "Building on that...",
+       "Turning to...",
+       "In short..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Rhetorical techniques",
+     "goal": "I can recognize and use rhetorical devices.",
+     "explanation": "Rhetorical techniques make speech memorable. Parallelism repeats a structure (We shall work, we shall learn, we shall win). A rhetorical question invites reflection (Can we afford to wait?). Contrast, repetition and anecdote help you appeal to logic, emotion and credibility. Choose the right tone for your audience.",
+     "vocabulary": [
+      {
+       "word": "rhetoric",
+       "meaning": "art of persuasive speech",
+       "example": "His rhetoric moved the crowd.",
+       "id": "retorika"
+      },
+      {
+       "word": "appeal",
+       "meaning": "a way of persuading",
+       "example": "An appeal to emotion.",
+       "id": "daya tarik"
+      },
+      {
+       "word": "anecdote",
+       "meaning": "short personal story",
+       "example": "He told an anecdote.",
+       "id": "anekdot"
+      },
+      {
+       "word": "repetition",
+       "meaning": "saying again",
+       "example": "Repetition adds emphasis.",
+       "id": "pengulangan"
+      },
+      {
+       "word": "contrast",
+       "meaning": "showing difference",
+       "example": "Use contrast for impact.",
+       "id": "kontras"
+      },
+      {
+       "word": "tone",
+       "meaning": "attitude shown in speech",
+       "example": "The tone was serious.",
+       "id": "nada"
+      }
+     ],
+     "grammar": {
+      "point": "parallelism, rhetorical questions, emphasis",
+      "rule": "Parallelism: same structure repeated: We came, we saw, we conquered. Rhetorical question: Can we afford to wait? Triple structure: tricolon. Contrast: not X, but Y. Emphasis: Never have we...; It is time to...",
+      "examples": [
+       "We shall learn, we shall adapt, and we shall lead.",
+       "Can we really afford to wait?"
+      ],
+      "exercises": [
+       {
+        "q": "We shall work, we shall learn, we shall ___.",
+        "options": [
+         "win",
+         "winning",
+         "won",
+         "to win"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ we really afford to wait?",
+        "options": [
+         "Do",
+         "Are",
+         "Can",
+         "Have"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Not words, ___ actions, will change the world.",
+        "options": [
+         "but",
+         "and",
+         "or",
+         "so"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Analyst",
+        "t": "Listen to how the speaker builds momentum. 'We shall learn, we shall adapt, and we shall lead.' That is parallelism."
+       },
+       {
+        "s": "Analyst",
+        "t": "Then comes the rhetorical question: 'Can we really afford to wait?' And finally a contrast: not words, but actions. She combines logos, pathos and ethos to appeal to the audience."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the first technique?",
+        "options": [
+         "A question",
+         "An anecdote",
+         "Silence",
+         "Parallelism"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What is the contrast?",
+        "options": [
+         "Past and future",
+         "Not words but actions",
+         "Rich and poor",
+         "Young and old"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Use three rhetorical techniques in a short speech (parallelism, a rhetorical question and a contrast).",
+      "model_answer": "We must listen, we must learn, and we must act. Can we afford to ignore the warnings? Not tomorrow, but today, is the time to change.",
+      "useful_phrases": [
+       "We must..., we must..., and we must...",
+       "Can we afford to...?",
+       "Not..., but...",
+       "It is time to..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Responding to counterarguments",
+     "goal": "I can anticipate and answer counterarguments.",
+     "explanation": "In a debate, you must respond to counterarguments using concession and refutation: I concede that costs are high; nevertheless, the benefits outweigh them. That argument might hold if ..., but it overlooks... Weigh the points fairly and undermine the weakest link in your opponent's reasoning.",
+     "vocabulary": [
+      {
+       "word": "counterargument",
+       "meaning": "argument against",
+       "example": "She raised a strong counterargument.",
+       "id": "argumen balasan"
+      },
+      {
+       "word": "concede",
+       "meaning": "to admit",
+       "example": "I concede that point.",
+       "id": "mengakui"
+      },
+      {
+       "word": "undermine",
+       "meaning": "to weaken",
+       "example": "The data undermine his claim.",
+       "id": "melemahkan"
+      },
+      {
+       "word": "refute",
+       "meaning": "to prove wrong",
+       "example": "I will refute that claim.",
+       "id": "menyanggah"
+      },
+      {
+       "word": "weigh",
+       "meaning": "to compare carefully",
+       "example": "We must weigh the options.",
+       "id": "menimbang"
+      },
+      {
+       "word": "outweigh",
+       "meaning": "to be more important than",
+       "example": "The benefits outweigh the costs.",
+       "id": "melebihi"
+      }
+     ],
+     "grammar": {
+      "point": "concession and refutation structures",
+      "rule": "Concession + refutation: I concede that X; nevertheless, Y. That would be true if..., but it overlooks... While it is true that..., it does not follow that... Weighing: The benefits outweigh the costs.",
+      "examples": [
+       "I concede that costs are high; nevertheless, the benefits outweigh them.",
+       "While it is true that jobs may be lost, it does not follow that the policy should be rejected."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ that costs are high; nevertheless, the benefits outweigh them.",
+        "options": [
+         "reject",
+         "concede",
+         "suggest to",
+         "wonder"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "While it is true that jobs may be lost, it ___ not follow that we should reject it.",
+        "options": [
+         "do",
+         "is",
+         "has",
+         "does"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "The benefits ___ the costs.",
+        "options": [
+         "outweigh",
+         "overweigh",
+         "weigh",
+         "exceed to"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Opponent",
+        "t": "Your plan will cost a fortune and destroy jobs."
+       },
+       {
+        "s": "Speaker",
+        "t": "I concede that costs are high in the short term; nevertheless, the long-term benefits outweigh them. While it is true that some jobs may disappear, it does not follow that the policy should be rejected."
+       },
+       {
+        "s": "Speaker",
+        "t": "Your argument would hold if there were no new jobs created, but it overlooks the sectors that will grow."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the speaker concede?",
+        "options": [
+         "The plan fails",
+         "Jobs won't change",
+         "Short-term costs are high",
+         "The opponent is right"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What does the speaker say the opponent overlooks?",
+        "options": [
+         "Growing sectors",
+         "The price",
+         "The law",
+         "The people"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Respond to a challenge in a debate. Concede one point, then refute the main claim.",
+      "model_answer": "I concede that the policy has costs; nevertheless, the benefits outweigh them. While it's true that it may slow growth in the short term, it does not follow that it should be rejected. Your argument overlooks the long-term gains.",
+      "useful_phrases": [
+       "I concede that...; nevertheless...",
+       "While it is true that..., it does not follow that...",
+       "Your argument overlooks...",
+       "The benefits outweigh..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Chairing a discussion",
+     "goal": "I can lead and moderate a group discussion.",
+     "explanation": "A moderator guides a discussion by interrupting politely, redirecting and summarizing: If I could just step in here..., Let me bring in..., To summarize the main points so far... Use phrases to rephrase unclear points and to seek consensus, while keeping control of the floor.",
+     "vocabulary": [
+      {
+       "word": "moderate",
+       "meaning": "to lead a discussion fairly",
+       "example": "She moderated the debate.",
+       "id": "memoderasi"
+      },
+      {
+       "word": "floor",
+       "meaning": "the right to speak",
+       "example": "He has the floor.",
+       "id": "giliran bicara"
+      },
+      {
+       "word": "summarize",
+       "meaning": "to give the main points",
+       "example": "Let me summarize.",
+       "id": "merangkum"
+      },
+      {
+       "word": "rephrase",
+       "meaning": "to say again in different words",
+       "example": "Could you rephrase that?",
+       "id": "mengungkapkan ulang"
+      },
+      {
+       "word": "redirect",
+       "meaning": "to change the direction",
+       "example": "Let me redirect the question.",
+       "id": "mengarahkan ulang"
+      },
+      {
+       "word": "consensus",
+       "meaning": "general agreement",
+       "example": "We reached a consensus.",
+       "id": "konsensus"
+      }
+     ],
+     "grammar": {
+      "point": "interrupting, redirecting and summarizing language",
+      "rule": "Polite interruption: If I could just step in here...; May I interject? Redirecting: That's a fair point, but let's return to...; Let me bring in... Summarizing: To summarize, so far...; It seems we agree on... Seeking consensus: Can we agree that...?",
+      "examples": [
+       "If I could just step in here, I'd like to bring in another voice.",
+       "To summarize, we agree on the goal but not on the method."
+      ],
+      "exercises": [
+       {
+        "q": "If I could just ___ in here, I'd like to ask Ana.",
+        "options": [
+         "walk",
+         "come",
+         "step",
+         "go"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "To ___, we agree on the goal but not the method.",
+        "options": [
+         "summarize",
+         "summary",
+         "summarized",
+         "summarizing"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Can we ___ that the plan needs more funding?",
+        "options": [
+         "agree",
+         "argue",
+         "accept to",
+         "think"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Moderator",
+        "t": "Thank you both. If I could just step in here, I'd like to bring in Ana, who has not yet spoken."
+       },
+       {
+        "s": "Ana",
+        "t": "I think we're missing a point: the cost of doing nothing."
+       },
+       {
+        "s": "Moderator",
+        "t": "That's a fair point. To summarize, so far we agree on the goal but not on the method. Can we agree that the plan needs more funding?"
+       }
+      ],
+      "questions": [
+       {
+        "q": "Why does the moderator interrupt?",
+        "options": [
+         "To end the debate",
+         "To bring in Ana",
+         "To argue",
+         "To change topic"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What do the speakers agree on?",
+        "options": [
+         "The method",
+         "The cost",
+         "The date",
+         "The goal"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Moderate a short panel discussion: introduce, interrupt politely, redirect and summarize.",
+      "model_answer": "Welcome, everyone. Today's topic is remote work. If I could just step in here, I'd like to bring in Rani. That's a fair point; let's return to the main question. To summarize, we agree on flexibility but not on productivity. Can we agree that more research is needed?",
+      "useful_phrases": [
+       "Welcome, everyone...",
+       "If I could just step in...",
+       "Let me bring in...",
+       "To summarize..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Economics and Trade",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "How economies work",
+     "goal": "I can explain basic economic concepts.",
+     "explanation": "Economic English uses abstract noun phrases and nominalization to explain complex processes: A rise in demand leads to an increase in prices. Persistent inflation erodes the purchasing power of households. Use words like supply, demand, GDP and recession accurately and precisely.",
+     "vocabulary": [
+      {
+       "word": "supply",
+       "meaning": "amount available",
+       "example": "Supply cannot meet demand.",
+       "id": "penawaran"
+      },
+      {
+       "word": "demand",
+       "meaning": "amount wanted",
+       "example": "Demand for housing is rising.",
+       "id": "permintaan"
+      },
+      {
+       "word": "GDP",
+       "meaning": "total value of goods and services in a country",
+       "example": "GDP grew by 3%.",
+       "id": "PDB"
+      },
+      {
+       "word": "recession",
+       "meaning": "period of economic decline",
+       "example": "The economy entered a recession.",
+       "id": "resesi"
+      },
+      {
+       "word": "inflation",
+       "meaning": "general rise in prices",
+       "example": "Inflation reduces savings.",
+       "id": "inflasi"
+      },
+      {
+       "word": "fiscal",
+       "meaning": "related to government money",
+       "example": "Fiscal policy was tightened.",
+       "id": "fiskal"
+      }
+     ],
+     "grammar": {
+      "point": "nominalization and abstract noun phrases",
+      "rule": "Nominalization: prices rise → the rise in prices; people spend less → a decline in consumer spending. Cause-effect: lead to, result in, give rise to, be driven by, be attributable to. Abstract subject: Persistent inflation erodes purchasing power.",
+      "examples": [
+       "A rise in demand leads to an increase in prices.",
+       "Persistent inflation erodes the purchasing power of households."
+      ],
+      "exercises": [
+       {
+        "q": "A rise in demand ___ an increase in prices.",
+        "options": [
+         "leads",
+         "lead of",
+         "is leading from",
+         "leads to"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "The fall in output was ___ to a shortage of labor.",
+        "options": [
+         "attributable",
+         "attribute",
+         "attributing",
+         "attributed of"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Persistent inflation ___ purchasing power.",
+        "options": [
+         "erodes",
+         "erode",
+         "eroding",
+         "to erode"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lecturer",
+        "t": "Today's topic is inflation. A sustained rise in demand, combined with limited supply, leads to an increase in prices."
+       },
+       {
+        "s": "Lecturer",
+        "t": "Persistent inflation erodes the purchasing power of households, especially those on fixed incomes. Central banks respond with fiscal and monetary measures, though these may result in a slowdown in GDP growth."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does inflation erode?",
+        "options": [
+         "Exports",
+         "Purchasing power",
+         "Tax",
+         "Supply"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Who is hit hardest?",
+        "options": [
+         "Banks",
+         "Governments",
+         "Households on fixed incomes",
+         "Exporters"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain how inflation affects households. Use nominalizations and abstract noun phrases.",
+      "model_answer": "A sustained rise in prices reduces households' purchasing power. A decline in real income leads to a fall in savings, and an increase in interest rates may result in a slowdown in spending. Fixed-income households are affected most.",
+      "useful_phrases": [
+       "A rise/fall in... leads to...",
+       "... erodes...",
+       "... results in...",
+       "... is attributable to..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Global trade",
+     "goal": "I can discuss trade and its effects.",
+     "explanation": "Trade reports commonly use passive and impersonal structures: Tariffs are imposed on imported steel. It is argued that quotas protect domestic industries. The trade deficit is expected to narrow. Words like export, supply chain and free trade are central in global economic debates.",
+     "vocabulary": [
+      {
+       "word": "tariff",
+       "meaning": "tax on imports",
+       "example": "Tariffs raised prices.",
+       "id": "tarif"
+      },
+      {
+       "word": "export",
+       "meaning": "to sell abroad",
+       "example": "The country exports coffee.",
+       "id": "ekspor"
+      },
+      {
+       "word": "supply chain",
+       "meaning": "network that makes and delivers goods",
+       "example": "The supply chain was disrupted.",
+       "id": "rantai pasok"
+      },
+      {
+       "word": "quota",
+       "meaning": "limit on quantity",
+       "example": "A quota limits imports.",
+       "id": "kuota"
+      },
+      {
+       "word": "trade deficit",
+       "meaning": "imports exceed exports",
+       "example": "The trade deficit widened.",
+       "id": "defisit perdagangan"
+      },
+      {
+       "word": "free trade",
+       "meaning": "trade without barriers",
+       "example": "Free trade increases competition.",
+       "id": "perdagangan bebas"
+      }
+     ],
+     "grammar": {
+      "point": "passive and impersonal structures",
+      "rule": "Passive: Tariffs are imposed on steel. Impersonal: It is argued that...; It is widely believed that... Subject + is expected/said to + infinitive: The deficit is expected to narrow. Passive perfect: has been reduced; had been imposed.",
+      "examples": [
+       "Tariffs have been imposed on imported steel.",
+       "The trade deficit is expected to narrow next year."
+      ],
+      "exercises": [
+       {
+        "q": "Tariffs ___ imposed on steel last year.",
+        "options": [
+         "were",
+         "was",
+         "did",
+         "has"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "It is ___ that quotas protect domestic industries.",
+        "options": [
+         "argued",
+         "arguing",
+         "argue",
+         "to argue"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The deficit is expected ___ next year.",
+        "options": [
+         "narrowing",
+         "narrow",
+         "to narrow",
+         "narrowed"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Reporter",
+        "t": "Tariffs have been imposed on imported steel, and quotas are expected to be introduced next month."
+       },
+       {
+        "s": "Reporter",
+        "t": "It is argued that these measures protect domestic industries, but it is widely believed that consumers will pay more. The trade deficit is expected to narrow, though supply chains may be disrupted."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What has been imposed?",
+        "options": [
+         "A tax on exports",
+         "Tariffs on steel",
+         "A quota on rice",
+         "A ban on cars"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What do critics believe?",
+        "options": [
+         "Industries will close",
+         "Supply chains will improve",
+         "Exports will fall to zero",
+         "Consumers will pay more"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Evaluate a trade policy. Use passive and impersonal structures.",
+      "model_answer": "Tariffs have been imposed on imported goods. It is argued that they protect local industry, but it is widely believed that prices will rise for consumers. The trade deficit is expected to narrow, though supply chains may be affected.",
+      "useful_phrases": [
+       "... have been imposed on...",
+       "It is argued/believed that...",
+       "... is expected to...",
+       "... may be disrupted."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Markets and risk",
+     "goal": "I can discuss financial markets.",
+     "explanation": "When you explain market movements, use modals to speculate and the future perfect to describe what will be complete: Investors may have sold shares in response to rate rises. By next quarter, prices will have stabilized. Words like volatility, bonds and liquidity are common in market commentary.",
+     "vocabulary": [
+      {
+       "word": "volatility",
+       "meaning": "tendency to change quickly",
+       "example": "Market volatility worries investors.",
+       "id": "volatilitas"
+      },
+      {
+       "word": "bull market",
+       "meaning": "market where prices rise",
+       "example": "A bull market lifted shares.",
+       "id": "pasar bullish"
+      },
+      {
+       "word": "stock",
+       "meaning": "a share in a company",
+       "example": "He owns stock in a bank.",
+       "id": "saham"
+      },
+      {
+       "word": "bond",
+       "meaning": "a loan to a government or company",
+       "example": "Bonds are less risky.",
+       "id": "obligasi"
+      },
+      {
+       "word": "hedge",
+       "meaning": "to protect against loss",
+       "example": "They hedge against inflation.",
+       "id": "lindung nilai"
+      },
+      {
+       "word": "liquidity",
+       "meaning": "ease of converting assets to cash",
+       "example": "Liquidity dried up.",
+       "id": "likuiditas"
+      }
+     ],
+     "grammar": {
+      "point": "speculation with modals; future perfect",
+      "rule": "Speculation about present/past: may/might/could (have), must have, can't have. Future perfect: will have + past participle: By next quarter, prices will have stabilized. Hedging: appear to, seem to, be likely to.",
+      "examples": [
+       "Investors may have sold shares in response to rate rises.",
+       "By next quarter, prices will have stabilized."
+      ],
+      "exercises": [
+       {
+        "q": "Investors ___ have sold shares after the rate rise.",
+        "options": [
+         "do",
+         "may",
+         "are",
+         "will to"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "By next quarter, prices ___ stabilized.",
+        "options": [
+         "will",
+         "are",
+         "will have",
+         "did"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "The market ___ be likely to recover.",
+        "options": [
+         "wants",
+         "does",
+         "has",
+         "appears to"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Analyst",
+        "t": "Shares fell sharply today. Investors may have sold stocks in response to the rate rise, and volatility is likely to stay high."
+       },
+       {
+        "s": "Analyst",
+        "t": "Bonds, by contrast, attracted buyers seeking safety. By next quarter, if inflation eases, prices will have stabilized, and liquidity should improve."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Why did shares fall?",
+        "options": [
+         "Investors may have sold after the rate rise",
+         "A war started",
+         "Banks closed",
+         "Taxes fell"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What attracted buyers?",
+        "options": [
+         "Bonds",
+         "Shares",
+         "Property",
+         "Gold only"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain a market movement you have read about. Use speculation modals and the future perfect.",
+      "model_answer": "Shares fell today. Investors may have sold stocks because of rising interest rates. Volatility is likely to continue, but by the end of the year prices will have stabilized if inflation eases.",
+      "useful_phrases": [
+       "may/might have...",
+       "Volatility is...",
+       "By ..., ... will have...",
+       "Investors seem to..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Work and the economy",
+     "goal": "I can discuss labor and economic change.",
+     "explanation": "When you discuss the relationship between the economy and work, use complex noun phrases and contrast structures: Rising wages, driven by labor shortages, may boost spending, whereas outsourcing, often seen as a threat, can reduce local jobs. Words like unemployment, productivity and union carry precise meanings.",
+     "vocabulary": [
+      {
+       "word": "unemployment",
+       "meaning": "not having a job",
+       "example": "Unemployment fell to 4%.",
+       "id": "pengangguran"
+      },
+      {
+       "word": "wage",
+       "meaning": "money paid for work",
+       "example": "Wages have not kept pace with prices.",
+       "id": "upah"
+      },
+      {
+       "word": "productivity",
+       "meaning": "output per worker",
+       "example": "Productivity has risen.",
+       "id": "produktivitas"
+      },
+      {
+       "word": "labor market",
+       "meaning": "supply and demand for workers",
+       "example": "The labor market is tight.",
+       "id": "pasar tenaga kerja"
+      },
+      {
+       "word": "outsourcing",
+       "meaning": "using outside companies for work",
+       "example": "Outsourcing reduced costs.",
+       "id": "alih daya"
+      },
+      {
+       "word": "union",
+       "meaning": "organization of workers",
+       "example": "The union negotiated higher pay.",
+       "id": "serikat pekerja"
+      }
+     ],
+     "grammar": {
+      "point": "complex noun phrases; contrast structures",
+      "rule": "Complex noun phrases: Rising wages, driven by labor shortages, ... Contrast: whereas, while, in contrast, by comparison; despite/in spite of + noun phrase. Participle phrases add information: Seen as a threat, outsourcing...",
+      "examples": [
+       "Rising wages, driven by labor shortages, may boost spending.",
+       "Whereas outsourcing reduces costs, it can also reduce local jobs."
+      ],
+      "exercises": [
+       {
+        "q": "Rising wages, ___ by labor shortages, may boost spending.",
+        "options": [
+         "driving",
+         "driven",
+         "drive",
+         "to drive"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "___ outsourcing cuts costs, it may reduce local jobs.",
+        "options": [
+         "Whereas",
+         "Despite",
+         "Because of",
+         "So that"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ strong productivity, wages have stagnated.",
+        "options": [
+         "Despite",
+         "Although",
+         "Whereas to",
+         "In spite"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Economist",
+        "t": "Rising wages, driven by labor shortages, may boost consumer spending. Whereas outsourcing reduces costs for firms, it can also reduce local employment."
+       },
+       {
+        "s": "Economist",
+        "t": "Despite strong productivity, wages have not kept pace with prices, and unions argue that workers have not shared in the gains. The labor market is changing faster than policy."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What has not kept pace with prices?",
+        "options": [
+         "Productivity",
+         "Profits",
+         "Taxes",
+         "Wages"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What do unions argue?",
+        "options": [
+         "Wages are too high",
+         "Outsourcing is good",
+         "Workers haven't shared the gains",
+         "Productivity has fallen"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Discuss how the economy shapes jobs. Use complex noun phrases and a contrast structure.",
+      "model_answer": "Automation, driven by falling technology costs, is changing the labor market. Whereas some jobs are disappearing, new roles in data and care are growing. Despite rising productivity, wages have stagnated in many sectors.",
+      "useful_phrases": [
+       "..., driven by..., ...",
+       "Whereas...",
+       "Despite...",
+       "The labor market..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Health Systems and Medicine",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Healthcare systems",
+     "goal": "I can compare healthcare systems.",
+     "explanation": "To compare health systems in extended speech, use structures that go beyond simple comparatives: The more a system invests in primary care, the lower its hospital costs tend to be. Country A offers universal coverage, whereas Country B relies on private insurance. Words like waiting list, affordability and public sector are used in policy discussions.",
+     "vocabulary": [
+      {
+       "word": "universal coverage",
+       "meaning": "healthcare for everyone",
+       "example": "Universal coverage reduces inequality.",
+       "id": "cakupan universal"
+      },
+      {
+       "word": "insurance",
+       "meaning": "payment plan for medical costs",
+       "example": "Private insurance is expensive.",
+       "id": "asuransi"
+      },
+      {
+       "word": "waiting list",
+       "meaning": "queue for treatment",
+       "example": "The waiting list is long.",
+       "id": "daftar tunggu"
+      },
+      {
+       "word": "primary care",
+       "meaning": "first level of medical care",
+       "example": "Primary care is cheaper.",
+       "id": "layanan primer"
+      },
+      {
+       "word": "public sector",
+       "meaning": "services run by the government",
+       "example": "The public sector employs many doctors.",
+       "id": "sektor publik"
+      },
+      {
+       "word": "affordability",
+       "meaning": "cost that people can pay",
+       "example": "Affordability is a key issue.",
+       "id": "keterjangkauan"
+      }
+     ],
+     "grammar": {
+      "point": "comparative structures for extended comparison",
+      "rule": "Double comparatives: The more..., the less/more...: The more a system invests in primary care, the lower hospital costs tend to be. Contrast: whereas, by comparison, on the other hand. Superlatives with modifiers: by far the most, nowhere near as... as.",
+      "examples": [
+       "The more a system invests in primary care, the lower hospital costs tend to be.",
+       "Country A offers universal coverage, whereas Country B relies on insurance."
+      ],
+      "exercises": [
+       {
+        "q": "The ___ a system invests in primary care, the lower hospital costs are.",
+        "options": [
+         "more",
+         "most",
+         "much",
+         "as"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Country A has universal coverage, ___ Country B relies on insurance.",
+        "options": [
+         "whereas",
+         "because",
+         "unless",
+         "so that"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "It is nowhere near ___ expensive as private care.",
+        "options": [
+         "so as",
+         "more",
+         "as",
+         "than"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Analyst",
+        "t": "Compare two systems. Country A offers universal coverage funded by taxes, whereas Country B relies mainly on private insurance."
+       },
+       {
+        "s": "Analyst",
+        "t": "The more a system invests in primary care, the lower hospital costs tend to be. Yet waiting lists are far longer in A, while affordability is a bigger problem in B."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What funds Country A's system?",
+        "options": [
+         "Private insurance",
+         "Taxes",
+         "Donations",
+         "Tourism"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What is a bigger problem in B?",
+        "options": [
+         "Waiting lists",
+         "Staff",
+         "Hospitals",
+         "Affordability"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Compare two healthcare systems. Use a double comparative and a contrast structure.",
+      "model_answer": "In Country A, universal coverage means everyone can see a doctor, whereas in Country B people rely on private insurance. The more a country invests in primary care, the lower its hospital costs. However, waiting lists in A are far longer.",
+      "useful_phrases": [
+       "The more..., the...",
+       "..., whereas...",
+       "However...",
+       "By comparison..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Medical advances",
+     "goal": "I can discuss new medical technology.",
+     "explanation": "The passive is essential for describing medical processes and discoveries: A new vaccine was developed and tested in three phases. The drug is administered twice a day. Results were announced last week. Words like trial, breakthrough, diagnosis and side effect are central.",
+     "vocabulary": [
+      {
+       "word": "trial",
+       "meaning": "test of a treatment",
+       "example": "The trial lasted two years.",
+       "id": "uji coba"
+      },
+      {
+       "word": "vaccine",
+       "meaning": "protection against disease",
+       "example": "A new vaccine was approved.",
+       "id": "vaksin"
+      },
+      {
+       "word": "therapy",
+       "meaning": "treatment",
+       "example": "The therapy showed promise.",
+       "id": "terapi"
+      },
+      {
+       "word": "breakthrough",
+       "meaning": "major discovery",
+       "example": "It was a breakthrough.",
+       "id": "terobosan"
+      },
+      {
+       "word": "diagnosis",
+       "meaning": "identifying an illness",
+       "example": "Early diagnosis saves lives.",
+       "id": "diagnosis"
+      },
+      {
+       "word": "side effect",
+       "meaning": "unwanted effect of a drug",
+       "example": "The side effects were mild.",
+       "id": "efek samping"
+      }
+     ],
+     "grammar": {
+      "point": "passive for processes and discoveries",
+      "rule": "Passive for processes: The vaccine was developed and tested. Passive with modals: Patients must be monitored. Reporting: The drug is reported to have fewer side effects. Perfect passive: Results have been published. Agent often omitted.",
+      "examples": [
+       "A new vaccine was developed and tested in three phases.",
+       "Patients must be monitored for side effects."
+      ],
+      "exercises": [
+       {
+        "q": "A new vaccine ___ developed and tested.",
+        "options": [
+         "was",
+         "did",
+         "has",
+         "is been"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Patients ___ be monitored for side effects.",
+        "options": [
+         "do",
+         "are",
+         "has to",
+         "must"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Results have ___ published.",
+        "options": [
+         "be",
+         "been",
+         "being",
+         "was"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Today's guest explains a breakthrough. A new therapy was developed over ten years and tested in three trial phases."
+       },
+       {
+        "s": "Scientist",
+        "t": "The drug is administered twice a day, and patients are monitored closely. Side effects are reported to be mild, and results have been published in a peer-reviewed journal."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How long was the therapy developed?",
+        "options": [
+         "Ten years",
+         "Two years",
+         "One year",
+         "Five months"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How are side effects described?",
+        "options": [
+         "Severe",
+         "Absent",
+         "Mild",
+         "Unknown"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain a medical advance you know about. Use passive structures.",
+      "model_answer": "A new vaccine was developed and tested in three phases. It is administered in two doses, and patients are monitored afterwards. Side effects are reported to be mild, and the results have been published.",
+      "useful_phrases": [
+       "... was developed/tested...",
+       "... is administered...",
+       "... have been published.",
+       "Patients are monitored."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Public health",
+     "goal": "I can discuss public health challenges.",
+     "explanation": "Public health relies on prevention and awareness. Advanced conditionals and reporting structures let us discuss risk: Had screening been introduced earlier, the outbreak might have been contained. It is estimated that thousands could be protected if immunity were increased. Words like epidemic, outbreak and screening are used in briefings.",
+     "vocabulary": [
+      {
+       "word": "epidemic",
+       "meaning": "widespread disease in a community",
+       "example": "The epidemic spread quickly.",
+       "id": "epidemi"
+      },
+      {
+       "word": "prevention",
+       "meaning": "stopping something before it happens",
+       "example": "Prevention is better than cure.",
+       "id": "pencegahan"
+      },
+      {
+       "word": "screening",
+       "meaning": "testing for disease",
+       "example": "Screening can detect cancer early.",
+       "id": "skrining"
+      },
+      {
+       "word": "outbreak",
+       "meaning": "sudden spread of disease",
+       "example": "An outbreak was reported.",
+       "id": "wabah"
+      },
+      {
+       "word": "immunity",
+       "meaning": "protection against disease",
+       "example": "Herd immunity protects others.",
+       "id": "kekebalan"
+      },
+      {
+       "word": "awareness",
+       "meaning": "knowledge",
+       "example": "Public awareness is crucial.",
+       "id": "kesadaran"
+      }
+     ],
+     "grammar": {
+      "point": "advanced conditionals; reporting structures",
+      "rule": "Advanced conditionals: Had screening been introduced earlier, the outbreak might have been contained. If immunity were increased, thousands could be protected. Reporting: It is estimated/reported that...; X is estimated to...",
+      "examples": [
+       "Had screening been introduced earlier, the outbreak might have been contained.",
+       "It is estimated that thousands could be protected."
+      ],
+      "exercises": [
+       {
+        "q": "___ screening been introduced earlier, the outbreak might have been contained.",
+        "options": [
+         "Had",
+         "If had",
+         "Were",
+         "Should"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "It is ___ that thousands could be protected.",
+        "options": [
+         "estimating",
+         "estimate",
+         "to estimate",
+         "estimated"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "If immunity ___ increased, thousands could be protected.",
+        "options": [
+         "was",
+         "were",
+         "is",
+         "had"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Official",
+        "t": "In this briefing, I'll outline the situation. It is estimated that two hundred cases have been reported, and the outbreak is believed to have started in March."
+       },
+       {
+        "s": "Official",
+        "t": "Had screening been introduced earlier, the spread might have been contained. If immunity were increased through vaccination, thousands could be protected, so public awareness is essential."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When did the outbreak start?",
+        "options": [
+         "In May",
+         "Last year",
+         "In March",
+         "In January"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What is essential?",
+        "options": [
+         "Public awareness",
+         "More schools",
+         "More cars",
+         "Less testing"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Recommend a public health measure and justify it. Use an advanced conditional and a reporting structure.",
+      "model_answer": "I recommend a national vaccination program. It is estimated that thousands of cases could be prevented every year. Had the program been introduced earlier, the outbreak might have been contained. Public awareness campaigns should accompany it.",
+      "useful_phrases": [
+       "I recommend...",
+       "It is estimated that...",
+       "Had ... been..., ... might have...",
+       "If ... were..., ... could..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Ethics in medicine",
+     "goal": "I can discuss ethical dilemmas in healthcare.",
+     "explanation": "In formal ethical discussions, obligation is expressed with modals and passive forms: Patients must be informed of all risks. Doctors are obliged to maintain confidentiality. Words like consent, dilemma, autonomy and allocation help you build a balanced argument on difficult cases.",
+     "vocabulary": [
+      {
+       "word": "consent",
+       "meaning": "permission",
+       "example": "Informed consent is required.",
+       "id": "persetujuan"
+      },
+      {
+       "word": "confidentiality",
+       "meaning": "keeping information private",
+       "example": "Confidentiality is a duty.",
+       "id": "kerahasiaan"
+      },
+      {
+       "word": "dilemma",
+       "meaning": "difficult choice",
+       "example": "It is a moral dilemma.",
+       "id": "dilema"
+      },
+      {
+       "word": "autonomy",
+       "meaning": "right to decide for oneself",
+       "example": "Respect patient autonomy.",
+       "id": "otonomi"
+      },
+      {
+       "word": "palliative",
+       "meaning": "care that relieves pain",
+       "example": "He received palliative care.",
+       "id": "paliatif"
+      },
+      {
+       "word": "allocation",
+       "meaning": "fair distribution",
+       "example": "Allocation of resources is difficult.",
+       "id": "alokasi"
+      }
+     ],
+     "grammar": {
+      "point": "modals of obligation in formal discussion",
+      "rule": "Obligation in formal discussion: must, be obliged to, be required to, have a duty to, ought to. Passive: Patients must be informed. Exceptions: unless, except where, provided that. Balancing: On the one hand... on the other...",
+      "examples": [
+       "Patients must be informed of all risks.",
+       "Doctors are obliged to maintain confidentiality unless there is a serious risk."
+      ],
+      "exercises": [
+       {
+        "q": "Patients ___ be informed of all risks.",
+        "options": [
+         "must",
+         "do",
+         "are",
+         "to"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Doctors are ___ to maintain confidentiality.",
+        "options": [
+         "oblige",
+         "obligated for",
+         "obliged",
+         "obliging"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Confidentiality may be broken only ___ there is a serious risk.",
+        "options": [
+         "where",
+         "what",
+         "while to",
+         "unless"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Chair",
+        "t": "The case before us is difficult. A patient refuses treatment, though doctors believe it would save her life."
+       },
+       {
+        "s": "Member",
+        "t": "Her autonomy must be respected, provided that she has been fully informed and has given informed consent."
+       },
+       {
+        "s": "Member",
+        "t": "But doctors have a duty to protect life, and confidentiality may be broken only where there is a serious risk to others. It is a genuine dilemma."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the patient do?",
+        "options": [
+         "Asks for treatment",
+         "Refuses treatment",
+         "Disappears",
+         "Sues the hospital"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "When may confidentiality be broken?",
+        "options": [
+         "Never",
+         "Always",
+         "When asked",
+         "When there is a serious risk to others"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Argue a position on a medical ethics case (for example, refusing treatment). Use formal obligation modals.",
+      "model_answer": "In my view, a competent adult must be allowed to refuse treatment, provided that she has been fully informed. Doctors are obliged to respect her autonomy, though they have a duty to explain the risks. Confidentiality may be broken only where others are at risk.",
+      "useful_phrases": [
+       "In my view...",
+       "must be allowed/informed...",
+       "Doctors are obliged to...",
+       "provided that... / only where..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

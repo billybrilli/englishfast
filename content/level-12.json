@@ -1,0 +1,1592 @@
+{
+ "level": 12,
+ "cefr": "C1",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Professional Negotiation",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Preparing a negotiation",
+     "goal": "I can plan a negotiation strategy.",
+     "explanation": "Before a negotiation, define what you want, what you can give up and the point at which you will walk away. Use hedged, diplomatic language to avoid sounding rigid: We would ideally like..., We might be able to consider..., That would be difficult for us. Identify the stakeholders and your leverage.",
+     "vocabulary": [
+      {
+       "word": "leverage",
+       "meaning": "advantage that gives you power",
+       "example": "Our volume gives us leverage.",
+       "id": "daya tawar"
+      },
+      {
+       "word": "bottom line",
+       "meaning": "the minimum you will accept",
+       "example": "Our bottom line is 10,000.",
+       "id": "batas terendah"
+      },
+      {
+       "word": "concession",
+       "meaning": "something you give up",
+       "example": "We can offer one concession.",
+       "id": "konsesi"
+      },
+      {
+       "word": "stakeholder",
+       "meaning": "person with an interest in the outcome",
+       "example": "Each stakeholder has different priorities.",
+       "id": "pemangku kepentingan"
+      },
+      {
+       "word": "priority",
+       "meaning": "most important concern",
+       "example": "Delivery time is our priority.",
+       "id": "prioritas"
+      },
+      {
+       "word": "walk-away point",
+       "meaning": "point at which you leave the talks",
+       "example": "Know your walk-away point.",
+       "id": "batas mundur"
+      }
+     ],
+     "grammar": {
+      "point": "hedging and diplomatic language",
+      "rule": "Hedging and diplomacy: We'd ideally like..., We might be able to..., It would be difficult for us to..., I wonder whether we could.... Avoid direct No: We're not in a position to... Use would/could to soften.",
+      "examples": [
+       "We would ideally like a longer delivery window.",
+       "We might be able to consider a larger order."
+      ],
+      "exercises": [
+       {
+        "q": "We ___ ideally like a longer delivery window.",
+        "options": [
+         "would",
+         "will",
+         "are",
+         "do"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "We ___ be able to consider a larger order.",
+        "options": [
+         "do",
+         "are to",
+         "did",
+         "might"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "That ___ be difficult for us.",
+        "options": [
+         "would",
+         "does",
+         "is going",
+         "will to"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Coach",
+        "t": "Before any negotiation, define three things: your goal, your bottom line and your walk-away point."
+       },
+       {
+        "s": "Coach",
+        "t": "Then map the stakeholders. Whose priorities matter? Where is your leverage?"
+       },
+       {
+        "s": "Coach",
+        "t": "In the room, avoid a flat 'no'. Say, 'That would be difficult for us, but we might be able to consider an alternative.'"
+       }
+      ],
+      "questions": [
+       {
+        "q": "What should you define first?",
+        "options": [
+         "The coffee",
+         "Goal, bottom line and walk-away point",
+         "Your clothes",
+         "The location"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "How should you refuse politely?",
+        "options": [
+         "With a flat no",
+         "By staying silent",
+         "With softened language",
+         "By leaving"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Outline your goals and limits for a negotiation (for example, a salary or a contract). Use hedged language.",
+      "model_answer": "Ideally, I would like a ten percent raise. My bottom line is five percent with extra training. I might be able to consider flexible hours as a concession. If those aren't possible, my walk-away point is staying in my current role.",
+      "useful_phrases": [
+       "Ideally, I'd like...",
+       "My bottom line is...",
+       "I might be able to consider...",
+       "My walk-away point is..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Handling objections",
+     "goal": "I can respond to objections tactfully.",
+     "explanation": "When the other side raises objections, acknowledge them and respond with concession structures: I understand your reservation; however, ... While we recognize that cost is an issue, ... Reassure, address the concern directly and look for common ground rather than defending your position.",
+     "vocabulary": [
+      {
+       "word": "objection",
+       "meaning": "reason for disagreeing",
+       "example": "The main objection is price.",
+       "id": "keberatan"
+      },
+      {
+       "word": "reservation",
+       "meaning": "doubt",
+       "example": "I have a reservation about the timeline.",
+       "id": "keraguan"
+      },
+      {
+       "word": "address",
+       "meaning": "to deal with",
+       "example": "We'll address your concern.",
+       "id": "menanggapi"
+      },
+      {
+       "word": "reassure",
+       "meaning": "to remove doubts",
+       "example": "Let me reassure you.",
+       "id": "meyakinkan"
+      },
+      {
+       "word": "compromise",
+       "meaning": "agreement with concessions",
+       "example": "We reached a compromise.",
+       "id": "kompromi"
+      },
+      {
+       "word": "common ground",
+       "meaning": "shared interests",
+       "example": "Let's find common ground.",
+       "id": "kesamaan"
+      }
+     ],
+     "grammar": {
+      "point": "concession structures; softening",
+      "rule": "Concession: While/Although X, Y. I understand/appreciate that..., however.... Softening: I hear what you're saying, but... Reassure: Rest assured that... To address that, we could... Avoid you're wrong.",
+      "examples": [
+       "While we recognize that cost is an issue, the quality justifies it.",
+       "I understand your reservation; to address it, we could offer a pilot."
+      ],
+      "exercises": [
+       {
+        "q": "___ we recognize that cost is an issue, quality matters.",
+        "options": [
+         "Despite",
+         "Because",
+         "While",
+         "Unless"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "I understand your reservation; ___ address it, we could offer a pilot.",
+        "options": [
+         "for",
+         "in",
+         "at",
+         "to"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "___ assured that delivery will be on time.",
+        "options": [
+         "Rest",
+         "Stay",
+         "Be rested",
+         "Take"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Buyer",
+        "t": "Frankly, the price is higher than we expected."
+       },
+       {
+        "s": "Seller",
+        "t": "I understand the concern. While we recognize that cost is an issue, the maintenance package saves money over time."
+       },
+       {
+        "s": "Buyer",
+        "t": "I still have reservations about the delivery date."
+       },
+       {
+        "s": "Seller",
+        "t": "Rest assured we can guarantee it, and to address your worry, we could include a penalty clause. Can we find common ground there?"
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the buyer's first objection?",
+        "options": [
+         "The price",
+         "The color",
+         "The size",
+         "The brand"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does the seller offer to address the delivery concern?",
+        "options": [
+         "A refund",
+         "A penalty clause",
+         "A discount",
+         "A new product"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Respond to three objections from a client (price, timing, risk). Use concession structures.",
+      "model_answer": "I understand that the price is a concern; while it is higher, it includes support. I appreciate the timeline is tight, so to address that, we could deliver in two stages. Rest assured the risk is low, as we offer a guarantee.",
+      "useful_phrases": [
+       "While I understand...",
+       "To address that, we could...",
+       "Rest assured that...",
+       "Can we find common ground?"
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Closing an agreement",
+     "goal": "I can close a deal and confirm the details.",
+     "explanation": "When closing an agreement, summarize the terms and confirm next steps with precision. Use formal conditionals and future arrangements: Provided that the payment is received by Friday, we will begin on Monday. Should any issues arise, we will inform you without delay. Words like deliverable, timeline and binding are essential.",
+     "vocabulary": [
+      {
+       "word": "finalize",
+       "meaning": "to complete",
+       "example": "Let's finalize the details.",
+       "id": "menyelesaikan"
+      },
+      {
+       "word": "confirm",
+       "meaning": "to state that something is certain",
+       "example": "I'll confirm by email.",
+       "id": "mengonfirmasi"
+      },
+      {
+       "word": "binding",
+       "meaning": "legally enforceable",
+       "example": "The contract is binding.",
+       "id": "mengikat"
+      },
+      {
+       "word": "terms",
+       "meaning": "conditions",
+       "example": "Let's review the terms.",
+       "id": "ketentuan"
+      },
+      {
+       "word": "deliverable",
+       "meaning": "product or result to be provided",
+       "example": "The first deliverable is due in May.",
+       "id": "hasil kerja"
+      },
+      {
+       "word": "timeline",
+       "meaning": "schedule",
+       "example": "The timeline is realistic.",
+       "id": "jadwal"
+      }
+     ],
+     "grammar": {
+      "point": "formal conditionals and future arrangements",
+      "rule": "Formal conditionals: Provided that/Providing the payment is received..., we will begin. Should any issues arise, we will inform you. Were you to..., Unless otherwise agreed... Future arrangements: We are due to meet, We shall send.",
+      "examples": [
+       "Provided that the payment is received by Friday, we will begin on Monday.",
+       "Should any issues arise, we will inform you without delay."
+      ],
+      "exercises": [
+       {
+        "q": "___ the payment is received by Friday, we will begin.",
+        "options": [
+         "Provided that",
+         "Unless",
+         "Although",
+         "Despite"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ any issues arise, we will inform you.",
+        "options": [
+         "Should",
+         "If to",
+         "Were",
+         "Unless"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "We are ___ to meet on Monday.",
+        "options": [
+         "going to",
+         "due",
+         "will",
+         "shall to"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Manager",
+        "t": "To confirm, the first deliverable is due on May 15, and the timeline is fixed in the contract."
+       },
+       {
+        "s": "Manager",
+        "t": "Provided that the payment is received by Friday, we will begin on Monday. Should any issues arise, we will inform you without delay."
+       },
+       {
+        "s": "Client",
+        "t": "That works. I'll sign the binding agreement this afternoon and send it back."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When is the first deliverable due?",
+        "options": [
+         "May 5",
+         "June 15",
+         "May 15",
+         "April 15"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What will the client do this afternoon?",
+        "options": [
+         "Pay",
+         "Cancel",
+         "Call a lawyer",
+         "Sign the agreement"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Summarize and confirm an agreement: terms, deliverables, timeline and conditions.",
+      "model_answer": "To summarize, the project will last three months. The first deliverable is due on May 15. Provided that the first payment is received by Friday, we will begin on Monday. Should any problems arise, we will inform you. I will confirm all of this by email.",
+      "useful_phrases": [
+       "To summarize...",
+       "Provided that...",
+       "Should any issues arise...",
+       "I'll confirm by email."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Difficult conversations",
+     "goal": "I can handle sensitive topics at work.",
+     "explanation": "Difficult conversations call for tact and clear boundaries. Use indirect language and politeness strategies: I'd like to talk about something that has concerned me. Would it be possible to...? Be candid about the facts, avoid blaming, and de-escalate if emotions rise. Words like tactful, candid and sensitive describe the right tone.",
+     "vocabulary": [
+      {
+       "word": "tactful",
+       "meaning": "careful not to upset",
+       "example": "She was tactful in her reply.",
+       "id": "bijaksana"
+      },
+      {
+       "word": "candid",
+       "meaning": "honest and direct",
+       "example": "I'll be candid with you.",
+       "id": "terus terang"
+      },
+      {
+       "word": "escalate",
+       "meaning": "to become more serious",
+       "example": "The problem escalated.",
+       "id": "meningkat"
+      },
+      {
+       "word": "boundary",
+       "meaning": "limit",
+       "example": "Set clear boundaries.",
+       "id": "batasan"
+      },
+      {
+       "word": "de-escalate",
+       "meaning": "to reduce tension",
+       "example": "He tried to de-escalate the argument.",
+       "id": "meredakan"
+      },
+      {
+       "word": "sensitive",
+       "meaning": "needing careful handling",
+       "example": "It's a sensitive issue.",
+       "id": "sensitif"
+      }
+     ],
+     "grammar": {
+      "point": "indirect language and politeness strategies",
+      "rule": "Indirect language: I'd like to talk about..., I wonder if we could..., Would it be possible to...? I've noticed that.... Use I-statements: I feel concerned when... not You always... Soften bad news: Unfortunately..., I'm afraid that...",
+      "examples": [
+       "I'd like to talk about something that has concerned me.",
+       "Would it be possible to discuss your recent deadlines?"
+      ],
+      "exercises": [
+       {
+        "q": "I'd like to ___ about something that concerns me.",
+        "options": [
+         "talk",
+         "say",
+         "tell to",
+         "speak that"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ it be possible to discuss your recent deadlines?",
+        "options": [
+         "Does",
+         "Would",
+         "Is to",
+         "Will"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "I'm ___ that the project will be delayed.",
+        "options": [
+         "afraid",
+         "scared of",
+         "worried to",
+         "fearing"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Manager",
+        "t": "Thanks for meeting me, Dani. I'd like to talk about something that has concerned me. I've noticed that the last three reports were late."
+       },
+       {
+        "s": "Dani",
+        "t": "I'm sorry. I didn't realize it was that noticeable."
+       },
+       {
+        "s": "Manager",
+        "t": "I want to be candid, but I'm not blaming you. Would it be possible to agree on a clearer schedule, and is there anything I can do to help?"
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the problem?",
+        "options": [
+         "Dani is rude",
+         "Salaries are low",
+         "Reports were late",
+         "The office is noisy"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "How does the manager phrase the request?",
+        "options": [
+         "As an order",
+         "As a joke",
+         "As a complaint to HR",
+         "Indirectly and politely"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Deliver difficult news professionally (for example, a project delay or a negative review). Use indirect language and I-statements.",
+      "model_answer": "I'd like to talk about something sensitive. Unfortunately, I'm afraid the project will be delayed by two weeks. I want to be candid, as I feel responsible. Would it be possible to adjust the next milestone? I'm happy to answer any questions.",
+      "useful_phrases": [
+       "I'd like to talk about...",
+       "I'm afraid that...",
+       "I want to be candid...",
+       "Would it be possible to...?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Technology and Ethics",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Artificial intelligence",
+     "goal": "I can discuss AI benefits and risks.",
+     "explanation": "Cleft sentences add emphasis in debates about AI: It is not the technology itself that worries me, but the way it is used. What we need is transparency. Words like algorithm, bias, accountability and autonomy help describe the ethical issues.",
+     "vocabulary": [
+      {
+       "word": "algorithm",
+       "meaning": "rules for solving problems",
+       "example": "The algorithm made an error.",
+       "id": "algoritma"
+      },
+      {
+       "word": "bias",
+       "meaning": "unfair preference",
+       "example": "Data can contain bias.",
+       "id": "bias"
+      },
+      {
+       "word": "automation",
+       "meaning": "use of machines",
+       "example": "Automation affects jobs.",
+       "id": "otomatisasi"
+      },
+      {
+       "word": "transparency",
+       "meaning": "openness",
+       "example": "We need transparency.",
+       "id": "transparansi"
+      },
+      {
+       "word": "accountability",
+       "meaning": "being responsible",
+       "example": "Accountability is essential.",
+       "id": "akuntabilitas"
+      },
+      {
+       "word": "autonomy",
+       "meaning": "independence",
+       "example": "Patients value autonomy.",
+       "id": "otonomi"
+      }
+     ],
+     "grammar": {
+      "point": "cleft sentences for emphasis",
+      "rule": "Cleft sentences: It is ... that/who ...; What we need is...; The thing that worries me is...; All I'm saying is... Use to highlight a contrast: It isn't the technology that worries me, but how it's used.",
+      "examples": [
+       "It is not the technology that worries me, but how it is used.",
+       "What we need is transparency."
+      ],
+      "exercises": [
+       {
+        "q": "It isn't the technology ___ worries me.",
+        "options": [
+         "what",
+         "who",
+         "which is",
+         "that"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "___ we need is transparency.",
+        "options": [
+         "What",
+         "That",
+         "It",
+         "Which"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The thing that concerns me ___ bias in the data.",
+        "options": [
+         "is",
+         "are",
+         "does",
+         "have"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Moderator",
+        "t": "Should AI be regulated?"
+       },
+       {
+        "s": "Dr. Hale",
+        "t": "It isn't the technology itself that worries me; it's the way it is used. What we need is transparency about how algorithms decide."
+       },
+       {
+        "s": "Dr. Hale",
+        "t": "If a system makes a harmful decision, it is the developers who should be held accountable, not the machine."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does Dr. Hale want?",
+        "options": [
+         "No regulation",
+         "Faster AI",
+         "Transparency",
+         "More data"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Who should be accountable?",
+        "options": [
+         "The machine",
+         "The developers",
+         "The users",
+         "The government only"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Argue for regulation of AI. Use at least two cleft sentences.",
+      "model_answer": "It isn't progress that worries me, but the lack of oversight. What we need is clear rules on bias and transparency. The reason regulation matters is that algorithms already affect hiring and loans. It is the companies that must be held accountable.",
+      "useful_phrases": [
+       "It isn't ... that..., but...",
+       "What we need is...",
+       "The reason... is that...",
+       "It is ... who/that..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Privacy and data",
+     "goal": "I can discuss data privacy.",
+     "explanation": "Reports about privacy often use passive and impersonal reporting: It has been revealed that personal data was exposed. Millions of accounts are believed to have been affected. Words like consent, surveillance, breach and encryption are essential for explaining why privacy matters.",
+     "vocabulary": [
+      {
+       "word": "consent",
+       "meaning": "permission",
+       "example": "Data is used without consent.",
+       "id": "persetujuan"
+      },
+      {
+       "word": "surveillance",
+       "meaning": "close watching",
+       "example": "Mass surveillance is controversial.",
+       "id": "pengawasan"
+      },
+      {
+       "word": "breach",
+       "meaning": "security failure",
+       "example": "A data breach exposed accounts.",
+       "id": "pelanggaran data"
+      },
+      {
+       "word": "encryption",
+       "meaning": "coding to protect data",
+       "example": "Encryption protects messages.",
+       "id": "enkripsi"
+      },
+      {
+       "word": "personal data",
+       "meaning": "information about a person",
+       "example": "Personal data must be protected.",
+       "id": "data pribadi"
+      },
+      {
+       "word": "tracking",
+       "meaning": "following online activity",
+       "example": "Tracking is used for ads.",
+       "id": "pelacakan"
+      }
+     ],
+     "grammar": {
+      "point": "passive and impersonal reporting",
+      "rule": "Passive reporting: It has been revealed/reported that...; Millions of accounts are believed to have been affected. Passive with agent omitted when unknown: Data was stolen. Nominalization: the exposure of personal data.",
+      "examples": [
+       "It has been revealed that personal data was exposed.",
+       "Millions of accounts are believed to have been affected."
+      ],
+      "exercises": [
+       {
+        "q": "It has been ___ that personal data was exposed.",
+        "options": [
+         "revealing",
+         "revealed",
+         "reveal",
+         "revealed to"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Millions of accounts are believed ___ been affected.",
+        "options": [
+         "to has",
+         "having",
+         "had",
+         "to have"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Personal data ___ stolen in the breach.",
+        "options": [
+         "was",
+         "has been been",
+         "did",
+         "were been"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Reporter",
+        "t": "It has been revealed that the personal data of two million customers was exposed in a breach last week."
+       },
+       {
+        "s": "Reporter",
+        "t": "The company is believed to have stored passwords without encryption. Customers are advised to change their details, and an investigation is being carried out."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What was exposed?",
+        "options": [
+         "Personal data of two million customers",
+         "Credit cards of staff",
+         "Company profits",
+         "Product designs"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is advised to customers?",
+        "options": [
+         "To close accounts",
+         "To ignore it",
+         "To change their details",
+         "To buy insurance"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain why privacy matters. Use impersonal passive structures.",
+      "model_answer": "It has been shown that personal data is constantly collected and sold. It is believed that most users never read the terms and so give consent without knowing. Breaches are reported every month, so encryption and strong laws are essential.",
+      "useful_phrases": [
+       "It has been shown/revealed that...",
+       "... is believed to have...",
+       "Consent is...",
+       "Data was..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Innovation and responsibility",
+     "goal": "I can discuss responsibility in innovation.",
+     "explanation": "Advanced conditionals with inversion sound formal and are common in discussing innovation: Had the company tested the system, the failure would have been avoided. Were regulators to act sooner, the harm would be smaller. Words like disrupt, safeguard and unintended consequences are key.",
+     "vocabulary": [
+      {
+       "word": "disrupt",
+       "meaning": "to change an industry completely",
+       "example": "The app disrupted the taxi market.",
+       "id": "mendisrupsi"
+      },
+      {
+       "word": "regulate",
+       "meaning": "to control by rules",
+       "example": "Governments try to regulate AI.",
+       "id": "mengatur"
+      },
+      {
+       "word": "safeguard",
+       "meaning": "protection",
+       "example": "We need safeguards.",
+       "id": "pengaman"
+      },
+      {
+       "word": "unintended",
+       "meaning": "not planned",
+       "example": "Unintended consequences appeared.",
+       "id": "tidak disengaja"
+      },
+      {
+       "word": "pioneer",
+       "meaning": "first person to do something",
+       "example": "He was a pioneer of the internet.",
+       "id": "perintis"
+      },
+      {
+       "word": "stewardship",
+       "meaning": "careful management",
+       "example": "Stewardship of data is a duty.",
+       "id": "pengelolaan"
+      }
+     ],
+     "grammar": {
+      "point": "advanced conditionals with inversion",
+      "rule": "Inversion in conditionals (formal): Had + subject + past participle (= If ... had ...): Had they tested it, the failure would have been avoided. Were + subject + to + base (= If ... were to ...): Were regulators to act sooner, harm would be smaller. Should + subject + base (= If ... should ...).",
+      "examples": [
+       "Had the company tested the system, the failure would have been avoided.",
+       "Were regulators to act sooner, the harm would be smaller."
+      ],
+      "exercises": [
+       {
+        "q": "___ the company tested the system, the failure would have been avoided.",
+        "options": [
+         "Had",
+         "If had",
+         "Were",
+         "Should"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ regulators to act sooner, the harm would be smaller.",
+        "options": [
+         "Were",
+         "Had",
+         "Should",
+         "Did"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ any problem arise, users will be informed.",
+        "options": [
+         "Were",
+         "Had",
+         "Should",
+         "Did"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Founder",
+        "t": "We were pioneers in autonomous delivery. Had we tested the safety system more, we would have avoided the first accident."
+       },
+       {
+        "s": "Founder",
+        "t": "Were regulators to set clearer standards, the entire industry would benefit. Should any unintended harm arise, we will take responsibility. Innovation without safeguards isn't progress."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the founder admit?",
+        "options": [
+         "They had no accidents",
+         "They didn't have a product",
+         "They have no pioneers",
+         "They should have tested more"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What would help the industry?",
+        "options": [
+         "Fewer drivers",
+         "Clearer standards",
+         "Higher prices",
+         "Less innovation"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Evaluate the risks of a new technology. Use at least two inverted conditionals.",
+      "model_answer": "Had we understood the risks of social media earlier, many harms might have been avoided. Were governments to regulate algorithms, innovation would be slower but safer. Should unintended consequences arise, companies must be held accountable.",
+      "useful_phrases": [
+       "Had we..., ... would have...",
+       "Were ... to..., ... would...",
+       "Should ... arise...",
+       "unintended consequences"
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "The digital divide",
+     "goal": "I can discuss unequal access to technology.",
+     "explanation": "To talk about the digital divide, use nominal clauses and concession: What is often overlooked is that access alone is not enough. Although infrastructure has improved, affordability remains a barrier. Words like literacy, inclusion and bridge help you propose solutions.",
+     "vocabulary": [
+      {
+       "word": "access",
+       "meaning": "ability to use",
+       "example": "Access to the internet is unequal.",
+       "id": "akses"
+      },
+      {
+       "word": "literacy",
+       "meaning": "ability to use skills such as reading",
+       "example": "Digital literacy is essential.",
+       "id": "literasi"
+      },
+      {
+       "word": "infrastructure",
+       "meaning": "basic systems like networks",
+       "example": "Rural infrastructure is poor.",
+       "id": "infrastruktur"
+      },
+      {
+       "word": "affordability",
+       "meaning": "being cheap enough to buy",
+       "example": "Affordability is a barrier.",
+       "id": "keterjangkauan"
+      },
+      {
+       "word": "inclusion",
+       "meaning": "making sure everyone takes part",
+       "example": "Inclusion is a goal.",
+       "id": "inklusi"
+      },
+      {
+       "word": "bridge",
+       "meaning": "to connect or close a gap",
+       "example": "We must bridge the gap.",
+       "id": "menjembatani"
+      }
+     ],
+     "grammar": {
+      "point": "nominal clauses; concession",
+      "rule": "Nominal clauses: What is often overlooked is that...; The fact that...; Whether... is unclear. Concession: Although/While/Even though + clause; Despite + noun. Combine: Although infrastructure has improved, affordability remains a barrier.",
+      "examples": [
+       "What is often overlooked is that access alone is not enough.",
+       "Although infrastructure has improved, affordability remains a barrier."
+      ],
+      "exercises": [
+       {
+        "q": "What is often overlooked ___ that access alone is not enough.",
+        "options": [
+         "is",
+         "are",
+         "does",
+         "has"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ infrastructure has improved, affordability is a barrier.",
+        "options": [
+         "Despite",
+         "Because",
+         "Unless",
+         "Although"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "The fact ___ many people lack skills is serious.",
+        "options": [
+         "what",
+         "that",
+         "which",
+         "who"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Researcher",
+        "t": "What is often overlooked is that access alone is not enough. Although infrastructure has improved in rural areas, affordability remains a barrier."
+       },
+       {
+        "s": "Researcher",
+        "t": "The fact that many people lack digital literacy also limits inclusion. Training, cheaper devices and community Wi-Fi could help bridge the gap."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What remains a barrier?",
+        "options": [
+         "Affordability",
+         "Infrastructure only",
+         "Electricity",
+         "Distance only"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What could help bridge the gap?",
+        "options": [
+         "Less internet",
+         "More expensive phones",
+         "Training, cheaper devices and community Wi-Fi",
+         "Fewer schools"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Propose ways to close the digital divide. Use a nominal clause and a concession.",
+      "model_answer": "What is often forgotten is that skills matter as much as access. Although coverage has expanded, affordability and digital literacy are still barriers. We could provide low-cost devices, offer free training in communities and expand public Wi-Fi.",
+      "useful_phrases": [
+       "What is often overlooked is that...",
+       "The fact that...",
+       "Although..., ...",
+       "We could..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "History and Heritage",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Interpreting the past",
+     "goal": "I can discuss how history is interpreted.",
+     "explanation": "Historians interpret the past using narrative tenses, especially the past perfect for events before the main story: By the time the treaty was signed, the war had already lasted four years. Words like archive, primary source and interpretation help you discuss how history is reconstructed, and how bias shapes it.",
+     "vocabulary": [
+      {
+       "word": "archive",
+       "meaning": "collection of historical documents",
+       "example": "The archive holds old letters.",
+       "id": "arsip"
+      },
+      {
+       "word": "interpretation",
+       "meaning": "way of explaining",
+       "example": "There are two interpretations.",
+       "id": "interpretasi"
+      },
+      {
+       "word": "primary source",
+       "meaning": "original document from the time",
+       "example": "A diary is a primary source.",
+       "id": "sumber primer"
+      },
+      {
+       "word": "bias",
+       "meaning": "unfair preference",
+       "example": "Every source has some bias.",
+       "id": "bias"
+      },
+      {
+       "word": "legacy",
+       "meaning": "what is left from the past",
+       "example": "The leader's legacy is debated.",
+       "id": "warisan"
+      },
+      {
+       "word": "chronicle",
+       "meaning": "a record of events in order",
+       "example": "He wrote a chronicle of the war.",
+       "id": "kronik"
+      }
+     ],
+     "grammar": {
+      "point": "past perfect and narrative tenses",
+      "rule": "Narrative tenses: past simple (main events), past continuous (background), past perfect (earlier events: The war had lasted four years), past perfect continuous (duration before: They had been negotiating for months). Use because of/as a result to link.",
+      "examples": [
+       "By the time the treaty was signed, the war had lasted four years.",
+       "They had been negotiating for months before it ended."
+      ],
+      "exercises": [
+       {
+        "q": "By the time the treaty was signed, the war ___ four years.",
+        "options": [
+         "had lasted",
+         "lasted",
+         "has lasted",
+         "was lasting"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "They ___ negotiating for months before the war ended.",
+        "options": [
+         "had been",
+         "have been",
+         "were",
+         "are"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "While the king ___ abroad, the revolt began.",
+        "options": [
+         "traveled",
+         "had traveled",
+         "was traveling",
+         "travels"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Historian",
+        "t": "Take two accounts of the same event. By the time the treaty was signed, the war had lasted four years, and both sides had been negotiating for months."
+       },
+       {
+        "s": "Historian",
+        "t": "A diplomat's diary, which is a primary source, presents it as a triumph. The chronicle written by the other side calls it a humiliation. Each source carries bias, so every interpretation needs evidence."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How long had the war lasted?",
+        "options": [
+         "Four months",
+         "Four years",
+         "Ten years",
+         "One year"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Why do the two accounts differ?",
+        "options": [
+         "One was lost",
+         "The dates differ",
+         "They describe different wars",
+         "Each source has bias"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain how two people could interpret one historical event differently. Use the past perfect.",
+      "model_answer": "After the independence movement, one writer saw the change as a triumph, because the country had finally gained freedom. Another, who had lost his land, saw it as a loss. Both used primary sources, but their bias shaped their interpretation.",
+      "useful_phrases": [
+       "By the time..., ... had...",
+       "One writer saw it as...",
+       "Another... who had...",
+       "Their bias shaped..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Cultural identity",
+     "goal": "I can discuss culture and identity.",
+     "explanation": "Identity is shaped by heritage, tradition and belonging. Relative and participle clauses help describe it concisely: The language spoken at home, passed down through generations, remains central. Having moved abroad, many people feel a double identity. Words like diaspora and assimilate describe experiences of migration and culture.",
+     "vocabulary": [
+      {
+       "word": "identity",
+       "meaning": "who you are",
+       "example": "Language shapes identity.",
+       "id": "identitas"
+      },
+      {
+       "word": "heritage",
+       "meaning": "traditions from the past",
+       "example": "I'm proud of my heritage.",
+       "id": "warisan budaya"
+      },
+      {
+       "word": "assimilate",
+       "meaning": "to adopt the culture of a new place",
+       "example": "Some migrants assimilate quickly.",
+       "id": "berasimilasi"
+      },
+      {
+       "word": "diaspora",
+       "meaning": "people living outside their homeland",
+       "example": "The diaspora keeps its traditions.",
+       "id": "diaspora"
+      },
+      {
+       "word": "tradition",
+       "meaning": "custom passed down",
+       "example": "Food is an important tradition.",
+       "id": "tradisi"
+      },
+      {
+       "word": "belonging",
+       "meaning": "feeling accepted",
+       "example": "Belonging matters.",
+       "id": "rasa memiliki"
+      }
+     ],
+     "grammar": {
+      "point": "relative clauses and participle clauses",
+      "rule": "Relative clauses: the language that we speak at home; my grandmother, whose stories shaped me. Participle clauses: Passed down through generations, traditions survive. Having moved abroad, she felt a double identity. Reduced clauses: people living abroad = people who live abroad.",
+      "examples": [
+       "The language spoken at home, passed down through generations, is central.",
+       "Having moved abroad, many people feel a double identity."
+      ],
+      "exercises": [
+       {
+        "q": "The language ___ at home is central to identity.",
+        "options": [
+         "speaking",
+         "speaks",
+         "spoken",
+         "to speak"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "___ moved abroad, she felt a double identity.",
+        "options": [
+         "Be",
+         "Having",
+         "Being",
+         "Have"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "My grandmother, ___ stories shaped me, lived in Java.",
+        "options": [
+         "whose",
+         "who",
+         "which",
+         "whom"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Interviewer",
+        "t": "What shapes your identity?"
+       },
+       {
+        "s": "Guest",
+        "t": "The language spoken at home, passed down through generations, matters most. Having moved abroad at eighteen, I felt part of a diaspora."
+       },
+       {
+        "s": "Guest",
+        "t": "I didn't want to assimilate completely. Belonging, for me, means keeping traditions while building a new life."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What shapes the guest's identity most?",
+        "options": [
+         "His job",
+         "His school",
+         "His clothes",
+         "The language spoken at home"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What does belonging mean to him?",
+        "options": [
+         "Keeping traditions while building a new life",
+         "Forgetting the past",
+         "Moving often",
+         "Living alone"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe what shapes your identity. Use at least two participle or relative clauses.",
+      "model_answer": "My identity is shaped by my family, whose traditions I value. Raised in a small town, I learned the importance of community. The language spoken at home, passed down through generations, connects me to my heritage.",
+      "useful_phrases": [
+       "..., whose..., ...",
+       "Raised in..., I...",
+       "Having..., I...",
+       "... passed down through..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Preserving heritage",
+     "goal": "I can discuss heritage conservation.",
+     "explanation": "Preserving heritage involves passive infinitives and gerunds: Historic sites need to be preserved. Being restored is better than being rebuilt. Authenticity and tourism pressure are central to the debate. Use language that balances conservation with access.",
+     "vocabulary": [
+      {
+       "word": "conserve",
+       "meaning": "to protect from damage",
+       "example": "We must conserve old buildings.",
+       "id": "melestarikan"
+      },
+      {
+       "word": "restoration",
+       "meaning": "bringing something back to its original condition",
+       "example": "The restoration took ten years.",
+       "id": "restorasi"
+      },
+      {
+       "word": "monument",
+       "meaning": "important historic structure",
+       "example": "The monument is a symbol.",
+       "id": "monumen"
+      },
+      {
+       "word": "funding",
+       "meaning": "money for a project",
+       "example": "Funding is limited.",
+       "id": "pendanaan"
+      },
+      {
+       "word": "authenticity",
+       "meaning": "being genuine",
+       "example": "Authenticity is important.",
+       "id": "keaslian"
+      },
+      {
+       "word": "tourism pressure",
+       "meaning": "damage caused by too many visitors",
+       "example": "Tourism pressure is rising.",
+       "id": "tekanan pariwisata"
+      }
+     ],
+     "grammar": {
+      "point": "passive infinitives and gerunds",
+      "rule": "Passive infinitive: to be + past participle: Historic sites need to be preserved. Passive gerund: being + past participle: She resents being ignored; Being restored is better than being rebuilt. After need, want, deserve, require.",
+      "examples": [
+       "Historic sites need to be preserved.",
+       "Being restored is better than being rebuilt."
+      ],
+      "exercises": [
+       {
+        "q": "Historic sites need ___ preserved.",
+        "options": [
+         "being",
+         "be",
+         "to be",
+         "been"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "The monument deserves ___ protected.",
+        "options": [
+         "to be",
+         "being",
+         "be",
+         "been"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ restored carefully, the temple regained its beauty.",
+        "options": [
+         "Being been",
+         "To be",
+         "Have been",
+         "Having been"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Expert",
+        "t": "Historic sites need to be preserved, but how? Some argue that a monument deserves to be rebuilt in full, while I believe being carefully restored is better than being reconstructed."
+       },
+       {
+        "s": "Expert",
+        "t": "Authenticity is at stake. Funding is limited, and tourism pressure can damage what we try to protect, so visitor numbers must be managed."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the expert prefer?",
+        "options": [
+         "Careful restoration",
+         "Full reconstruction",
+         "Demolition",
+         "Ignoring the site"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What can damage heritage sites?",
+        "options": [
+         "Rain only",
+         "Tourism pressure",
+         "Teachers",
+         "Writers"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Argue for protecting a heritage site. Use passive infinitives and gerunds.",
+      "model_answer": "The old harbor needs to be protected. It deserves to be restored, not rebuilt, because authenticity matters. Being open to visitors brings funding, but tourism pressure must be managed so that it isn't damaged.",
+      "useful_phrases": [
+       "... needs to be...",
+       "... deserves to be...",
+       "Being ... is better than...",
+       "Authenticity..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Lessons from history",
+     "goal": "I can discuss what history teaches us.",
+     "explanation": "History offers lessons if we use hindsight carefully. Mixed conditionals and speculation about the past help: If the reforms had come earlier, the revolution might never have happened. Had the crisis been handled differently, the country could be stronger today. Words like turning point, precedent and consequence are key.",
+     "vocabulary": [
+      {
+       "word": "precedent",
+       "meaning": "earlier example used as a guide",
+       "example": "The ruling set a precedent.",
+       "id": "preseden"
+      },
+      {
+       "word": "turning point",
+       "meaning": "moment of major change",
+       "example": "It was a turning point.",
+       "id": "titik balik"
+      },
+      {
+       "word": "consequence",
+       "meaning": "result",
+       "example": "The consequences were severe.",
+       "id": "konsekuensi"
+      },
+      {
+       "word": "hindsight",
+       "meaning": "understanding after the event",
+       "example": "With hindsight, it was a mistake.",
+       "id": "tinjauan ke belakang"
+      },
+      {
+       "word": "revolution",
+       "meaning": "a sudden major change",
+       "example": "The revolution changed the country.",
+       "id": "revolusi"
+      },
+      {
+       "word": "reform",
+       "meaning": "a change for improvement",
+       "example": "Land reform was introduced.",
+       "id": "reformasi"
+      }
+     ],
+     "grammar": {
+      "point": "mixed conditionals; speculation about the past",
+      "rule": "Mixed conditional: If the reforms had come earlier (past), the country would be stronger today (present). Past speculation: might/could/must have + past participle: It might never have happened. Inversion: Had the crisis been handled differently, ...",
+      "examples": [
+       "If the reforms had come earlier, the revolution might never have happened.",
+       "Had the crisis been handled differently, the country could be stronger today."
+      ],
+      "exercises": [
+       {
+        "q": "If the reforms ___ earlier, the revolution might never have happened.",
+        "options": [
+         "came",
+         "would come",
+         "had come",
+         "come"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "___ the crisis been handled differently, the country could be stronger now.",
+        "options": [
+         "Had",
+         "If had",
+         "Were",
+         "Should"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The decision ___ have been a turning point; nobody knew then.",
+        "options": [
+         "must to",
+         "would to",
+         "shall",
+         "might"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Today we discuss turning points. In 1998 a series of reforms was introduced, but many say too late."
+       },
+       {
+        "s": "Guest",
+        "t": "If the reforms had come earlier, the crisis might never have escalated. Had the government listened, the country could be more stable today."
+       },
+       {
+        "s": "Guest",
+        "t": "With hindsight, the precedent set then still influences policy, for better and worse."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the guest say about the reforms?",
+        "options": [
+         "They came too late",
+         "They came too early",
+         "They were never needed",
+         "They were perfect"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What still influences policy?",
+        "options": [
+         "The weather",
+         "The precedent set then",
+         "A treaty",
+         "A speech"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Discuss a lesson history offers for today. Use a mixed conditional and past speculation.",
+      "model_answer": "If leaders had shared information earlier during past crises, outcomes might have been better. Had they ignored the evidence, the consequences could be more serious today. With hindsight, the lesson is that early reform is cheaper than late revolution.",
+      "useful_phrases": [
+       "If ... had..., ... would...",
+       "Had..., ... could...",
+       "might/could have...",
+       "With hindsight..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

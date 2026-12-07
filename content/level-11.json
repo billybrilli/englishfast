@@ -1,0 +1,1612 @@
+{
+ "level": 11,
+ "cefr": "C1",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Academic Skills",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Following a lecture",
+     "goal": "I can follow a long academic talk and take notes.",
+     "explanation": "Academic speech and writing prefer nouns to verbs. This is called nominalization: instead of saying that prices rose quickly, a lecturer might refer to the rapid rise in prices. Nominalization packs information into fewer words and sounds more formal. When you follow a lecture, listen for the main hypothesis, the framework used and the conclusion.",
+     "vocabulary": [
+      {
+       "word": "hypothesis",
+       "meaning": "an idea to be tested",
+       "example": "The hypothesis was tested twice.",
+       "id": "hipotesis"
+      },
+      {
+       "word": "framework",
+       "meaning": "a set of ideas for analysis",
+       "example": "The study uses a new framework.",
+       "id": "kerangka"
+      },
+      {
+       "word": "argument",
+       "meaning": "reasons given to support a view",
+       "example": "His argument is persuasive.",
+       "id": "argumen"
+      },
+      {
+       "word": "evidence",
+       "meaning": "facts that support a claim",
+       "example": "The evidence is limited.",
+       "id": "bukti"
+      },
+      {
+       "word": "methodology",
+       "meaning": "methods used in research",
+       "example": "The methodology was criticized.",
+       "id": "metodologi"
+      },
+      {
+       "word": "conclusion",
+       "meaning": "final judgment",
+       "example": "The conclusion follows from the data.",
+       "id": "kesimpulan"
+      }
+     ],
+     "grammar": {
+      "point": "nominalization in academic language",
+      "rule": "Nominalization turns verbs/adjectives into nouns: decide → decision, grow → growth, rapid → rapidity/rapid rise. Verb phrase: Prices rose quickly. Noun phrase: The rapid rise in prices... Use with verbs like cause, lead to, result in.",
+      "examples": [
+       "The rapid rise in prices led to a decline in demand.",
+       "The introduction of the policy resulted in a reduction in waste."
+      ],
+      "exercises": [
+       {
+        "q": "Prices rose quickly. → The ___ rise in prices...",
+        "options": [
+         "rapidly",
+         "rapidity of",
+         "rapidness to",
+         "rapid"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "They decided to close it. → The ___ to close it...",
+        "options": [
+         "decision",
+         "decide",
+         "deciding to",
+         "decided"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Waste fell. → There was a ___ in waste.",
+        "options": [
+         "reduction",
+         "reduce",
+         "reduced",
+         "reducing"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lecturer",
+        "t": "Today we examine the hypothesis that economic growth depends on education. The framework is simple: investment in schooling leads to an increase in productivity."
+       },
+       {
+        "s": "Lecturer",
+        "t": "The methodology combined survey data with a comparison of regions. The evidence supports a moderate rather than a dramatic effect."
+       },
+       {
+        "s": "Lecturer",
+        "t": "In conclusion, the expansion of education is a necessary but not sufficient condition for growth."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the evidence suggest?",
+        "options": [
+         "A dramatic effect",
+         "A moderate effect",
+         "No effect",
+         "A negative effect"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What is the conclusion about education?",
+        "options": [
+         "It is unnecessary",
+         "It is sufficient",
+         "It is necessary but not sufficient",
+         "It is harmful"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Summarize a lecture or article in two minutes. Use at least three nominalizations.",
+      "model_answer": "The lecture examined the hypothesis that urban growth increases inequality. The expansion of cities led to a rise in housing costs, and the introduction of new transport reduced commuting time. The conclusion was that policy intervention is necessary.",
+      "useful_phrases": [
+       "The lecture examined...",
+       "... led to an increase/decline in...",
+       "The introduction/expansion of...",
+       "The conclusion was that..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Reading research",
+     "goal": "I can understand and evaluate a research article.",
+     "explanation": "Research writing often avoids personal pronouns by using passive and impersonal structures: It was found that..., It has been suggested that..., The results are thought to indicate... When you read a paper, notice the abstract, the sample size, the main findings and the limitations. Be careful with the difference between correlation and causation.",
+     "vocabulary": [
+      {
+       "word": "abstract",
+       "meaning": "summary of a paper",
+       "example": "The abstract states the main aim.",
+       "id": "abstrak"
+      },
+      {
+       "word": "sample",
+       "meaning": "group of people studied",
+       "example": "The sample included 200 students.",
+       "id": "sampel"
+      },
+      {
+       "word": "findings",
+       "meaning": "results of research",
+       "example": "The findings were surprising.",
+       "id": "temuan"
+      },
+      {
+       "word": "limitation",
+       "meaning": "weakness of a study",
+       "example": "One limitation is the small sample.",
+       "id": "keterbatasan"
+      },
+      {
+       "word": "correlation",
+       "meaning": "a relationship between things",
+       "example": "There is a correlation, not necessarily a cause.",
+       "id": "korelasi"
+      },
+      {
+       "word": "peer-reviewed",
+       "meaning": "checked by other experts",
+       "example": "The paper is peer-reviewed.",
+       "id": "ditinjau sejawat"
+      }
+     ],
+     "grammar": {
+      "point": "passive and impersonal structures",
+      "rule": "Impersonal passive: It was found that.../It has been argued that.../X is thought to... Avoid I/we in methods and results. Use passive reporting: The sample was drawn from..., The results are believed to indicate...",
+      "examples": [
+       "It was found that sleep improved test scores.",
+       "The results are thought to reflect differences in motivation."
+      ],
+      "exercises": [
+       {
+        "q": "It ___ found that sleep improves scores.",
+        "options": [
+         "was",
+         "did",
+         "has",
+         "is to be"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The sample ___ drawn from three schools.",
+        "options": [
+         "did",
+         "has",
+         "was",
+         "were been"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "The results are thought ___ differences in motivation.",
+        "options": [
+         "reflecting",
+         "reflect",
+         "reflected",
+         "to reflect"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Maya",
+        "t": "I've read the abstract. It was found that sleep improved test scores, but the sample was only forty students."
+       },
+       {
+        "s": "Dev",
+        "t": "That's a clear limitation. And the results are thought to show causation, though it is only a correlation."
+       },
+       {
+        "s": "Maya",
+        "t": "Exactly. It has been suggested that motivation is the real factor. The paper is peer-reviewed, but I'd still be careful."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is a limitation of the study?",
+        "options": [
+         "A small sample",
+         "A short title",
+         "An old date",
+         "Too many authors"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does Dev say about the results?",
+        "options": [
+         "They prove causation",
+         "They show a correlation, not causation",
+         "They are false",
+         "They are new"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain the main finding of a study you know, using impersonal passives.",
+      "model_answer": "In the study, it was found that students who slept more scored higher in exams. The sample was drawn from three schools. It is thought that sleep improves memory, but one limitation is that only a correlation was shown.",
+      "useful_phrases": [
+       "It was found that...",
+       "The sample was...",
+       "The results are thought to...",
+       "One limitation is..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Academic discussion",
+     "goal": "I can contribute to a seminar.",
+     "explanation": "In academic discussion, claims are rarely absolute. Hedging softens statements so they remain accurate: This arguably suggests that..., Students tend to prefer..., To some extent, the results imply... Use contrast markers (in contrast, whereas) and verbs like suggest and imply rather than prove.",
+     "vocabulary": [
+      {
+       "word": "arguably",
+       "meaning": "it can be argued that",
+       "example": "This is arguably the best method.",
+       "id": "dapat dikatakan"
+      },
+      {
+       "word": "tend to",
+       "meaning": "usually do",
+       "example": "Students tend to forget.",
+       "id": "cenderung"
+      },
+      {
+       "word": "suggest",
+       "meaning": "to indicate",
+       "example": "The data suggest a link.",
+       "id": "menunjukkan"
+      },
+      {
+       "word": "imply",
+       "meaning": "to hint without saying",
+       "example": "This implies a cause.",
+       "id": "menyiratkan"
+      },
+      {
+       "word": "in contrast",
+       "meaning": "as the opposite",
+       "example": "In contrast, older groups preferred print.",
+       "id": "sebaliknya"
+      },
+      {
+       "word": "to some extent",
+       "meaning": "partly",
+       "example": "To some extent, this is true.",
+       "id": "sampai batas tertentu"
+      }
+     ],
+     "grammar": {
+      "point": "hedging and cautious claims",
+      "rule": "Hedging: modals (may, might, could), verbs (suggest, appear, tend), adverbs (arguably, possibly, to some extent), phrases (It seems that, There is some evidence that). Avoid prove, always, never unless certain.",
+      "examples": [
+       "The data suggest that students tend to prefer online learning.",
+       "To some extent, this may be explained by convenience."
+      ],
+      "exercises": [
+       {
+        "q": "The data ___ that students prefer online learning.",
+        "options": [
+         "prove",
+         "say always",
+         "suggest",
+         "are"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Students ___ to forget what they have not revised.",
+        "options": [
+         "tend",
+         "are",
+         "do",
+         "would"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___, this may be explained by convenience.",
+        "options": [
+         "To some extent",
+         "Always",
+         "Never",
+         "Entirely"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Tutor",
+        "t": "Let's discuss the claim that online learning is more effective."
+       },
+       {
+        "s": "Student",
+        "t": "Arguably, it can be, but the data only suggest that students tend to prefer it. That may not imply better results."
+       },
+       {
+        "s": "Tutor",
+        "t": "So you'd hedge the claim?"
+       },
+       {
+        "s": "Student",
+        "t": "Yes. To some extent it's convincing, but in contrast older studies found no real difference."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What do the data suggest?",
+        "options": [
+         "Online learning is always better",
+         "Online learning is worse",
+         "Teachers prefer it",
+         "Students tend to prefer online learning"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "How does the student treat the claim?",
+        "options": [
+         "Without doubt",
+         "Cautiously",
+         "Dismissively",
+         "Angrily"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give a reasoned view in a seminar on a topic of your choice. Use at least three hedging expressions.",
+      "model_answer": "It could be argued that remote study is more flexible. The evidence suggests that students tend to prefer it, but this does not necessarily imply better results. To some extent, motivation seems to be the key factor.",
+      "useful_phrases": [
+       "It could be argued that...",
+       "The evidence suggests...",
+       "This does not necessarily imply...",
+       "To some extent..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Writing an argument",
+     "goal": "I can structure an argumentative essay.",
+     "explanation": "A strong argumentative essay has a clear thesis, supporting evidence and a counterargument that is acknowledged and rebutted. Use complex sentences and cohesive devices to guide the reader: Although some claim X, the evidence suggests Y; consequently, ... Cite sources and paraphrase them faithfully rather than copying.",
+     "vocabulary": [
+      {
+       "word": "thesis",
+       "meaning": "central claim of an essay",
+       "example": "My thesis is that remote work is beneficial.",
+       "id": "tesis"
+      },
+      {
+       "word": "counterargument",
+       "meaning": "opposing point",
+       "example": "A counterargument is the cost.",
+       "id": "argumen tandingan"
+      },
+      {
+       "word": "rebut",
+       "meaning": "to prove a claim wrong",
+       "example": "I will rebut this point.",
+       "id": "membantah"
+      },
+      {
+       "word": "cite",
+       "meaning": "to refer to a source",
+       "example": "Always cite your sources.",
+       "id": "mengutip"
+      },
+      {
+       "word": "paraphrase",
+       "meaning": "to restate in other words",
+       "example": "Paraphrase the original text.",
+       "id": "memparafrasekan"
+      },
+      {
+       "word": "coherent",
+       "meaning": "logical and consistent",
+       "example": "The essay is coherent.",
+       "id": "koheren"
+      }
+     ],
+     "grammar": {
+      "point": "complex sentence structures; cohesive devices",
+      "rule": "Complex sentences: concession + claim: Although some argue that X, the evidence suggests Y. Cohesive devices: moreover, nevertheless, consequently, as a result. Cite: According to Smith (2020)... Paraphrase, don't copy.",
+      "examples": [
+       "Although some argue that remote work harms teamwork, the evidence suggests otherwise.",
+       "Consequently, many firms have adopted flexible policies."
+      ],
+      "exercises": [
+       {
+        "q": "___ some argue that it harms teamwork, the evidence suggests otherwise.",
+        "options": [
+         "Although",
+         "Despite",
+         "Because",
+         "Unless"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The results were clear; ___, firms changed policies.",
+        "options": [
+         "consequently",
+         "although",
+         "despite",
+         "whereas"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ to Smith (2020), productivity increased.",
+        "options": [
+         "Because",
+         "Despite",
+         "Whereas",
+         "According"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Tutor",
+        "t": "Your thesis is clear: remote work improves wellbeing. But your counterargument is thin."
+       },
+       {
+        "s": "Tutor",
+        "t": "Although some claim that it harms teamwork, you need to rebut that with evidence. Cite one study and paraphrase it carefully."
+       },
+       {
+        "s": "Tutor",
+        "t": "Consequently, your conclusion will be more coherent."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is weak in the essay?",
+        "options": [
+         "The title",
+         "The thesis",
+         "The counterargument",
+         "The length"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What should the student do with the study?",
+        "options": [
+         "Copy it exactly",
+         "Cite and paraphrase it",
+         "Ignore it",
+         "Hide it"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Present your essay plan: thesis, two arguments, a counterargument and your rebuttal.",
+      "model_answer": "My thesis is that cities should limit private cars. First, this reduces pollution. Second, it improves public health. Although some argue that it harms business, evidence from other cities suggests otherwise. Consequently, the policy is justified.",
+      "useful_phrases": [
+       "My thesis is that...",
+       "First/Second...",
+       "Although some argue...",
+       "Consequently..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Global Issues",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Climate and policy",
+     "goal": "I can discuss climate policy in detail.",
+     "explanation": "After negative adverbials such as never, rarely, hardly and not only, English uses inversion for emphasis: Never before has the world faced such a challenge. Not only did the accord reduce emissions, but it also created jobs. Use inversion in formal speaking and writing about climate policy.",
+     "vocabulary": [
+      {
+       "word": "mitigation",
+       "meaning": "reducing the harm of something",
+       "example": "Mitigation requires global action.",
+       "id": "mitigasi"
+      },
+      {
+       "word": "carbon neutral",
+       "meaning": "producing no net carbon",
+       "example": "The firm aims to be carbon neutral.",
+       "id": "netral karbon"
+      },
+      {
+       "word": "subsidy",
+       "meaning": "financial help from the government",
+       "example": "Solar power receives subsidies.",
+       "id": "subsidi"
+      },
+      {
+       "word": "accord",
+       "meaning": "formal agreement",
+       "example": "The accord was signed in 2015.",
+       "id": "kesepakatan"
+      },
+      {
+       "word": "adaptation",
+       "meaning": "adjusting to new conditions",
+       "example": "Adaptation is also essential.",
+       "id": "adaptasi"
+      },
+      {
+       "word": "tipping point",
+       "meaning": "point after which change is irreversible",
+       "example": "We may be near a tipping point.",
+       "id": "titik kritis"
+      }
+     ],
+     "grammar": {
+      "point": "inversion after negative adverbials",
+      "rule": "Inversion after negative adverbials: Never/Rarely/Seldom/Hardly/No sooner/Not only/Under no circumstances + auxiliary + subject: Never has the world faced such a threat. Not only did it reduce emissions, but it also created jobs. Hardly had we started when...",
+      "examples": [
+       "Never before has the world faced such a challenge.",
+       "Not only did the accord reduce emissions, but it also created jobs."
+      ],
+      "exercises": [
+       {
+        "q": "Never before ___ the world faced such a threat.",
+        "options": [
+         "has",
+         "did",
+         "have",
+         "is"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Not only ___ it reduce emissions, but it also created jobs.",
+        "options": [
+         "has",
+         "was",
+         "did",
+         "does to"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Hardly ___ the talks started when delegates walked out.",
+        "options": [
+         "had",
+         "did",
+         "have",
+         "were"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Chair",
+        "t": "Minister, is the accord enough?"
+       },
+       {
+        "s": "Minister",
+        "t": "Never before has the world faced such a challenge. Not only did the accord set targets for mitigation, but it also funded adaptation in poor countries."
+       },
+       {
+        "s": "Minister",
+        "t": "However, rarely do subsidies alone change behavior. We may be approaching a tipping point, so carbon neutrality must come sooner."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What did the accord fund?",
+        "options": [
+         "New cars",
+         "Adaptation in poor countries",
+         "Coal plants",
+         "Tourism"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What does the minister say about subsidies?",
+        "options": [
+         "They always work",
+         "They are too small",
+         "They are unnecessary",
+         "They rarely change behavior alone"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Evaluate a climate policy. Use at least two inversions for emphasis.",
+      "model_answer": "Rarely has a policy been so controversial as a carbon tax. Not only does it reduce emissions, but it also raises revenue for mitigation. However, hardly any government has applied it without protest, so subsidies for low-income households are essential.",
+      "useful_phrases": [
+       "Never before has...",
+       "Not only does..., but also...",
+       "Rarely do...",
+       "Hardly had... when..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Migration",
+     "goal": "I can discuss causes and effects of migration.",
+     "explanation": "Participle clauses make descriptions of migration more economical: Forced to leave their homes, many families cross borders. Having arrived, they face new challenges. Seen from this angle, migration is not only a problem but also a source of growth. Learn to talk about refugees, remittances and integration.",
+     "vocabulary": [
+      {
+       "word": "refugee",
+       "meaning": "person forced to leave their country",
+       "example": "Refugees need protection.",
+       "id": "pengungsi"
+      },
+      {
+       "word": "asylum",
+       "meaning": "protection given to refugees",
+       "example": "He applied for asylum.",
+       "id": "suaka"
+      },
+      {
+       "word": "remittance",
+       "meaning": "money sent home by workers abroad",
+       "example": "Remittances support families.",
+       "id": "kiriman uang"
+      },
+      {
+       "word": "integration",
+       "meaning": "joining a community",
+       "example": "Integration takes time.",
+       "id": "integrasi"
+      },
+      {
+       "word": "displacement",
+       "meaning": "forced removal from home",
+       "example": "Displacement affects millions.",
+       "id": "pengungsian"
+      },
+      {
+       "word": "border",
+       "meaning": "line between countries",
+       "example": "Border controls were tightened.",
+       "id": "perbatasan"
+      }
+     ],
+     "grammar": {
+      "point": "participle clauses",
+      "rule": "Present participle (active, same time): Fleeing war, they crossed the border. Perfect participle (earlier): Having arrived, they applied for asylum. Past participle (passive): Forced to leave, many families crossed borders. The subject must be the same in both clauses.",
+      "examples": [
+       "Forced to leave their homes, many families cross borders.",
+       "Having arrived, they applied for asylum."
+      ],
+      "exercises": [
+       {
+        "q": "___ to leave their homes, many families crossed borders.",
+        "options": [
+         "Forcing",
+         "Having forced",
+         "Forced",
+         "To force"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "___ arrived, they applied for asylum.",
+        "options": [
+         "Having",
+         "Be",
+         "Being",
+         "Have"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ from this angle, migration is also a source of growth.",
+        "options": [
+         "Seeing",
+         "Having seen",
+         "To see",
+         "Seen"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Narrator",
+        "t": "Forced to leave their villages by war, millions of people have crossed borders in the last decade."
+       },
+       {
+        "s": "Narrator",
+        "t": "Having arrived in new countries, many apply for asylum, while others send remittances home. Supported by local communities, some integrate quickly."
+       },
+       {
+        "s": "Narrator",
+        "t": "Seen from this angle, migration is not only a challenge but also a resource."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Why did many people leave their villages?",
+        "options": [
+         "War",
+         "Weather",
+         "Tourism",
+         "Work contracts"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What do some send home?",
+        "options": [
+         "Visas",
+         "Remittances",
+         "Letters",
+         "Food"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Discuss the pros and cons of migration. Use at least two participle clauses.",
+      "model_answer": "Forced to leave home, many migrants face a difficult journey. Having arrived, they contribute to the economy by working and sending remittances. Seen as a whole, migration brings both challenges and benefits.",
+      "useful_phrases": [
+       "Forced to..., ...",
+       "Having ..., ...",
+       "Seen from..., ...",
+       "On the one hand... on the other hand..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Inequality",
+     "goal": "I can discuss inequality with nuance.",
+     "explanation": "In extended speech about inequality, use contrast and concession to make a balanced argument: Even though growth has reduced poverty, disparities remain. While the poverty line has fallen, access to services is still unequal. Words like marginalized and redistribute carry strong meanings, so use them accurately.",
+     "vocabulary": [
+      {
+       "word": "disparity",
+       "meaning": "a big difference",
+       "example": "There is a disparity in income.",
+       "id": "kesenjangan"
+      },
+      {
+       "word": "poverty line",
+       "meaning": "income level below which people are poor",
+       "example": "Many live below the poverty line.",
+       "id": "garis kemiskinan"
+      },
+      {
+       "word": "access",
+       "meaning": "ability to use something",
+       "example": "Access to schools is unequal.",
+       "id": "akses"
+      },
+      {
+       "word": "redistribute",
+       "meaning": "to share differently",
+       "example": "Taxes can redistribute wealth.",
+       "id": "mendistribusikan ulang"
+      },
+      {
+       "word": "opportunity",
+       "meaning": "chance",
+       "example": "Education creates opportunity.",
+       "id": "kesempatan"
+      },
+      {
+       "word": "marginalized",
+       "meaning": "pushed to the edge of society",
+       "example": "Marginalized groups need support.",
+       "id": "terpinggirkan"
+      }
+     ],
+     "grammar": {
+      "point": "contrast and concession in extended speech",
+      "rule": "Concession: Even though/Although + clause; Despite/In spite of + noun/-ing; While/Whereas for contrast. Add: Nevertheless, Having said that, Admittedly... that said, ...",
+      "examples": [
+       "Even though growth has reduced poverty, disparities remain.",
+       "Admittedly, redistribution is costly; that said, inequality is costlier."
+      ],
+      "exercises": [
+       {
+        "q": "___ growth has reduced poverty, disparities remain.",
+        "options": [
+         "Despite",
+         "Whereas of",
+         "Even though",
+         "Unless"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "___ the cost, redistribution can be justified.",
+        "options": [
+         "Despite",
+         "Although",
+         "Even though",
+         "While"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Admittedly it is costly; ___, inequality is costlier.",
+        "options": [
+         "that said",
+         "because",
+         "although",
+         "unless"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Economist",
+        "t": "Even though extreme poverty has fallen, disparities in access to health and education remain large."
+       },
+       {
+        "s": "Economist",
+        "t": "Admittedly, redistribution is expensive and politically difficult; that said, marginalized groups gain most from fair opportunity."
+       },
+       {
+        "s": "Economist",
+        "t": "Whereas growth helps in the long run, targeted taxes can reduce inequality sooner."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What remains large?",
+        "options": [
+         "Poverty only",
+         "Inflation",
+         "Prices",
+         "Disparities in access"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Who gains most from fair opportunity?",
+        "options": [
+         "Rich people",
+         "Marginalized groups",
+         "Governments",
+         "Banks"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Argue for a policy to reduce inequality. Use concession and contrast.",
+      "model_answer": "Even though the economy has grown, inequality remains high. Admittedly, redistribution is costly; that said, it gives marginalized groups opportunity. Whereas taxes reduce incomes at the top, investment in education benefits everyone.",
+      "useful_phrases": [
+       "Even though...",
+       "Admittedly..., that said...",
+       "Whereas...",
+       "Despite..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Global cooperation",
+     "goal": "I can discuss international organizations.",
+     "explanation": "To discuss global cooperation, use the subjunctive and 'future in the past' forms: The treaty was supposed to come into force. It was proposed that sanctions be lifted. Talk about diplomacy, sovereignty and humanitarian aid, using clear, formal structures.",
+     "vocabulary": [
+      {
+       "word": "treaty",
+       "meaning": "formal agreement between countries",
+       "example": "The treaty was signed in Paris.",
+       "id": "perjanjian"
+      },
+      {
+       "word": "sanction",
+       "meaning": "punishment imposed on a country",
+       "example": "Economic sanctions were imposed.",
+       "id": "sanksi"
+      },
+      {
+       "word": "alliance",
+       "meaning": "union of countries",
+       "example": "The alliance was strong.",
+       "id": "aliansi"
+      },
+      {
+       "word": "diplomacy",
+       "meaning": "managing relations between countries",
+       "example": "Diplomacy prevented war.",
+       "id": "diplomasi"
+      },
+      {
+       "word": "sovereignty",
+       "meaning": "independent authority of a state",
+       "example": "Sovereignty must be respected.",
+       "id": "kedaulatan"
+      },
+      {
+       "word": "humanitarian",
+       "meaning": "concerned with human welfare",
+       "example": "Humanitarian aid arrived.",
+       "id": "kemanusiaan"
+      }
+     ],
+     "grammar": {
+      "point": "future in the past; subjunctive structures",
+      "rule": "Subjunctive after demand/propose/insist/recommend/it is essential that: It was proposed that sanctions be lifted. They insisted that he resign. Future in the past: was/were going to, would, was to + infinitive: The treaty was to come into force in 2025.",
+      "examples": [
+       "It was proposed that sanctions be lifted.",
+       "The treaty was to come into force in 2025."
+      ],
+      "exercises": [
+       {
+        "q": "It was proposed that sanctions ___ lifted.",
+        "options": [
+         "were",
+         "are",
+         "be",
+         "would to be"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "They insisted that he ___ immediately.",
+        "options": [
+         "resigns",
+         "resigned",
+         "resigning",
+         "resign"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "The treaty ___ to come into force in 2025.",
+        "options": [
+         "was",
+         "did",
+         "has",
+         "is been"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Spokesperson",
+        "t": "The treaty was to come into force next year, but several states demanded that sovereignty be guaranteed."
+       },
+       {
+        "s": "Spokesperson",
+        "t": "It was proposed that sanctions be lifted in stages, and that humanitarian aid be delivered first."
+       },
+       {
+        "s": "Spokesperson",
+        "t": "Diplomacy remains our best tool, and it is essential that all parties return to the table."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What did states demand?",
+        "options": [
+         "That sovereignty be guaranteed",
+         "That sanctions be doubled",
+         "That aid be stopped",
+         "That borders be closed"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What should be delivered first?",
+        "options": [
+         "Weapons",
+         "Humanitarian aid",
+         "Sanctions",
+         "Money"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Propose a global solution to a shared problem. Use the subjunctive.",
+      "model_answer": "I propose that all countries commit to reduce plastic waste. It is essential that wealthy states fund recycling in poorer countries, and that the treaty be binding. Diplomacy, not sanctions, should be the first approach.",
+      "useful_phrases": [
+       "I propose that... be...",
+       "It is essential that...",
+       "I insist/recommend that...",
+       "The treaty was to..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Psychology and Behavior",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Why we do what we do",
+     "goal": "I can explain behavior and motivation.",
+     "explanation": "Cleft sentences and emphatic structures help you focus on what matters most when you explain behavior: What drives us is often habit, not logic. It is our perception that shapes reality. Use words like bias, impulse and cognitive to explain common mental shortcuts.",
+     "vocabulary": [
+      {
+       "word": "motivation",
+       "meaning": "reason for acting",
+       "example": "Motivation matters more than talent.",
+       "id": "motivasi"
+      },
+      {
+       "word": "bias",
+       "meaning": "a tendency to favor one thing",
+       "example": "Confirmation bias affects us.",
+       "id": "bias"
+      },
+      {
+       "word": "habit",
+       "meaning": "something done regularly",
+       "example": "Habits are hard to break.",
+       "id": "kebiasaan"
+      },
+      {
+       "word": "impulse",
+       "meaning": "sudden urge",
+       "example": "I bought it on impulse.",
+       "id": "dorongan"
+      },
+      {
+       "word": "cognitive",
+       "meaning": "related to thinking",
+       "example": "Cognitive biases distort judgment.",
+       "id": "kognitif"
+      },
+      {
+       "word": "perception",
+       "meaning": "way you see things",
+       "example": "Our perception can be wrong.",
+       "id": "persepsi"
+      }
+     ],
+     "grammar": {
+      "point": "emphatic structures and cleft sentences",
+      "rule": "Cleft sentences: It is/was + focus + that/who: It is our perception that shapes reality. Wh-cleft: What drives us is habit. All/The thing/The reason + is...: The reason we buy is impulse. Emphasis with do/does/did: I do think...",
+      "examples": [
+       "What drives us is often habit, not logic.",
+       "It is our perception that shapes reality."
+      ],
+      "exercises": [
+       {
+        "q": "___ drives us is often habit.",
+        "options": [
+         "That",
+         "It",
+         "What",
+         "Which"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "It is our perception ___ shapes reality.",
+        "options": [
+         "that",
+         "what",
+         "which is",
+         "who is"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The reason we buy things ___ impulse.",
+        "options": [
+         "are",
+         "is",
+         "does",
+         "be"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Why do we keep making the same mistakes?"
+       },
+       {
+        "s": "Guest",
+        "t": "What drives us is often habit, not logic. It is confirmation bias that makes us favor information we already believe."
+       },
+       {
+        "s": "Guest",
+        "t": "And the reason we buy things we don't need is often impulse. The thing that helps is slowing down before deciding."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What often drives behavior?",
+        "options": [
+         "Habit",
+         "Logic",
+         "Money",
+         "Knowledge"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What helps reduce impulse buying?",
+        "options": [
+         "Buying more",
+         "Avoiding friends",
+         "Spending less money on food",
+         "Slowing down before deciding"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain a common cognitive bias and give an example. Use two cleft sentences.",
+      "model_answer": "What often misleads us is confirmation bias. It is our tendency to look for information that supports what we already believe. The reason this matters is that we may ignore evidence. For example, someone who dislikes a brand will only notice its failures.",
+      "useful_phrases": [
+       "What... is...",
+       "It is ... that...",
+       "The reason... is...",
+       "For example..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Decision making",
+     "goal": "I can discuss how people make decisions.",
+     "explanation": "Mixed conditionals and wishes link past decisions to present consequences: If I had chosen a different degree, I would be happier now. I wish I had taken more time to decide. Words like trade-off, heuristic and intuition describe how people decide; use them to analyze your own choices.",
+     "vocabulary": [
+      {
+       "word": "heuristic",
+       "meaning": "mental shortcut",
+       "example": "We use heuristics to decide fast.",
+       "id": "heuristik"
+      },
+      {
+       "word": "trade-off",
+       "meaning": "giving up something to get another",
+       "example": "There is a trade-off between speed and quality.",
+       "id": "pertukaran"
+      },
+      {
+       "word": "intuition",
+       "meaning": "immediate feeling",
+       "example": "I trusted my intuition.",
+       "id": "intuisi"
+      },
+      {
+       "word": "rational",
+       "meaning": "based on reason",
+       "example": "It was a rational decision.",
+       "id": "rasional"
+      },
+      {
+       "word": "outcome",
+       "meaning": "result",
+       "example": "The outcome was positive.",
+       "id": "hasil"
+      },
+      {
+       "word": "deliberate",
+       "meaning": "careful and slow",
+       "example": "He made a deliberate choice.",
+       "id": "dipertimbangkan"
+      }
+     ],
+     "grammar": {
+      "point": "mixed conditionals; wishes",
+      "rule": "Mixed conditional: If I had chosen a different degree, I would be happier now. If I weren't so impulsive, I wouldn't have bought it. Wishes: I wish I had taken more time (past regret). I wish I were more patient (present). I wish you would listen (annoyance).",
+      "examples": [
+       "If I had chosen a different degree, I would be happier now.",
+       "I wish I had taken more time to decide."
+      ],
+      "exercises": [
+       {
+        "q": "If I ___ a different degree, I'd be happier now.",
+        "options": [
+         "had chosen",
+         "chose",
+         "would choose",
+         "choose"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I wish I ___ more time to decide.",
+        "options": [
+         "took",
+         "would take",
+         "had taken",
+         "take"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "If I weren't so impulsive, I ___ bought it.",
+        "options": [
+         "wouldn't have",
+         "won't have",
+         "wouldn't",
+         "didn't"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Speaker",
+        "t": "When I chose my degree, I relied on intuition, not on a deliberate analysis of the trade-offs."
+       },
+       {
+        "s": "Speaker",
+        "t": "If I had compared the outcomes, I would be working in a field I love now. I wish I had taken more time."
+       },
+       {
+        "s": "Speaker",
+        "t": "Still, I don't regret everything; the heuristic of following my interests wasn't entirely wrong."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What did the speaker rely on?",
+        "options": [
+         "Analysis",
+         "Intuition",
+         "Advice",
+         "Luck"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What does the speaker wish?",
+        "options": [
+         "That he had a different job",
+         "That he were younger",
+         "That he had more money",
+         "That he had taken more time"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain how you made an important decision. Use a mixed conditional and a wish.",
+      "model_answer": "When I chose my university, I relied on intuition. If I had compared the options more carefully, I would be studying something more practical now. I wish I had spoken to graduates before deciding.",
+      "useful_phrases": [
+       "If I had..., I would be...",
+       "I wish I had...",
+       "I relied on...",
+       "The trade-off was..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Memory and learning",
+     "goal": "I can describe how memory works.",
+     "explanation": "Passive and reporting structures are common when we describe memory research: It is said that we forget most new information within a day. Memories are thought to be consolidated during sleep. Words like encode, retain, recall and retrieval describe how information is stored and used.",
+     "vocabulary": [
+      {
+       "word": "retain",
+       "meaning": "to keep in memory",
+       "example": "I can't retain new words.",
+       "id": "mempertahankan"
+      },
+      {
+       "word": "recall",
+       "meaning": "to remember",
+       "example": "She could not recall his name.",
+       "id": "mengingat"
+      },
+      {
+       "word": "encode",
+       "meaning": "to turn information into memory",
+       "example": "We encode information while we learn.",
+       "id": "menyandikan"
+      },
+      {
+       "word": "forgetting curve",
+       "meaning": "how quickly we forget",
+       "example": "The forgetting curve is steep.",
+       "id": "kurva lupa"
+      },
+      {
+       "word": "repetition",
+       "meaning": "doing again",
+       "example": "Spaced repetition helps.",
+       "id": "pengulangan"
+      },
+      {
+       "word": "retrieval",
+       "meaning": "getting information from memory",
+       "example": "Retrieval practice improves recall.",
+       "id": "pengambilan"
+      }
+     ],
+     "grammar": {
+      "point": "passive and reporting structures",
+      "rule": "Passive reporting: It is said/believed/thought that we forget... / We are said to forget... Memories are thought to be consolidated during sleep. Perfect: have been shown to... Passive with modals: Information can be retained through repetition.",
+      "examples": [
+       "It is said that we forget most new information within a day.",
+       "Memories are thought to be consolidated during sleep."
+      ],
+      "exercises": [
+       {
+        "q": "It is ___ that we forget most new information within a day.",
+        "options": [
+         "said",
+         "say",
+         "saying",
+         "to say"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Memories are thought ___ consolidated during sleep.",
+        "options": [
+         "being",
+         "be",
+         "to be",
+         "been"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Information can ___ retained through repetition.",
+        "options": [
+         "been",
+         "being",
+         "is",
+         "be"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Scientist",
+        "t": "It is believed that we forget most new information within a day, a pattern known as the forgetting curve."
+       },
+       {
+        "s": "Scientist",
+        "t": "However, memories are thought to be consolidated during sleep, and retrieval practice has been shown to improve recall far more than rereading."
+       },
+       {
+        "s": "Scientist",
+        "t": "Information can be retained for years if it is reviewed at spaced intervals."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What improves recall most?",
+        "options": [
+         "Rereading",
+         "Retrieval practice",
+         "Sleeping less",
+         "Taking notes only"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "When are memories consolidated?",
+        "options": [
+         "During sleep",
+         "While eating",
+         "While reading",
+         "In class"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give tips for improving memory. Use passive reporting structures.",
+      "model_answer": "It is said that we forget most things quickly, but memory can be improved. Retrieval practice has been shown to be effective, and memories are thought to be consolidated during sleep. Information can be retained if it is reviewed at spaced intervals.",
+      "useful_phrases": [
+       "It is said/believed that...",
+       "... has been shown to...",
+       "... is thought to be...",
+       "Information can be..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Wellbeing",
+     "goal": "I can discuss mental wellbeing in depth.",
+     "explanation": "To speculate about wellbeing, use advanced modals: She might well be suffering from burnout. He can't have been coping well. It could be that stigma prevents people from seeking therapy. Words like resilience, mindfulness and coping describe how people handle difficulty.",
+     "vocabulary": [
+      {
+       "word": "resilience",
+       "meaning": "ability to recover from difficulty",
+       "example": "Resilience can be built.",
+       "id": "ketahanan mental"
+      },
+      {
+       "word": "burnout",
+       "meaning": "exhaustion from overwork",
+       "example": "She experienced burnout.",
+       "id": "kelelahan kerja"
+      },
+      {
+       "word": "mindfulness",
+       "meaning": "focusing on the present moment",
+       "example": "Mindfulness reduces stress.",
+       "id": "kesadaran penuh"
+      },
+      {
+       "word": "coping",
+       "meaning": "managing difficulty",
+       "example": "He is coping well.",
+       "id": "mengatasi"
+      },
+      {
+       "word": "stigma",
+       "meaning": "shame attached to something",
+       "example": "Stigma stops people asking for help.",
+       "id": "stigma"
+      },
+      {
+       "word": "therapy",
+       "meaning": "treatment for mental health",
+       "example": "Therapy helped her.",
+       "id": "terapi"
+      }
+     ],
+     "grammar": {
+      "point": "advanced modals for speculation",
+      "rule": "Speculation: might well / may well be (quite possible), must have been (very sure), can't/couldn't have been (sure not), could have been (possible past), it could be that... Perfect continuous: must have been struggling.",
+      "examples": [
+       "She might well be suffering from burnout.",
+       "He can't have been coping well."
+      ],
+      "exercises": [
+       {
+        "q": "She ___ well be suffering from burnout.",
+        "options": [
+         "might",
+         "must",
+         "will",
+         "does"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "He ___ have been coping well; he looked exhausted.",
+        "options": [
+         "must",
+         "might to",
+         "should",
+         "can't"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "It ___ be that stigma stops people from seeking therapy.",
+        "options": [
+         "can to",
+         "will to",
+         "could",
+         "does"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Counselor",
+        "t": "How long have you felt like this?"
+       },
+       {
+        "s": "Client",
+        "t": "For months. I think it might well be burnout. I can't have been coping well; I didn't notice how bad it was."
+       },
+       {
+        "s": "Counselor",
+        "t": "It could be that stigma stopped you from seeking help. Mindfulness and therapy can build resilience."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the client think he has?",
+        "options": [
+         "Burnout",
+         "A cold",
+         "Boredom",
+         "Jealousy"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What can build resilience?",
+        "options": [
+         "More work",
+         "Mindfulness and therapy",
+         "Sleeping less",
+         "Avoiding friends"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Talk about ways to build resilience. Use at least two speculation modals.",
+      "model_answer": "People who bounce back may well have strong support networks. It could be that mindfulness helps because it reduces rumination. Someone who copes badly might have been under pressure for too long. Therapy can also build resilience.",
+      "useful_phrases": [
+       "might well...",
+       "It could be that...",
+       "must/can't have been...",
+       "Resilience can be built by..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
