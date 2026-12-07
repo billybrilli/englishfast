@@ -51,6 +51,8 @@ Graded test, same skills as the placement test, but questions are specific to th
 
 ## Unit and lesson template
 
+Every unit has 4 lessons. Unit numbers restart at 1 inside each level. Curriculum files: `curriculum/level-XX.json`.
+
 Every unit has a theme. Each lesson = explanation, vocabulary, grammar, listening, speaking (writing task and dictation removed). Speaking in every unit has pronunciation scoring.
 
 Example: Unit 13 "Manners and etiquette"
@@ -76,6 +78,10 @@ Numbered levels with roadmap 1 to 16, level-up certificate and badge, AI feedbac
 ## AI Class (new idea, to decide)
 
 Conversation with an AI, paid with credit points that can be topped up. Cost model: credits per minute, a small monthly allowance in the paid plan, session length and daily caps, and a price set after measuring real cost per minute (speech-to-text, language model, text-to-speech, plus Azure pronunciation scoring per audio minute).
+
+## Tech stack
+
+Next.js + Supabase (see `06-tech-and-data-model.md`).
 
 ## Open items
 

@@ -2,16 +2,36 @@
 
 All-in-one English learning platform. Learners take a placement test, get a CEFR band plus a numeric level (1 to 16, for example "B1 Level 6"), study themed units, and pass a graded level-up test to move on.
 
-This repository holds the research, product decisions and (later) the code.
+This repository holds the research, product decisions, curriculum, placement test bank and (later) the code.
 
 ## Docs
 
-- [docs/01-product-decisions.md](docs/01-product-decisions.md): confirmed decisions, level map, flow, placement test, pricing
-- [docs/02-volingo-teardown.md](docs/02-volingo-teardown.md): feature inventory of the reference site app.volingo.my.id
-- [docs/03-ef-english-live-review.md](docs/03-ef-english-live-review.md): structure review of school.englishlive.ef.com
+| File | Content |
+|---|---|
+| docs/01-product-decisions.md | Confirmed decisions, level map, flow, pricing |
+| docs/02-volingo-teardown.md | Feature inventory of app.volingo.my.id |
+| docs/03-ef-english-live-review.md | Structure review of school.englishlive.ef.com |
+| docs/04-scoring-and-levels.md | Placement scoring and score-to-level mapping (provisional) |
+| docs/05-level-up-test.md | Level-up test specification |
+| docs/06-tech-and-data-model.md | Tech stack (Next.js + Supabase), data model, build order |
+| docs/07-content-guidelines.md | Lesson template and writing rules |
 
-Reference sites are studied for structure and ideas only. All lesson text, audio, images and questions on this platform are written from scratch.
+## Material
+
+| Folder | Content |
+|---|---|
+| curriculum/level-01.json to level-16.json | 16 levels, 52 units, 208 lessons: theme, goal, grammar, vocabulary, listening task, speaking task |
+| curriculum/OVERVIEW.md | Readable list of every unit and lesson |
+| placement/set-1.json to set-3.json | Placement test bank: 3 sets of 30 questions (grammar 9, vocabulary 5, reading 3, listening 8, speaking 5; 5 per CEFR band) |
+
+## Structure
+
+- Levels 1 to 4 (A1 and A2): 4 units each. Levels 5 to 16 (B1 to C2): 3 units each. Every unit has 4 lessons.
+- Unit numbers restart at 1 inside each level.
+- Each lesson: explanation, vocabulary, grammar, listening, speaking.
+
+Reference sites were studied for structure and ideas only. All lesson text, audio scripts and questions here are written from scratch.
 
 ## Status
 
-Research and planning. No application code yet.
+Material first, build next. The curriculum map and the placement bank are complete. Full lesson exercises (vocabulary lists, grammar practice, listening audio, quiz items) are written level by level during the build, and the level-up test banks (90 questions per level) are still to write.
