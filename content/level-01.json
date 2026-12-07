@@ -1,0 +1,2218 @@
+{
+ "level": 1,
+ "cefr": "A1",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "New Environment",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Introducing yourself",
+     "goal": "I can say my name, age and where I live.",
+     "explanation": "When you meet someone new, you say hello and give your name. In English we use the verb 'be' to say who we are, how old we are and where we live. Say it slowly and smile. Today you will learn to introduce yourself in four short sentences.",
+     "vocabulary": [
+      {
+       "word": "hello",
+       "meaning": "a word you say when you meet someone",
+       "example": "Hello, my name is Sara.",
+       "id": "halo"
+      },
+      {
+       "word": "goodbye",
+       "meaning": "a word you say when you leave",
+       "example": "Goodbye, see you tomorrow.",
+       "id": "selamat tinggal"
+      },
+      {
+       "word": "name",
+       "meaning": "what people call you",
+       "example": "My name is Budi.",
+       "id": "nama"
+      },
+      {
+       "word": "age",
+       "meaning": "how many years old you are",
+       "example": "My age is twenty-five.",
+       "id": "umur"
+      },
+      {
+       "word": "live",
+       "meaning": "to have your home in a place",
+       "example": "I live in Bandung.",
+       "id": "tinggal"
+      },
+      {
+       "word": "nice",
+       "meaning": "good and pleasant",
+       "example": "Nice to meet you.",
+       "id": "menyenangkan"
+      }
+     ],
+     "grammar": {
+      "point": "be (am/is/are) statements",
+      "rule": "Use am with I, is with he/she/it, and are with you/we/they. In speech we often say I'm, he's, they're.",
+      "examples": [
+       "I am Rina. I'm 22.",
+       "She is from Jakarta. They are my friends."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ a student.",
+        "options": [
+         "is",
+         "are",
+         "be",
+         "am"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "She ___ 30 years old.",
+        "options": [
+         "am",
+         "is",
+         "are",
+         "be"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "We ___ from Indonesia.",
+        "options": [
+         "are",
+         "is",
+         "am",
+         "be"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ana",
+        "t": "Hello! I'm Ana."
+       },
+       {
+        "s": "Ben",
+        "t": "Hi, Ana. My name is Ben. Nice to meet you."
+       },
+       {
+        "s": "Ana",
+        "t": "Nice to meet you too. Where do you live, Ben?"
+       },
+       {
+        "s": "Ben",
+        "t": "I live in Surabaya. And you?"
+       },
+       {
+        "s": "Ana",
+        "t": "I live in Bali."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the man's name?",
+        "options": [
+         "Ben",
+         "Ana",
+         "Bali",
+         "Surabaya"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Where does Ana live?",
+        "options": [
+         "In Surabaya",
+         "In Jakarta",
+         "In Bali",
+         "In Bandung"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Introduce yourself in four sentences: your name, your age, where you live, and say 'nice to meet you'.",
+      "model_answer": "Hello, my name is Dewi. I am twenty-four years old. I live in Yogyakarta. Nice to meet you.",
+      "useful_phrases": [
+       "My name is...",
+       "I am ... years old.",
+       "I live in...",
+       "Nice to meet you."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Spelling and numbers",
+     "goal": "I can spell my name and say phone numbers.",
+     "explanation": "The English alphabet has 26 letters. You use it to spell your name, your email and your address. Numbers help you say a phone number or your age. Practice saying each letter clearly and say phone numbers one digit at a time.",
+     "vocabulary": [
+      {
+       "word": "alphabet",
+       "meaning": "all the letters of a language",
+       "example": "The English alphabet has 26 letters.",
+       "id": "abjad"
+      },
+      {
+       "word": "number",
+       "meaning": "a word like one, two, three",
+       "example": "What is your phone number?",
+       "id": "nomor"
+      },
+      {
+       "word": "phone",
+       "meaning": "a device to call people",
+       "example": "My phone is new.",
+       "id": "telepon"
+      },
+      {
+       "word": "spell",
+       "meaning": "to say the letters of a word",
+       "example": "Can you spell your name?",
+       "id": "mengeja"
+      },
+      {
+       "word": "address",
+       "meaning": "where you live",
+       "example": "My address is 5 Main Street.",
+       "id": "alamat"
+      },
+      {
+       "word": "email",
+       "meaning": "a message you send by computer",
+       "example": "My email is on the form.",
+       "id": "email"
+      }
+     ],
+     "grammar": {
+      "point": "question words what, how; numbers 0-100",
+      "rule": "Ask What is...? for information and How do you...? for ways to do things. Numbers 0-100: say the tens then the units, like thirty-five.",
+      "examples": [
+       "What is your name? How do you spell it?",
+       "My number is zero eight one two."
+      ],
+      "exercises": [
+       {
+        "q": "___ is your phone number?",
+        "options": [
+         "What",
+         "Who",
+         "Where",
+         "How"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How do you ___ your name?",
+        "options": [
+         "spelling",
+         "spells",
+         "to spell",
+         "spell"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "I am ___ years old. (35)",
+        "options": [
+         "thirty-five",
+         "thirteen-five",
+         "three-five",
+         "fifty-three"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Clerk",
+        "t": "What is your name, please?"
+       },
+       {
+        "s": "Lina",
+        "t": "Lina Putri."
+       },
+       {
+        "s": "Clerk",
+        "t": "How do you spell Putri?"
+       },
+       {
+        "s": "Lina",
+        "t": "P-U-T-R-I."
+       },
+       {
+        "s": "Clerk",
+        "t": "And your phone number?"
+       },
+       {
+        "s": "Lina",
+        "t": "Zero eight one, two three four, five six seven."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How does Lina spell her family name?",
+        "options": [
+         "P-U-T-R-E",
+         "P-U-T-R-I",
+         "B-U-T-R-I",
+         "P-O-T-R-I"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What does the clerk ask for last?",
+        "options": [
+         "An address",
+         "An email",
+         "A phone number",
+         "An age"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Spell your name letter by letter and say your phone number.",
+      "model_answer": "My name is Rudi. That's R-U-D-I. My phone number is zero eight one two, three four five, six seven eight.",
+      "useful_phrases": [
+       "My name is...",
+       "That's...",
+       "My phone number is...",
+       "Can you repeat that, please?"
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Meeting new people",
+     "goal": "I can introduce a friend to another person.",
+     "explanation": "We often introduce friends to each other. Use 'this is' for one person and 'these are' for more than one. Use my, your, his and her to show who something or someone belongs to. Keep your voice friendly.",
+     "vocabulary": [
+      {
+       "word": "friend",
+       "meaning": "a person you like and know well",
+       "example": "This is my friend, Tom.",
+       "id": "teman"
+      },
+      {
+       "word": "colleague",
+       "meaning": "a person you work with",
+       "example": "She is my colleague.",
+       "id": "rekan kerja"
+      },
+      {
+       "word": "neighbor",
+       "meaning": "a person who lives near you",
+       "example": "My neighbor is kind.",
+       "id": "tetangga"
+      },
+      {
+       "word": "teacher",
+       "meaning": "a person who teaches",
+       "example": "His teacher is Mr Lee.",
+       "id": "guru"
+      },
+      {
+       "word": "student",
+       "meaning": "a person who studies",
+       "example": "They are students.",
+       "id": "pelajar"
+      },
+      {
+       "word": "boss",
+       "meaning": "the person in charge at work",
+       "example": "Her boss is very nice.",
+       "id": "atasan"
+      }
+     ],
+     "grammar": {
+      "point": "this is/these are; possessive adjectives my, your, his, her",
+      "rule": "This is + one person. These are + more than one. My = I, your = you, his = he, her = she.",
+      "examples": [
+       "This is my friend. His name is Ali.",
+       "These are my colleagues. Their names are Sam and Eka."
+      ],
+      "exercises": [
+       {
+        "q": "This ___ my neighbor.",
+        "options": [
+         "are",
+         "is",
+         "am",
+         "be"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Meet Ria. ___ name is Ria; she is my teacher.",
+        "options": [
+         "Her",
+         "His",
+         "Your",
+         "My"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ are my cousins, Dani and Ayu.",
+        "options": [
+         "These",
+         "This",
+         "That",
+         "It"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Mark",
+        "t": "Hi, Nina! This is my friend, Joe."
+       },
+       {
+        "s": "Nina",
+        "t": "Hello, Joe. Nice to meet you."
+       },
+       {
+        "s": "Joe",
+        "t": "Nice to meet you too. Are you Mark's colleague?"
+       },
+       {
+        "s": "Nina",
+        "t": "No, I'm his neighbor."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Who is Joe?",
+        "options": [
+         "Mark's boss",
+         "Nina's teacher",
+         "Mark's friend",
+         "Nina's cousin"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Who is Nina?",
+        "options": [
+         "Mark's colleague",
+         "Joe's sister",
+         "Joe's boss",
+         "Mark's neighbor"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Introduce a friend to a classmate. Say your friend's name and one thing about him or her.",
+      "model_answer": "Hi, Rani. This is my friend, Fajar. He is a student. Fajar, this is Rani. She is my neighbor.",
+      "useful_phrases": [
+       "This is my friend...",
+       "He/She is...",
+       "Nice to meet you.",
+       "Her/His name is..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Where are you from?",
+     "goal": "I can say my country and nationality.",
+     "explanation": "People often ask where you come from. In English we answer with a short sentence: 'I'm from Indonesia.' We also ask be-questions such as 'Are you from Japan?' and give short answers: 'Yes, I am' or 'No, I'm not'.",
+     "vocabulary": [
+      {
+       "word": "country",
+       "meaning": "a nation, like Indonesia",
+       "example": "Which country are you from?",
+       "id": "negara"
+      },
+      {
+       "word": "city",
+       "meaning": "a big town",
+       "example": "Surabaya is a big city.",
+       "id": "kota"
+      },
+      {
+       "word": "nationality",
+       "meaning": "the country you belong to",
+       "example": "My nationality is Indonesian.",
+       "id": "kebangsaan"
+      },
+      {
+       "word": "Indonesia",
+       "meaning": "a country in Southeast Asia",
+       "example": "I'm from Indonesia.",
+       "id": "Indonesia"
+      },
+      {
+       "word": "Japan",
+       "meaning": "a country in East Asia",
+       "example": "He is from Japan.",
+       "id": "Jepang"
+      },
+      {
+       "word": "Brazil",
+       "meaning": "a country in South America",
+       "example": "They are from Brazil.",
+       "id": "Brasil"
+      }
+     ],
+     "grammar": {
+      "point": "be questions and short answers",
+      "rule": "For questions, put am/is/are before the subject: Are you from Japan? Short answers: Yes, I am. / No, I'm not. Yes, he is. / No, she isn't.",
+      "examples": [
+       "Are you from Brazil? No, I'm not. I'm from Indonesia.",
+       "Is he Japanese? Yes, he is."
+      ],
+      "exercises": [
+       {
+        "q": "___ you from Japan?",
+        "options": [
+         "Is",
+         "Am",
+         "Are",
+         "Do"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Is she from Brazil? No, she ___.",
+        "options": [
+         "aren't",
+         "isn't",
+         "am not",
+         "don't"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Where ___ you from?",
+        "options": [
+         "is",
+         "am",
+         "do",
+         "are"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Yuki",
+        "t": "Hi! Are you from Indonesia?"
+       },
+       {
+        "s": "Adi",
+        "t": "Yes, I am. I'm from Medan. Are you Chinese?"
+       },
+       {
+        "s": "Yuki",
+        "t": "No, I'm not. I'm from Japan. I'm from Osaka."
+       },
+       {
+        "s": "Adi",
+        "t": "Osaka is a great city!"
+       }
+      ],
+      "questions": [
+       {
+        "q": "Where is Adi from?",
+        "options": [
+         "Medan",
+         "Osaka",
+         "Brazil",
+         "Bali"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Is Yuki Chinese?",
+        "options": [
+         "No, she isn't",
+         "Yes, she is",
+         "Yes, she does",
+         "We don't know"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask your partner where he or she is from, then answer the same question about yourself.",
+      "model_answer": "Where are you from? I'm from Malang in Indonesia. Are you from Jakarta? No, I'm not. I'm from Bandung.",
+      "useful_phrases": [
+       "Where are you from?",
+       "I'm from...",
+       "Are you from...?",
+       "Yes, I am. / No, I'm not."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Daily Life",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "My daily routine",
+     "goal": "I can describe my day with simple sentences.",
+     "explanation": "Your daily routine is what you do every day. In English we use the present simple for habits. For I, you, we and they, we use the base verb: I wake up, we eat, they work. Use first, then and after that to put actions in order.",
+     "vocabulary": [
+      {
+       "word": "wake up",
+       "meaning": "to stop sleeping",
+       "example": "I wake up at six.",
+       "id": "bangun"
+      },
+      {
+       "word": "eat breakfast",
+       "meaning": "to have the first meal of the day",
+       "example": "We eat breakfast at home.",
+       "id": "sarapan"
+      },
+      {
+       "word": "go to work",
+       "meaning": "to travel to your job",
+       "example": "They go to work by bus.",
+       "id": "pergi bekerja"
+      },
+      {
+       "word": "study",
+       "meaning": "to learn from books or lessons",
+       "example": "I study English at night.",
+       "id": "belajar"
+      },
+      {
+       "word": "sleep",
+       "meaning": "to rest with your eyes closed",
+       "example": "I sleep at ten.",
+       "id": "tidur"
+      },
+      {
+       "word": "shower",
+       "meaning": "to wash under water",
+       "example": "I shower every morning.",
+       "id": "mandi"
+      }
+     ],
+     "grammar": {
+      "point": "present simple I/you/we/they",
+      "rule": "Present simple for habits: I/you/we/they + base verb. For negatives use don't + base verb.",
+      "examples": [
+       "I wake up at six and eat breakfast.",
+       "We don't go to work on Sunday."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ up at six every day.",
+        "options": [
+         "wakes",
+         "waking",
+         "woke",
+         "wake"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "They ___ breakfast at home.",
+        "options": [
+         "eat",
+         "eats",
+         "eating",
+         "ate"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "We ___ work on Sunday.",
+        "options": [
+         "doesn't",
+         "not",
+         "don't",
+         "aren't"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "What is your day like, Dian?"
+       },
+       {
+        "s": "Dian",
+        "t": "I wake up at five. I shower and eat breakfast."
+       },
+       {
+        "s": "Host",
+        "t": "Then?"
+       },
+       {
+        "s": "Dian",
+        "t": "I go to work by train. I study English in the evening and sleep at ten."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How does Dian go to work?",
+        "options": [
+         "By bus",
+         "By train",
+         "By car",
+         "On foot"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What does she do in the evening?",
+        "options": [
+         "She studies English",
+         "She goes to work",
+         "She eats breakfast",
+         "She showers"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Tell what you do every morning, in order. Use first, then and after that.",
+      "model_answer": "First, I wake up at six. Then I shower. After that I eat breakfast. At seven I go to work.",
+      "useful_phrases": [
+       "First, I...",
+       "Then I...",
+       "After that, I...",
+       "Every morning, I..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Telling the time",
+     "goal": "I can ask and say the time.",
+     "explanation": "To tell the time, ask 'What time is it?' We say 'It's three o'clock' for the hour, 'half past three' for 3:30 and 'a quarter past' for 3:15. Use 'at' with a time: I start work at nine. Practice with morning, afternoon and evening.",
+     "vocabulary": [
+      {
+       "word": "o'clock",
+       "meaning": "exact hour",
+       "example": "It's five o'clock.",
+       "id": "tepat jam"
+      },
+      {
+       "word": "half",
+       "meaning": "30 minutes",
+       "example": "It's half past two.",
+       "id": "setengah"
+      },
+      {
+       "word": "quarter",
+       "meaning": "15 minutes",
+       "example": "It's a quarter to six.",
+       "id": "seperempat"
+      },
+      {
+       "word": "morning",
+       "meaning": "before noon",
+       "example": "I study in the morning.",
+       "id": "pagi"
+      },
+      {
+       "word": "afternoon",
+       "meaning": "from noon to evening",
+       "example": "We eat lunch in the afternoon.",
+       "id": "siang/sore"
+      },
+      {
+       "word": "evening",
+       "meaning": "the end of the day",
+       "example": "I watch TV in the evening.",
+       "id": "malam"
+      }
+     ],
+     "grammar": {
+      "point": "What time...? at + time; o'clock, half past",
+      "rule": "Ask What time...? Answer with at + time: I start at nine o'clock. Use half past / quarter past / quarter to.",
+      "examples": [
+       "What time do you start? I start at 8:30, half past eight.",
+       "The class finishes at a quarter to five."
+      ],
+      "exercises": [
+       {
+        "q": "What ___ is it?",
+        "options": [
+         "time",
+         "hour",
+         "clock",
+         "o'clock"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I start work ___ nine o'clock.",
+        "options": [
+         "at",
+         "in",
+         "on",
+         "to"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "3:30 is ___ three.",
+        "options": [
+         "half to",
+         "quarter past",
+         "half past",
+         "o'clock"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Voice",
+        "t": "Attention please. The train to Bandung leaves at ten fifteen."
+       },
+       {
+        "s": "Voice",
+        "t": "The next bus to the airport is at half past eleven."
+       },
+       {
+        "s": "Voice",
+        "t": "The museum closes at five o'clock."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When does the train to Bandung leave?",
+        "options": [
+         "At 10:50",
+         "At 11:30",
+         "At 5:00",
+         "At 10:15"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What time does the museum close?",
+        "options": [
+         "At half past five",
+         "At five o'clock",
+         "At four",
+         "At eleven"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say what time you start and finish your day.",
+      "model_answer": "I wake up at six o'clock. I start work at half past eight. I finish at five o'clock and I go home at a quarter past five.",
+      "useful_phrases": [
+       "I start at...",
+       "I finish at...",
+       "It's half past...",
+       "at a quarter to..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "How often do you...?",
+     "goal": "I can say how often I do things.",
+     "explanation": "We use adverbs of frequency to say how often we do things. Always means every time; never means not at all. They go before the main verb but after be: I usually walk to work; she is always late. Use them to talk about your habits.",
+     "vocabulary": [
+      {
+       "word": "always",
+       "meaning": "every time",
+       "example": "I always drink water.",
+       "id": "selalu"
+      },
+      {
+       "word": "usually",
+       "meaning": "most of the time",
+       "example": "I usually walk to school.",
+       "id": "biasanya"
+      },
+      {
+       "word": "often",
+       "meaning": "many times",
+       "example": "We often eat out.",
+       "id": "sering"
+      },
+      {
+       "word": "sometimes",
+       "meaning": "not every time",
+       "example": "I sometimes read at night.",
+       "id": "kadang-kadang"
+      },
+      {
+       "word": "never",
+       "meaning": "not at any time",
+       "example": "He never eats meat.",
+       "id": "tidak pernah"
+      },
+      {
+       "word": "every day",
+       "meaning": "each day",
+       "example": "I study every day.",
+       "id": "setiap hari"
+      }
+     ],
+     "grammar": {
+      "point": "adverbs of frequency: always, usually, sometimes, never",
+      "rule": "Adverbs of frequency go before the main verb: I always get up early. After be: He is never late. Order: always > usually > often > sometimes > never.",
+      "examples": [
+       "I usually have tea in the morning.",
+       "She is sometimes late."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ drink coffee at night. (0%)",
+        "options": [
+         "always",
+         "usually",
+         "never",
+         "often"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "He ___ walks to work. (every day)",
+        "options": [
+         "always",
+         "never",
+         "sometimes",
+         "rarely"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She is ___ late for class. (not every time)",
+        "options": [
+         "never",
+         "sometimes",
+         "always",
+         "every"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Interviewer",
+        "t": "How often do you exercise, Tomi?"
+       },
+       {
+        "s": "Tomi",
+        "t": "I usually run twice a week."
+       },
+       {
+        "s": "Interviewer",
+        "t": "And do you eat fast food?"
+       },
+       {
+        "s": "Tomi",
+        "t": "Sometimes. But I never drink soda."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How often does Tomi run?",
+        "options": [
+         "Twice a week",
+         "Every day",
+         "Never",
+         "Once a month"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does Tomi never drink?",
+        "options": [
+         "Coffee",
+         "Water",
+         "Tea",
+         "Soda"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Talk about three habits and say how often you do them.",
+      "model_answer": "I always drink water in the morning. I often walk to work. I sometimes watch movies on Sunday.",
+      "useful_phrases": [
+       "I always...",
+       "I usually...",
+       "I sometimes...",
+       "I never..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Days and weekends",
+     "goal": "I can talk about the days of the week and weekend activities.",
+     "explanation": "On weekends we relax, visit family or cook. When we talk about one person (he, she, it), we add -s to the verb: she cooks, he visits. We use on with days: on Saturday, on Sunday. Practice by describing a typical weekend.",
+     "vocabulary": [
+      {
+       "word": "Monday",
+       "meaning": "first day of the working week",
+       "example": "I work on Monday.",
+       "id": "Senin"
+      },
+      {
+       "word": "Friday",
+       "meaning": "fifth day of the week",
+       "example": "We relax on Friday evening.",
+       "id": "Jumat"
+      },
+      {
+       "word": "weekend",
+       "meaning": "Saturday and Sunday",
+       "example": "I rest at the weekend.",
+       "id": "akhir pekan"
+      },
+      {
+       "word": "relax",
+       "meaning": "to rest and feel calm",
+       "example": "She relaxes at home.",
+       "id": "bersantai"
+      },
+      {
+       "word": "visit",
+       "meaning": "to go and see a person or place",
+       "example": "He visits his grandmother.",
+       "id": "mengunjungi"
+      },
+      {
+       "word": "cook",
+       "meaning": "to prepare food",
+       "example": "My father cooks on Sunday.",
+       "id": "memasak"
+      }
+     ],
+     "grammar": {
+      "point": "present simple he/she/it; on + day",
+      "rule": "With he/she/it add -s or -es: she cooks, he watches. Negatives: doesn't + base verb. Use on + day.",
+      "examples": [
+       "She visits her family on Saturday.",
+       "He doesn't work on Sunday."
+      ],
+      "exercises": [
+       {
+        "q": "She ___ dinner on Sunday.",
+        "options": [
+         "cooks",
+         "cook",
+         "cooking",
+         "cooked"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "He ___ work on Saturday.",
+        "options": [
+         "don't",
+         "isn't",
+         "doesn't",
+         "not"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "We relax ___ Sunday.",
+        "options": [
+         "at",
+         "on",
+         "in",
+         "to"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Maya",
+        "t": "What do you do at the weekend, Joni?"
+       },
+       {
+        "s": "Joni",
+        "t": "On Saturday I clean the house. On Sunday my sister visits."
+       },
+       {
+        "s": "Maya",
+        "t": "Does she cook?"
+       },
+       {
+        "s": "Joni",
+        "t": "Yes, she cooks lunch for the family."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Who visits on Sunday?",
+        "options": [
+         "His mother",
+         "His friend",
+         "His boss",
+         "His sister"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What does she do?",
+        "options": [
+         "She cooks lunch",
+         "She cleans the house",
+         "She works",
+         "She studies"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe your usual Saturday from morning to night.",
+      "model_answer": "On Saturday I wake up late. In the morning I clean my room. In the afternoon I visit my friend. In the evening I cook dinner and relax.",
+      "useful_phrases": [
+       "On Saturday I...",
+       "In the morning...",
+       "In the afternoon...",
+       "In the evening..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Home and Family",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "My family",
+     "goal": "I can name family members and say how many people are in my family.",
+     "explanation": "To talk about family we use have/has and the possessive 's. Use have with I, you, we and they, and has with he, she and it. Add 's to a name to show who someone belongs to: Rina's mother. Look at a family photo and describe it.",
+     "vocabulary": [
+      {
+       "word": "mother",
+       "meaning": "female parent",
+       "example": "My mother is a nurse.",
+       "id": "ibu"
+      },
+      {
+       "word": "father",
+       "meaning": "male parent",
+       "example": "My father works in a bank.",
+       "id": "ayah"
+      },
+      {
+       "word": "sister",
+       "meaning": "girl in your family",
+       "example": "I have one sister.",
+       "id": "saudara perempuan"
+      },
+      {
+       "word": "brother",
+       "meaning": "boy in your family",
+       "example": "His brother is tall.",
+       "id": "saudara laki-laki"
+      },
+      {
+       "word": "grandmother",
+       "meaning": "mother of your parent",
+       "example": "My grandmother lives with us.",
+       "id": "nenek"
+      },
+      {
+       "word": "cousin",
+       "meaning": "child of your uncle or aunt",
+       "example": "Her cousin is my age.",
+       "id": "sepupu"
+      }
+     ],
+     "grammar": {
+      "point": "have/has; possessive 's",
+      "rule": "I/you/we/they have; he/she/it has. Possessive 's shows belonging: Anna's brother, my father's car.",
+      "examples": [
+       "I have two sisters. She has a brother.",
+       "This is Dina's mother."
+      ],
+      "exercises": [
+       {
+        "q": "She ___ two brothers.",
+        "options": [
+         "have",
+         "is",
+         "has",
+         "haves"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "They ___ a big family.",
+        "options": [
+         "has",
+         "have",
+         "having",
+         "are"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "This is ___ mother.",
+        "options": [
+         "Tinas",
+         "Tina is",
+         "Tina",
+         "Tina's"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Eka",
+        "t": "This is my family. This is my father and this is my mother."
+       },
+       {
+        "s": "Lee",
+        "t": "Do you have brothers or sisters?"
+       },
+       {
+        "s": "Eka",
+        "t": "I have one brother and two sisters."
+       },
+       {
+        "s": "Lee",
+        "t": "And who is this?"
+       },
+       {
+        "s": "Eka",
+        "t": "That's my grandmother. She lives with us."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How many sisters does Eka have?",
+        "options": [
+         "Two",
+         "One",
+         "Three",
+         "None"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Who lives with Eka?",
+        "options": [
+         "Her grandmother",
+         "Her cousin",
+         "Her teacher",
+         "Her boss"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe your family in five sentences.",
+      "model_answer": "I have a small family. I have a mother, a father and one brother. My brother's name is Reza. My grandmother lives with us. I love my family.",
+      "useful_phrases": [
+       "I have...",
+       "My ... is called...",
+       "He/She has...",
+       "We live..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "My home",
+     "goal": "I can describe the rooms in my home.",
+     "explanation": "We describe a home with there is and there are. Use there is for one thing and there are for many. Prepositions like in, on and next to tell us where things are. Think of your favorite room and tell what is in it.",
+     "vocabulary": [
+      {
+       "word": "kitchen",
+       "meaning": "room where you cook",
+       "example": "There is a fridge in the kitchen.",
+       "id": "dapur"
+      },
+      {
+       "word": "bedroom",
+       "meaning": "room where you sleep",
+       "example": "My bedroom is small.",
+       "id": "kamar tidur"
+      },
+      {
+       "word": "bathroom",
+       "meaning": "room where you wash",
+       "example": "The bathroom is next to my room.",
+       "id": "kamar mandi"
+      },
+      {
+       "word": "sofa",
+       "meaning": "soft seat for many people",
+       "example": "There is a sofa in the living room.",
+       "id": "sofa"
+      },
+      {
+       "word": "table",
+       "meaning": "furniture with a flat top",
+       "example": "The books are on the table.",
+       "id": "meja"
+      },
+      {
+       "word": "window",
+       "meaning": "opening in a wall with glass",
+       "example": "There is a window next to the door.",
+       "id": "jendela"
+      }
+     ],
+     "grammar": {
+      "point": "there is/there are; prepositions in, on, next to",
+      "rule": "There is + singular noun; there are + plural noun. Prepositions: in (inside), on (on top), next to (beside).",
+      "examples": [
+       "There is a sofa in the living room.",
+       "There are two chairs next to the table."
+      ],
+      "exercises": [
+       {
+        "q": "There ___ a bed in my room.",
+        "options": [
+         "are",
+         "am",
+         "is",
+         "be"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "There ___ three windows.",
+        "options": [
+         "is",
+         "are",
+         "has",
+         "have"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The lamp is ___ the table.",
+        "options": [
+         "on",
+         "at",
+         "to",
+         "of"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Guide",
+        "t": "This is the kitchen. There is a big table in it."
+       },
+       {
+        "s": "Guide",
+        "t": "Here is the bedroom. There are two beds and a window."
+       },
+       {
+        "s": "Guide",
+        "t": "The bathroom is next to the bedroom."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is in the kitchen?",
+        "options": [
+         "A big table",
+         "Two beds",
+         "A sofa",
+         "A window"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Where is the bathroom?",
+        "options": [
+         "In the kitchen",
+         "Behind the table",
+         "Outside",
+         "Next to the bedroom"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe your favorite room. Say what there is in it.",
+      "model_answer": "My favorite room is my bedroom. There is a bed and a desk. There is a window next to the desk. There are books on the table.",
+      "useful_phrases": [
+       "My favorite room is...",
+       "There is...",
+       "There are...",
+       "It is next to..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Describing people",
+     "goal": "I can describe how a person looks.",
+     "explanation": "We describe people with be + adjective (she is tall) and have + hair/eyes (he has brown eyes). Adjectives come before nouns: dark hair, brown eyes. A good description helps others recognize a person.",
+     "vocabulary": [
+      {
+       "word": "tall",
+       "meaning": "high in height",
+       "example": "My father is tall.",
+       "id": "tinggi"
+      },
+      {
+       "word": "short",
+       "meaning": "not tall",
+       "example": "She is short.",
+       "id": "pendek"
+      },
+      {
+       "word": "young",
+       "meaning": "not old",
+       "example": "The boy is young.",
+       "id": "muda"
+      },
+      {
+       "word": "old",
+       "meaning": "having lived many years",
+       "example": "My grandfather is old.",
+       "id": "tua"
+      },
+      {
+       "word": "dark hair",
+       "meaning": "hair that is black or brown",
+       "example": "He has dark hair.",
+       "id": "rambut gelap"
+      },
+      {
+       "word": "brown eyes",
+       "meaning": "eyes with brown color",
+       "example": "She has brown eyes.",
+       "id": "mata cokelat"
+      }
+     ],
+     "grammar": {
+      "point": "be + adjective; have + hair/eyes",
+      "rule": "Be + adjective: She is tall. Have + hair/eyes: He has dark hair. Use 'and' to join descriptions.",
+      "examples": [
+       "He is tall and young.",
+       "She has long hair and brown eyes."
+      ],
+      "exercises": [
+       {
+        "q": "She ___ tall and young.",
+        "options": [
+         "has",
+         "have",
+         "are",
+         "is"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "He ___ brown eyes.",
+        "options": [
+         "has",
+         "is",
+         "have",
+         "are"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I ___ short hair.",
+        "options": [
+         "have",
+         "has",
+         "am",
+         "is"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Officer",
+        "t": "Can you describe your friend?"
+       },
+       {
+        "s": "Anna",
+        "t": "She is tall and young, about twenty."
+       },
+       {
+        "s": "Officer",
+        "t": "What color is her hair?"
+       },
+       {
+        "s": "Anna",
+        "t": "She has long dark hair and brown eyes."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How old is the friend?",
+        "options": [
+         "About fifty",
+         "About ten",
+         "About twenty",
+         "About sixty"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What color are her eyes?",
+        "options": [
+         "Blue",
+         "Brown",
+         "Green",
+         "Black"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe a friend or family member: height, age, hair and eyes.",
+      "model_answer": "My sister is tall and young. She is twenty. She has long dark hair and brown eyes. She is very kind.",
+      "useful_phrases": [
+       "He/She is...",
+       "He/She has...",
+       "His/Her hair is...",
+       "He/She looks..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Favorite things",
+     "goal": "I can say what I like and what belongs to me.",
+     "explanation": "Talking about favorite things helps you make friends. Use this for something near you and that for something far away. After like, use a noun: I like music. Your favorite is the one you like the most.",
+     "vocabulary": [
+      {
+       "word": "favorite",
+       "meaning": "the one you like most",
+       "example": "My favorite color is blue.",
+       "id": "favorit"
+      },
+      {
+       "word": "color",
+       "meaning": "red, blue, green, etc.",
+       "example": "What color is your bag?",
+       "id": "warna"
+      },
+      {
+       "word": "music",
+       "meaning": "sounds you enjoy",
+       "example": "I like pop music.",
+       "id": "musik"
+      },
+      {
+       "word": "movie",
+       "meaning": "film you watch",
+       "example": "This is my favorite movie.",
+       "id": "film"
+      },
+      {
+       "word": "book",
+       "meaning": "pages you read",
+       "example": "That book is interesting.",
+       "id": "buku"
+      },
+      {
+       "word": "game",
+       "meaning": "something you play",
+       "example": "I like this game.",
+       "id": "permainan"
+      }
+     ],
+     "grammar": {
+      "point": "this/that; like + noun",
+      "rule": "This (near), that (far) with singular nouns. I like + noun. My favorite + noun + is...",
+      "examples": [
+       "This is my favorite book. I like that movie.",
+       "My favorite color is green."
+      ],
+      "exercises": [
+       {
+        "q": "___ is my phone, here in my hand.",
+        "options": [
+         "That",
+         "This",
+         "These",
+         "Those"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "I ___ music.",
+        "options": [
+         "likes",
+         "liking",
+         "like",
+         "am like"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "My favorite food ___ rice.",
+        "options": [
+         "are",
+         "am",
+         "be",
+         "is"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ella",
+        "t": "What's your favorite movie, Raka?"
+       },
+       {
+        "s": "Raka",
+        "t": "I like adventure movies. My favorite is that one on the poster."
+       },
+       {
+        "s": "Ella",
+        "t": "I like comedy. And my favorite color is purple."
+       },
+       {
+        "s": "Raka",
+        "t": "Mine is blue."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What kind of movie does Raka like?",
+        "options": [
+         "Adventure",
+         "Comedy",
+         "Horror",
+         "Cartoon"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is Ella's favorite color?",
+        "options": [
+         "Purple",
+         "Blue",
+         "Red",
+         "Green"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Talk about three favorite things: a color, a movie and a kind of music.",
+      "model_answer": "My favorite color is blue. My favorite movie is an adventure film. I like pop music. This is my favorite song.",
+      "useful_phrases": [
+       "My favorite ... is...",
+       "I like...",
+       "That is my favorite...",
+       "This is..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "theme": "Food and Shopping",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Ordering food",
+     "goal": "I can order a meal in a cafe.",
+     "explanation": "In a restaurant we ask politely: 'Can I have a coffee, please?' Use a or an for one thing and some for more than one or for things we cannot count, like rice and water. Always say please and thank you.",
+     "vocabulary": [
+      {
+       "word": "menu",
+       "meaning": "list of food and drinks",
+       "example": "Can I see the menu?",
+       "id": "menu"
+      },
+      {
+       "word": "rice",
+       "meaning": "small white grains we eat",
+       "example": "I'd like some rice.",
+       "id": "nasi"
+      },
+      {
+       "word": "chicken",
+       "meaning": "meat from a bird",
+       "example": "Can I have chicken, please?",
+       "id": "ayam"
+      },
+      {
+       "word": "coffee",
+       "meaning": "hot drink",
+       "example": "A coffee, please.",
+       "id": "kopi"
+      },
+      {
+       "word": "water",
+       "meaning": "drink with no color",
+       "example": "Some water, please.",
+       "id": "air"
+      },
+      {
+       "word": "bill",
+       "meaning": "paper that shows how much to pay",
+       "example": "Can I have the bill?",
+       "id": "tagihan"
+      }
+     ],
+     "grammar": {
+      "point": "Can I have...? a/an/some",
+      "rule": "Can I have + a/an/some...? Use a/an for singular nouns (a coffee, an egg), some for plural or uncountable (some rice).",
+      "examples": [
+       "Can I have a coffee, please?",
+       "Can I have some rice and some water?"
+      ],
+      "exercises": [
+       {
+        "q": "Can I have ___ egg, please?",
+        "options": [
+         "an",
+         "a",
+         "some",
+         "any"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Can I have ___ water?",
+        "options": [
+         "a",
+         "an",
+         "some",
+         "many"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Can I have a ___?",
+        "options": [
+         "coffee",
+         "rice",
+         "water",
+         "chickens"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Waiter",
+        "t": "Hello. Here is the menu."
+       },
+       {
+        "s": "Customer",
+        "t": "Thank you. Can I have chicken and some rice, please?"
+       },
+       {
+        "s": "Waiter",
+        "t": "Anything to drink?"
+       },
+       {
+        "s": "Customer",
+        "t": "A coffee, please. And the bill later."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the customer eat?",
+        "options": [
+         "Fish and noodles",
+         "Chicken and rice",
+         "Soup",
+         "Salad"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What does he drink?",
+        "options": [
+         "Tea",
+         "Water",
+         "Juice",
+         "Coffee"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Order a meal and a drink as if you are in a restaurant.",
+      "model_answer": "Hello. Can I have chicken and some rice, please? And a coffee. Thank you. Can I have the bill, please?",
+      "useful_phrases": [
+       "Can I have...?",
+       "I'd like...",
+       "Some..., please.",
+       "Can I have the bill?"
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Prices and money",
+     "goal": "I can ask and say prices.",
+     "explanation": "We ask about prices with How much? Use is for one thing and are for more than one: How much is this shirt? How much are these shoes? Numbers above 100 are said like one hundred and fifty. Practice with cheap and expensive things.",
+     "vocabulary": [
+      {
+       "word": "cheap",
+       "meaning": "low in price",
+       "example": "This bag is cheap.",
+       "id": "murah"
+      },
+      {
+       "word": "expensive",
+       "meaning": "high in price",
+       "example": "That phone is expensive.",
+       "id": "mahal"
+      },
+      {
+       "word": "price",
+       "meaning": "how much something costs",
+       "example": "What is the price?",
+       "id": "harga"
+      },
+      {
+       "word": "cash",
+       "meaning": "money in notes and coins",
+       "example": "I pay in cash.",
+       "id": "tunai"
+      },
+      {
+       "word": "change",
+       "meaning": "money you get back",
+       "example": "Here is your change.",
+       "id": "kembalian"
+      },
+      {
+       "word": "receipt",
+       "meaning": "paper that shows you paid",
+       "example": "Can I have a receipt?",
+       "id": "struk"
+      }
+     ],
+     "grammar": {
+      "point": "How much is/are...? numbers above 100",
+      "rule": "How much is + singular? How much are + plural? 150 = one hundred and fifty; 1,000 = one thousand.",
+      "examples": [
+       "How much is this bag? It is one hundred thousand rupiah.",
+       "How much are these shoes?"
+      ],
+      "exercises": [
+       {
+        "q": "How much ___ this shirt?",
+        "options": [
+         "are",
+         "am",
+         "is",
+         "be"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "How much ___ these apples?",
+        "options": [
+         "are",
+         "is",
+         "am",
+         "does"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "120 is one hundred and ___.",
+        "options": [
+         "two",
+         "twelve",
+         "twenty-ten",
+         "twenty"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Shopper",
+        "t": "Excuse me, how much is this notebook?"
+       },
+       {
+        "s": "Seller",
+        "t": "It's twenty thousand rupiah."
+       },
+       {
+        "s": "Shopper",
+        "t": "And how much are these pens?"
+       },
+       {
+        "s": "Seller",
+        "t": "They're five thousand each. Cheap!"
+       }
+      ],
+      "questions": [
+       {
+        "q": "How much is the notebook?",
+        "options": [
+         "Twenty thousand",
+         "Five thousand",
+         "Fifty thousand",
+         "Two thousand"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How much is one pen?",
+        "options": [
+         "Twenty thousand",
+         "Five thousand",
+         "Ten thousand",
+         "One thousand"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask the price of three items in a shop.",
+      "model_answer": "Excuse me, how much is this bag? How much are these shoes? And how much is that hat? Thank you. Can I have a receipt?",
+      "useful_phrases": [
+       "How much is...?",
+       "How much are...?",
+       "It's...",
+       "Can I have a receipt?"
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Buying clothes",
+     "goal": "I can ask for a size and a color.",
+     "explanation": "When you buy clothes, say what you want and ask for a size or a color. Use this/that for one thing and these/those for more than one. Ask politely: Do you have this in a larger size? Try it on before you buy.",
+     "vocabulary": [
+      {
+       "word": "shirt",
+       "meaning": "clothing for the top of the body",
+       "example": "I like this shirt.",
+       "id": "kemeja"
+      },
+      {
+       "word": "shoes",
+       "meaning": "things you wear on your feet",
+       "example": "These shoes are small.",
+       "id": "sepatu"
+      },
+      {
+       "word": "size",
+       "meaning": "how big something is",
+       "example": "What size are you?",
+       "id": "ukuran"
+      },
+      {
+       "word": "small",
+       "meaning": "not big",
+       "example": "I need a small size.",
+       "id": "kecil"
+      },
+      {
+       "word": "large",
+       "meaning": "big",
+       "example": "Do you have a large?",
+       "id": "besar"
+      },
+      {
+       "word": "try on",
+       "meaning": "to wear to see if it fits",
+       "example": "Can I try on this shirt?",
+       "id": "mencoba"
+      }
+     ],
+     "grammar": {
+      "point": "this/that/these/those; do you have...?",
+      "rule": "this/that + singular, these/those + plural. Do you have + noun...? Do you have this in blue?",
+      "examples": [
+       "Do you have this shirt in a large size?",
+       "Those shoes are too small."
+      ],
+      "exercises": [
+       {
+        "q": "I like ___ shoes over there.",
+        "options": [
+         "those",
+         "this",
+         "that",
+         "these"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ shirt here is nice.",
+        "options": [
+         "These",
+         "Those",
+         "They",
+         "This"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "___ you have this in blue?",
+        "options": [
+         "Are",
+         "Do",
+         "Is",
+         "Does"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Clerk",
+        "t": "Can I help you?"
+       },
+       {
+        "s": "Girl",
+        "t": "Yes. Do you have this shirt in blue?"
+       },
+       {
+        "s": "Clerk",
+        "t": "Yes, what size?"
+       },
+       {
+        "s": "Girl",
+        "t": "Large, please. Can I try it on?"
+       },
+       {
+        "s": "Clerk",
+        "t": "Of course. The fitting room is over there."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What color does the girl want?",
+        "options": [
+         "Red",
+         "Black",
+         "Blue",
+         "White"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What does she ask to do?",
+        "options": [
+         "Try it on",
+         "Pay by card",
+         "Return it",
+         "Buy shoes"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask for a different size or color of a piece of clothing.",
+      "model_answer": "Excuse me, do you have this shirt in a larger size? And do you have it in blue? Can I try it on, please?",
+      "useful_phrases": [
+       "Do you have this in...?",
+       "Can I try it on?",
+       "It is too small.",
+       "I'd like a larger size."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Likes and dislikes",
+     "goal": "I can say which foods I like and do not like.",
+     "explanation": "To talk about likes and dislikes, use like, love and don't like. You can follow them with a noun (I like fruit) or the -ing form (I like cooking). Use sweet, spicy and delicious to describe food, and say how hungry or thirsty you are.",
+     "vocabulary": [
+      {
+       "word": "sweet",
+       "meaning": "tasting like sugar",
+       "example": "I like sweet tea.",
+       "id": "manis"
+      },
+      {
+       "word": "spicy",
+       "meaning": "hot with pepper",
+       "example": "This food is spicy.",
+       "id": "pedas"
+      },
+      {
+       "word": "delicious",
+       "meaning": "very good to eat",
+       "example": "The cake is delicious.",
+       "id": "enak"
+      },
+      {
+       "word": "hungry",
+       "meaning": "wanting food",
+       "example": "I am hungry.",
+       "id": "lapar"
+      },
+      {
+       "word": "thirsty",
+       "meaning": "wanting a drink",
+       "example": "She is thirsty.",
+       "id": "haus"
+      },
+      {
+       "word": "fruit",
+       "meaning": "apples, bananas, etc.",
+       "example": "I eat fruit every day.",
+       "id": "buah"
+      }
+     ],
+     "grammar": {
+      "point": "like/don't like + noun or -ing",
+      "rule": "like / love / don't like + noun or verb-ing: I like fruit. I don't like cooking.",
+      "examples": [
+       "I like spicy food but I don't like sweet drinks.",
+       "She loves swimming."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ spicy food.",
+        "options": [
+         "like",
+         "likes",
+         "liking",
+         "am like"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She doesn't like ___ early.",
+        "options": [
+         "get up",
+         "gets up",
+         "to getting",
+         "getting up"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "I'm very ___; can I have water?",
+        "options": [
+         "thirsty",
+         "hungry",
+         "sweet",
+         "spicy"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ali",
+        "t": "Where shall we eat?"
+       },
+       {
+        "s": "Bea",
+        "t": "I like spicy food. Let's go to the Thai place."
+       },
+       {
+        "s": "Ali",
+        "t": "I don't like spicy food. I like sweet and fresh food."
+       },
+       {
+        "s": "Bea",
+        "t": "OK, then fruit salad at the cafe is a good idea."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What kind of food does Bea like?",
+        "options": [
+         "Sweet",
+         "Cold",
+         "Spicy",
+         "Plain"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Where do they decide to eat?",
+        "options": [
+         "At the Thai place",
+         "At the cafe",
+         "At home",
+         "At school"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say three foods you like and two foods you don't like. Say why.",
+      "model_answer": "I like fruit, rice and chicken. I love spicy food. I don't like cold soup. I don't like very sweet drinks.",
+      "useful_phrases": [
+       "I like...",
+       "I love...",
+       "I don't like...",
+       "It is too..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2198 @@
+{
+ "level": 3,
+ "cefr": "A2",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Travel Plans",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Planning a trip",
+     "goal": "I can talk about my travel plans.",
+     "explanation": "To talk about plans, use be going to + base verb: We are going to visit Bali next month. It shows a decision you have already made. Add time words like next week or in July. Planning a trip means choosing a destination, booking a flight and packing luggage.",
+     "vocabulary": [
+      {
+       "word": "destination",
+       "meaning": "the place you are traveling to",
+       "example": "Our destination is Bali.",
+       "id": "tujuan"
+      },
+      {
+       "word": "book",
+       "meaning": "to reserve in advance",
+       "example": "I'm going to book a flight.",
+       "id": "memesan"
+      },
+      {
+       "word": "flight",
+       "meaning": "a journey by plane",
+       "example": "The flight takes two hours.",
+       "id": "penerbangan"
+      },
+      {
+       "word": "luggage",
+       "meaning": "bags you take on a trip",
+       "example": "Don't forget your luggage.",
+       "id": "bagasi"
+      },
+      {
+       "word": "passport",
+       "meaning": "official travel document",
+       "example": "I need my passport.",
+       "id": "paspor"
+      },
+      {
+       "word": "itinerary",
+       "meaning": "plan of a trip day by day",
+       "example": "Here is our itinerary.",
+       "id": "rencana perjalanan"
+      }
+     ],
+     "grammar": {
+      "point": "going to for plans",
+      "rule": "be going to + base verb for plans: I'm going to book a flight. Negative: We aren't going to stay long. Question: Are you going to travel?",
+      "examples": [
+       "We are going to visit Bali next month.",
+       "She isn't going to take much luggage."
+      ],
+      "exercises": [
+       {
+        "q": "We ___ going to book a hotel.",
+        "options": [
+         "is",
+         "am",
+         "be",
+         "are"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "I'm going ___ a flight tomorrow.",
+        "options": [
+         "to book",
+         "book",
+         "booking",
+         "booked"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She ___ going to fly next week.",
+        "options": [
+         "are",
+         "am",
+         "is",
+         "does"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Tina",
+        "t": "Where are you going to go on holiday, Ken?"
+       },
+       {
+        "s": "Ken",
+        "t": "We're going to visit Bali in July. I'm going to book the flight tonight."
+       },
+       {
+        "s": "Tina",
+        "t": "How long are you going to stay?"
+       },
+       {
+        "s": "Ken",
+        "t": "Five days. We're not going to take much luggage."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When is Ken going to travel?",
+        "options": [
+         "In July",
+         "Next week",
+         "In June",
+         "Tomorrow"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How long will they stay?",
+        "options": [
+         "Two days",
+         "Five days",
+         "A month",
+         "A week"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe a trip you are going to take: where, when, how and what you are going to do.",
+      "model_answer": "I'm going to visit Yogyakarta in August. I'm going to go by train. We're going to stay for four days. I'm going to see Borobudur and buy souvenirs.",
+      "useful_phrases": [
+       "I'm going to...",
+       "We're going to stay...",
+       "Our destination is...",
+       "I'm going to book..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "At the airport",
+     "goal": "I can check in and answer basic questions.",
+     "explanation": "At the airport you check in, show your passport and get a boarding pass. Use polite requests such as Could I have a window seat? May I see your passport? Listen for the gate number and for any delay announcements.",
+     "vocabulary": [
+      {
+       "word": "check in",
+       "meaning": "to register at an airport or hotel",
+       "example": "Where can I check in?",
+       "id": "lapor masuk"
+      },
+      {
+       "word": "boarding pass",
+       "meaning": "ticket to get on the plane",
+       "example": "Here is your boarding pass.",
+       "id": "kartu naik pesawat"
+      },
+      {
+       "word": "gate",
+       "meaning": "door where you board",
+       "example": "Go to gate 12.",
+       "id": "gerbang"
+      },
+      {
+       "word": "security",
+       "meaning": "check for safety",
+       "example": "Please go through security.",
+       "id": "pemeriksaan keamanan"
+      },
+      {
+       "word": "delay",
+       "meaning": "when something happens late",
+       "example": "There is a delay of one hour.",
+       "id": "penundaan"
+      },
+      {
+       "word": "window seat",
+       "meaning": "seat next to the window",
+       "example": "Could I have a window seat?",
+       "id": "kursi dekat jendela"
+      }
+     ],
+     "grammar": {
+      "point": "polite requests: Could I...? May I...?",
+      "rule": "Polite requests: Could I...? May I...? Could you...? Use please and thank you.",
+      "examples": [
+       "Could I have a window seat, please?",
+       "May I see your passport?"
+      ],
+      "exercises": [
+       {
+        "q": "___ I have a window seat, please?",
+        "options": [
+         "Could",
+         "Do",
+         "Am",
+         "Will"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ I see your boarding pass?",
+        "options": [
+         "May",
+         "Do",
+         "Are",
+         "Did"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Could you ___ me your passport?",
+        "options": [
+         "showing",
+         "shows",
+         "to show",
+         "show"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Agent",
+        "t": "Good morning. May I see your passport?"
+       },
+       {
+        "s": "Traveler",
+        "t": "Here you are. Could I have a window seat, please?"
+       },
+       {
+        "s": "Agent",
+        "t": "Of course. Here is your boarding pass. Gate 14."
+       },
+       {
+        "s": "Traveler",
+        "t": "Thank you. Is the flight on time?"
+       },
+       {
+        "s": "Agent",
+        "t": "There is a delay of thirty minutes."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Which gate is the flight?",
+        "options": [
+         "Gate 40",
+         "Gate 14",
+         "Gate 4",
+         "Gate 30"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "How long is the delay?",
+        "options": [
+         "One hour",
+         "No delay",
+         "Thirty minutes",
+         "Ten minutes"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Check in for a flight. Ask for a seat and ask about the gate.",
+      "model_answer": "Good morning. Here is my passport. Could I have a window seat, please? Which gate is it? Is the flight on time?",
+      "useful_phrases": [
+       "Could I have...?",
+       "May I check in?",
+       "Which gate?",
+       "Is it on time?"
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Booking a hotel",
+     "goal": "I can book a room and ask about facilities.",
+     "explanation": "When you book a hotel, you ask about rooms and services. Use Is there...? for one thing and Are there...? for many. Use some in statements and any in questions and negatives: Are there any single rooms? There is some free breakfast.",
+     "vocabulary": [
+      {
+       "word": "reservation",
+       "meaning": "a booking",
+       "example": "I have a reservation.",
+       "id": "reservasi"
+      },
+      {
+       "word": "single room",
+       "meaning": "room for one person",
+       "example": "I'd like a single room.",
+       "id": "kamar single"
+      },
+      {
+       "word": "breakfast included",
+       "meaning": "with breakfast in the price",
+       "example": "Is breakfast included?",
+       "id": "termasuk sarapan"
+      },
+      {
+       "word": "Wi-Fi",
+       "meaning": "wireless internet",
+       "example": "Is there Wi-Fi in the room?",
+       "id": "Wi-Fi"
+      },
+      {
+       "word": "key",
+       "meaning": "thing to open the door",
+       "example": "Here is your key.",
+       "id": "kunci"
+      },
+      {
+       "word": "per night",
+       "meaning": "for each night",
+       "example": "It is 500,000 per night.",
+       "id": "per malam"
+      }
+     ],
+     "grammar": {
+      "point": "Is there/Are there...? some/any",
+      "rule": "Is there + singular? Are there + plural? any in questions/negatives, some in positive sentences: There is some free Wi-Fi.",
+      "examples": [
+       "Is there Wi-Fi in the room? Are there any single rooms?",
+       "There isn't any breakfast."
+      ],
+      "exercises": [
+       {
+        "q": "___ there Wi-Fi in the rooms?",
+        "options": [
+         "Are",
+         "Is",
+         "Do",
+         "Does"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Are there ___ single rooms?",
+        "options": [
+         "some",
+         "a",
+         "any",
+         "an"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "The room is 500,000 ___.",
+        "options": [
+         "per night",
+         "by night",
+         "in night",
+         "for nights"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Caller",
+        "t": "Hello, I'd like to reserve a room for two nights."
+       },
+       {
+        "s": "Hotel",
+        "t": "Yes. A single or a double?"
+       },
+       {
+        "s": "Caller",
+        "t": "A single, please. Is breakfast included?"
+       },
+       {
+        "s": "Hotel",
+        "t": "Yes, and there is free Wi-Fi. It's 400,000 per night."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What room does the caller want?",
+        "options": [
+         "A single room",
+         "A double room",
+         "A family room",
+         "A suite"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How much is it per night?",
+        "options": [
+         "500,000",
+         "200,000",
+         "40,000",
+         "400,000"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Reserve a hotel room for two nights. Ask about price and breakfast.",
+      "model_answer": "Hello, I'd like to reserve a single room for two nights. How much is it per night? Is breakfast included? Is there Wi-Fi?",
+      "useful_phrases": [
+       "I'd like to reserve...",
+       "How much is it per night?",
+       "Is breakfast included?",
+       "Is there Wi-Fi?"
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Sightseeing",
+     "goal": "I can ask for tourist information.",
+     "explanation": "On a sightseeing trip you ask questions like How far is it? and How long does the tour take? Use comparatives to choose: this tour is cheaper, that one is longer. Check opening hours and buy a ticket before you go.",
+     "vocabulary": [
+      {
+       "word": "tour",
+       "meaning": "a trip to see places",
+       "example": "We took a city tour.",
+       "id": "tur"
+      },
+      {
+       "word": "guide",
+       "meaning": "person who shows places",
+       "example": "The guide was friendly.",
+       "id": "pemandu"
+      },
+      {
+       "word": "ticket",
+       "meaning": "paper that lets you enter",
+       "example": "A ticket costs 50,000.",
+       "id": "tiket"
+      },
+      {
+       "word": "monument",
+       "meaning": "big old building or statue",
+       "example": "The monument is famous.",
+       "id": "monumen"
+      },
+      {
+       "word": "map",
+       "meaning": "drawing of places",
+       "example": "Can I have a map?",
+       "id": "peta"
+      },
+      {
+       "word": "opening hours",
+       "meaning": "times when a place is open",
+       "example": "What are the opening hours?",
+       "id": "jam buka"
+      }
+     ],
+     "grammar": {
+      "point": "How far/How long...? comparatives intro",
+      "rule": "How far...? How long...? Short adjectives + -er: cheaper, longer. Use than: This tour is cheaper than that one.",
+      "examples": [
+       "How far is the monument? It's two kilometers.",
+       "This tour is cheaper than that tour."
+      ],
+      "exercises": [
+       {
+        "q": "How ___ is the museum? Two kilometers.",
+        "options": [
+         "long",
+         "much",
+         "many",
+         "far"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "This ticket is ___ than that ticket.",
+        "options": [
+         "cheaper",
+         "cheap",
+         "cheapest",
+         "more cheap"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What are the opening ___?",
+        "options": [
+         "time",
+         "clock",
+         "hours",
+         "times"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Tourist",
+        "t": "Excuse me, how far is the monument?"
+       },
+       {
+        "s": "Clerk",
+        "t": "About two kilometers. The tour takes two hours."
+       },
+       {
+        "s": "Tourist",
+        "t": "What are the opening hours?"
+       },
+       {
+        "s": "Clerk",
+        "t": "From nine to five. Tickets are cheaper before noon."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How far is the monument?",
+        "options": [
+         "Ten kilometers",
+         "About two kilometers",
+         "Two meters",
+         "Twenty kilometers"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "When are tickets cheaper?",
+        "options": [
+         "Before noon",
+         "After five",
+         "On weekends",
+         "At night"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask for advice about places to visit. Ask about distance, time and price.",
+      "model_answer": "Excuse me, how far is the museum? How long does the tour take? What are the opening hours? Is there a cheaper ticket?",
+      "useful_phrases": [
+       "How far is...?",
+       "How long does...?",
+       "What are the opening hours?",
+       "It's cheaper than..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Jobs and Careers",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Jobs and workplaces",
+     "goal": "I can describe my job or study.",
+     "explanation": "We use the present simple for things that are always or usually true (I work in an office) and the present continuous for what is happening around now (I'm working from home this month). Time words help: usually, every day, now, this month.",
+     "vocabulary": [
+      {
+       "word": "engineer",
+       "meaning": "person who designs machines or buildings",
+       "example": "My brother is an engineer.",
+       "id": "insinyur"
+      },
+      {
+       "word": "nurse",
+       "meaning": "person who cares for sick people",
+       "example": "She works as a nurse.",
+       "id": "perawat"
+      },
+      {
+       "word": "manager",
+       "meaning": "person in charge of a team",
+       "example": "The manager is busy.",
+       "id": "manajer"
+      },
+      {
+       "word": "office",
+       "meaning": "place where people work at desks",
+       "example": "I work in an office.",
+       "id": "kantor"
+      },
+      {
+       "word": "salary",
+       "meaning": "money you get for work",
+       "example": "The salary is good.",
+       "id": "gaji"
+      },
+      {
+       "word": "shift",
+       "meaning": "a period of work time",
+       "example": "I work the night shift.",
+       "id": "shift"
+      }
+     ],
+     "grammar": {
+      "point": "present simple vs present continuous",
+      "rule": "Present simple = routines and facts: I work in an office. Present continuous = now/temporary: I'm working at home this month.",
+      "examples": [
+       "She works as a nurse. This week she is working nights.",
+       "We usually meet on Monday, but today we are meeting online."
+      ],
+      "exercises": [
+       {
+        "q": "He ___ in an office every day.",
+        "options": [
+         "is working",
+         "works",
+         "work",
+         "working"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Right now I ___ a report.",
+        "options": [
+         "write",
+         "writes",
+         "am writing",
+         "wrote"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "This month she ___ night shifts.",
+        "options": [
+         "works",
+         "work",
+         "worked",
+         "is working"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Tell us about your job, Dewi."
+       },
+       {
+        "s": "Dewi",
+        "t": "I work as a nurse in a big hospital. I usually work in the morning."
+       },
+       {
+        "s": "Host",
+        "t": "And this month?"
+       },
+       {
+        "s": "Dewi",
+        "t": "This month I'm working night shifts because a colleague is on holiday."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is Dewi's job?",
+        "options": [
+         "Nurse",
+         "Engineer",
+         "Manager",
+         "Teacher"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Why is she working nights this month?",
+        "options": [
+         "A colleague is on holiday",
+         "She prefers nights",
+         "The salary is better",
+         "She is a new employee"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe your job and say what you are doing this month.",
+      "model_answer": "I work as an engineer in an office. I usually start at nine. This month I'm working on a new project, so I'm working late.",
+      "useful_phrases": [
+       "I work as...",
+       "I usually...",
+       "This month I'm...",
+       "At the moment I'm..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "A typical workday",
+     "goal": "I can talk about duties and schedules.",
+     "explanation": "At work you have duties. Use have to for something that is necessary, and don't have to for something that is not necessary. I have to finish the report today. I don't have to come on Saturday. Use words like deadline, meeting and customer.",
+     "vocabulary": [
+      {
+       "word": "deadline",
+       "meaning": "last time to finish something",
+       "example": "The deadline is Friday.",
+       "id": "tenggat waktu"
+      },
+      {
+       "word": "meeting",
+       "meaning": "when people talk about work",
+       "example": "We have a meeting at ten.",
+       "id": "rapat"
+      },
+      {
+       "word": "report",
+       "meaning": "a document with information",
+       "example": "I have to write a report.",
+       "id": "laporan"
+      },
+      {
+       "word": "customer",
+       "meaning": "person who buys",
+       "example": "The customer is waiting.",
+       "id": "pelanggan"
+      },
+      {
+       "word": "team",
+       "meaning": "group working together",
+       "example": "My team is great.",
+       "id": "tim"
+      },
+      {
+       "word": "break",
+       "meaning": "short rest",
+       "example": "We have a break at noon.",
+       "id": "istirahat"
+      }
+     ],
+     "grammar": {
+      "point": "have to / don't have to",
+      "rule": "have to = necessary: I have to finish it. don't have to = not necessary. Questions: Do you have to work on Saturday?",
+      "examples": [
+       "I have to send the report today.",
+       "You don't have to come early."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ to finish the report today.",
+        "options": [
+         "has",
+         "am",
+         "have",
+         "do"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "She ___ have to work on Saturday. (not necessary)",
+        "options": [
+         "doesn't",
+         "don't",
+         "hasn't",
+         "isn't"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ you have to attend the meeting?",
+        "options": [
+         "Do",
+         "Are",
+         "Have",
+         "Does"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Boss",
+        "t": "Remember, the deadline is Friday. You have to finish the report by then."
+       },
+       {
+        "s": "Staff",
+        "t": "Do I have to come on Saturday?"
+       },
+       {
+        "s": "Boss",
+        "t": "No, you don't have to, but you have to attend the meeting at ten tomorrow."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When is the deadline?",
+        "options": [
+         "Saturday",
+         "Friday",
+         "Tomorrow",
+         "Monday"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Does he have to work on Saturday?",
+        "options": [
+         "Yes",
+         "Maybe",
+         "We don't know",
+         "No"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain what you have to do at work or school, and what you don't have to do.",
+      "model_answer": "I have to go to school at seven. I have to finish my homework every day. I don't have to wear a uniform on Friday.",
+      "useful_phrases": [
+       "I have to...",
+       "I don't have to...",
+       "The deadline is...",
+       "We have a meeting..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Looking for a job",
+     "goal": "I can read a job advertisement and say what I need.",
+     "explanation": "When you look for a job, you read advertisements and say what you need and want. Use need to, want to and would like to: I'd like to work part-time. I need to improve my English. Words like apply, vacancy and experience are common.",
+     "vocabulary": [
+      {
+       "word": "apply",
+       "meaning": "to ask formally for a job",
+       "example": "I want to apply for the job.",
+       "id": "melamar"
+      },
+      {
+       "word": "vacancy",
+       "meaning": "a job that is free",
+       "example": "There is a vacancy at the hotel.",
+       "id": "lowongan"
+      },
+      {
+       "word": "experience",
+       "meaning": "knowledge from doing work",
+       "example": "I have two years' experience.",
+       "id": "pengalaman"
+      },
+      {
+       "word": "full-time",
+       "meaning": "working all normal hours",
+       "example": "It is a full-time job.",
+       "id": "penuh waktu"
+      },
+      {
+       "word": "part-time",
+       "meaning": "working fewer hours",
+       "example": "I want a part-time job.",
+       "id": "paruh waktu"
+      },
+      {
+       "word": "skills",
+       "meaning": "things you can do well",
+       "example": "I have good computer skills.",
+       "id": "keterampilan"
+      }
+     ],
+     "grammar": {
+      "point": "need to, want to, would like to",
+      "rule": "want to / need to / would like to + base verb. I'd like to apply. I need to send my CV.",
+      "examples": [
+       "I'd like to apply for the vacancy.",
+       "I want to work part-time."
+      ],
+      "exercises": [
+       {
+        "q": "I'd like ___ for the job.",
+        "options": [
+         "to apply",
+         "apply",
+         "applying",
+         "applied"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She ___ to improve her English.",
+        "options": [
+         "want",
+         "wants",
+         "wanting",
+         "wanted to"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "I need ___ my CV today.",
+        "options": [
+         "send",
+         "sending",
+         "to send",
+         "sends"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Caller",
+        "t": "Hello, I'm calling about the vacancy in your advertisement."
+       },
+       {
+        "s": "HR",
+        "t": "Yes. Do you want full-time or part-time?"
+       },
+       {
+        "s": "Caller",
+        "t": "I'd like to work part-time. I have two years' experience."
+       },
+       {
+        "s": "HR",
+        "t": "Good. You need to send your CV by Friday."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the caller want?",
+        "options": [
+         "A full-time job",
+         "A holiday",
+         "An interview",
+         "A part-time job"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What does he need to send?",
+        "options": [
+         "His CV",
+         "A photo",
+         "A letter",
+         "A map"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say why you want a job and what experience you have.",
+      "model_answer": "I'd like to apply for the vacancy. I want to work full-time because I want to learn new skills. I have one year's experience in a shop.",
+      "useful_phrases": [
+       "I'd like to apply for...",
+       "I want to...",
+       "I have ... experience.",
+       "I need to..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "A short interview",
+     "goal": "I can answer simple interview questions.",
+     "explanation": "In a job interview you talk about your past work and skills. Use the past simple for experience (I worked as a cashier) and can for skills (I can use Excel). Say what your strengths are and when you are available.",
+     "vocabulary": [
+      {
+       "word": "strength",
+       "meaning": "something you do well",
+       "example": "My strength is teamwork.",
+       "id": "kekuatan"
+      },
+      {
+       "word": "worked as",
+       "meaning": "had the job of",
+       "example": "I worked as a cashier.",
+       "id": "bekerja sebagai"
+      },
+      {
+       "word": "studied",
+       "meaning": "learned at school",
+       "example": "I studied design.",
+       "id": "belajar"
+      },
+      {
+       "word": "reliable",
+       "meaning": "you can trust",
+       "example": "I am a reliable person.",
+       "id": "dapat diandalkan"
+      },
+      {
+       "word": "available",
+       "meaning": "free to start",
+       "example": "I am available from Monday.",
+       "id": "tersedia"
+      },
+      {
+       "word": "salary",
+       "meaning": "money for the job",
+       "example": "What is the salary?",
+       "id": "gaji"
+      }
+     ],
+     "grammar": {
+      "point": "past simple for experience; can for skills",
+      "rule": "Past simple for experience: I worked as..., I studied... can for skills: I can use Excel. Interview questions: Can you...? What did you study?",
+      "examples": [
+       "I worked as a cashier for two years.",
+       "I can speak English and use Excel."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ as a cashier last year.",
+        "options": [
+         "work",
+         "working",
+         "works",
+         "worked"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "I ___ use Excel very well.",
+        "options": [
+         "can to",
+         "am",
+         "can",
+         "do"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What did you ___ at university?",
+        "options": [
+         "study",
+         "studied",
+         "studies",
+         "studying"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Interviewer",
+        "t": "What did you do in your last job?"
+       },
+       {
+        "s": "Candidate",
+        "t": "I worked as a cashier for two years. I can use Excel and I speak English."
+       },
+       {
+        "s": "Interviewer",
+        "t": "What is your strength?"
+       },
+       {
+        "s": "Candidate",
+        "t": "I'm reliable and I like teamwork. I'm available from Monday."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How long did he work as a cashier?",
+        "options": [
+         "Two years",
+         "One year",
+         "Five years",
+         "Six months"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "When is he available?",
+        "options": [
+         "From Friday",
+         "From Monday",
+         "Next month",
+         "Tomorrow"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Answer four interview questions: your last job, your skills, your strength, when you are available.",
+      "model_answer": "I worked as a shop assistant for a year. I can use a computer and speak English. My strength is that I'm reliable. I'm available from next Monday.",
+      "useful_phrases": [
+       "I worked as...",
+       "I can...",
+       "My strength is...",
+       "I'm available from..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Shopping and Services",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Comparing products",
+     "goal": "I can compare two things.",
+     "explanation": "To compare two things use comparative adjectives. Add -er to short adjectives (cheap-cheaper) and more to long adjectives (more expensive). Use than: This phone is cheaper than that one. Compare price, size and quality.",
+     "vocabulary": [
+      {
+       "word": "cheaper",
+       "meaning": "lower in price",
+       "example": "This one is cheaper.",
+       "id": "lebih murah"
+      },
+      {
+       "word": "bigger",
+       "meaning": "larger",
+       "example": "The screen is bigger.",
+       "id": "lebih besar"
+      },
+      {
+       "word": "better",
+       "meaning": "of higher quality",
+       "example": "This camera is better.",
+       "id": "lebih baik"
+      },
+      {
+       "word": "newer",
+       "meaning": "more recent",
+       "example": "This model is newer.",
+       "id": "lebih baru"
+      },
+      {
+       "word": "lighter",
+       "meaning": "weighing less",
+       "example": "The laptop is lighter.",
+       "id": "lebih ringan"
+      },
+      {
+       "word": "quality",
+       "meaning": "how good something is",
+       "example": "The quality is high.",
+       "id": "kualitas"
+      }
+     ],
+     "grammar": {
+      "point": "comparative adjectives",
+      "rule": "Short adjective + -er + than: cheap-cheaper than, big-bigger than. Long adjective: more expensive than. Irregular: good-better.",
+      "examples": [
+       "This phone is cheaper than that phone.",
+       "That laptop is more expensive than this one."
+      ],
+      "exercises": [
+       {
+        "q": "This bag is ___ than that bag.",
+        "options": [
+         "light",
+         "lighter",
+         "lightest",
+         "more light"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The new phone is ___ expensive than the old one.",
+        "options": [
+         "most",
+         "much",
+         "more",
+         "very"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "This camera is ___ than that one. (good)",
+        "options": [
+         "better",
+         "gooder",
+         "best",
+         "more good"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ana",
+        "t": "Which phone do you like, Rudi?"
+       },
+       {
+        "s": "Rudi",
+        "t": "This one is cheaper, but that one has a bigger screen."
+       },
+       {
+        "s": "Ana",
+        "t": "The bigger one is newer and the quality is better."
+       },
+       {
+        "s": "Rudi",
+        "t": "True, but it's more expensive."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Which phone is cheaper?",
+        "options": [
+         "This one",
+         "That one",
+         "Both",
+         "Neither"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is better about the other phone?",
+        "options": [
+         "The price",
+         "The color",
+         "The battery only",
+         "The screen and quality"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Compare two products you know, such as two phones or two bikes.",
+      "model_answer": "My phone is newer than my sister's phone. Hers is cheaper, but mine is lighter and the camera is better.",
+      "useful_phrases": [
+       "... is cheaper than...",
+       "... is better than...",
+       "The quality is...",
+       "more expensive than..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "The best choice",
+     "goal": "I can say which one is the best.",
+     "explanation": "To say something is number one in a group, use the superlative: the cheapest, the most popular. Use the before the superlative. A shop assistant often says: This is the most popular laptop. Words like brand, review and discount help you choose.",
+     "vocabulary": [
+      {
+       "word": "the cheapest",
+       "meaning": "lowest price",
+       "example": "It is the cheapest laptop.",
+       "id": "paling murah"
+      },
+      {
+       "word": "the most popular",
+       "meaning": "liked by most people",
+       "example": "It is the most popular brand.",
+       "id": "paling populer"
+      },
+      {
+       "word": "brand",
+       "meaning": "company name for products",
+       "example": "Which brand do you like?",
+       "id": "merek"
+      },
+      {
+       "word": "review",
+       "meaning": "opinion about a product",
+       "example": "The reviews are good.",
+       "id": "ulasan"
+      },
+      {
+       "word": "offer",
+       "meaning": "special price",
+       "example": "There is an offer this week.",
+       "id": "penawaran"
+      },
+      {
+       "word": "discount",
+       "meaning": "lower price",
+       "example": "You get a ten percent discount.",
+       "id": "diskon"
+      }
+     ],
+     "grammar": {
+      "point": "superlative adjectives",
+      "rule": "the + adjective-est: the cheapest. the most + long adjective: the most popular. Irregular: the best, the worst.",
+      "examples": [
+       "This is the cheapest laptop in the shop.",
+       "That is the most popular brand."
+      ],
+      "exercises": [
+       {
+        "q": "This is ___ laptop in the shop. (cheap)",
+        "options": [
+         "cheaper",
+         "cheapest",
+         "the cheapest",
+         "the most cheap"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "It is the ___ popular brand.",
+        "options": [
+         "most",
+         "more",
+         "much",
+         "best"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Which is ___ phone? (good)",
+        "options": [
+         "the goodest",
+         "better",
+         "the most good",
+         "the best"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Clerk",
+        "t": "This is the most popular laptop in our shop."
+       },
+       {
+        "s": "Buyer",
+        "t": "Is it the cheapest?"
+       },
+       {
+        "s": "Clerk",
+        "t": "No, but it has the best reviews. And there is a ten percent discount this week."
+       },
+       {
+        "s": "Buyer",
+        "t": "OK, I'll take it."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Why is the laptop popular?",
+        "options": [
+         "It has the best reviews",
+         "It is the cheapest",
+         "It is the lightest",
+         "It is the newest"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is the offer?",
+        "options": [
+         "Free bag",
+         "Ten percent discount",
+         "Free delivery",
+         "Half price"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Recommend the best product in a category. Explain why it's the best.",
+      "model_answer": "I think the best phone is this one. It is the most popular brand and it has the best camera. It is also not the most expensive.",
+      "useful_phrases": [
+       "the best...",
+       "the most popular...",
+       "I recommend...",
+       "because it is..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Returning and complaining",
+     "goal": "I can return an item politely.",
+     "explanation": "If a product does not work, you can return or exchange it. Explain the problem simply: It doesn't work. It's too small. Show your receipt and ask for a refund or an exchange. Be polite but clear.",
+     "vocabulary": [
+      {
+       "word": "refund",
+       "meaning": "money you get back",
+       "example": "I'd like a refund.",
+       "id": "pengembalian uang"
+      },
+      {
+       "word": "exchange",
+       "meaning": "to change for another one",
+       "example": "Can I exchange it?",
+       "id": "menukar"
+      },
+      {
+       "word": "broken",
+       "meaning": "not working because it is damaged",
+       "example": "The screen is broken.",
+       "id": "rusak"
+      },
+      {
+       "word": "receipt",
+       "meaning": "proof of payment",
+       "example": "Here is my receipt.",
+       "id": "struk"
+      },
+      {
+       "word": "warranty",
+       "meaning": "promise to fix a product",
+       "example": "It has a one-year warranty.",
+       "id": "garansi"
+      },
+      {
+       "word": "faulty",
+       "meaning": "not working correctly",
+       "example": "This item is faulty.",
+       "id": "cacat"
+      }
+     ],
+     "grammar": {
+      "point": "It doesn't work / It's too + adjective",
+      "rule": "Present simple negative for problems: It doesn't work. too + adjective: It's too small. Request: Could I have a refund?",
+      "examples": [
+       "It doesn't work. It's too small.",
+       "Could I exchange it, please?"
+      ],
+      "exercises": [
+       {
+        "q": "The phone ___ work.",
+        "options": [
+         "don't",
+         "doesn't",
+         "isn't",
+         "not"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The shirt is ___ small for me.",
+        "options": [
+         "too",
+         "very",
+         "enough",
+         "so much"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Could I have a ___, please?",
+        "options": [
+         "refunds",
+         "refunded",
+         "refund",
+         "refunding"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Customer",
+        "t": "Hello, I bought this phone last week, but it doesn't work."
+       },
+       {
+        "s": "Clerk",
+        "t": "I'm sorry. Do you have the receipt?"
+       },
+       {
+        "s": "Customer",
+        "t": "Yes, here it is. Could I have a refund?"
+       },
+       {
+        "s": "Clerk",
+        "t": "Sure. Or you can exchange it. It still has a warranty."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What's wrong with the phone?",
+        "options": [
+         "It's too big",
+         "It's the wrong color",
+         "It's too expensive",
+         "It doesn't work"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What does the clerk offer?",
+        "options": [
+         "A refund or an exchange",
+         "Only a refund",
+         "A discount",
+         "A new case"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain a problem with a product and say what you want.",
+      "model_answer": "Hello. I bought this headset yesterday, but it doesn't work. Here is the receipt. Could I have a refund or an exchange, please?",
+      "useful_phrases": [
+       "It doesn't work.",
+       "It's too...",
+       "Could I have a refund?",
+       "Here is my receipt."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Services",
+     "goal": "I can use services such as the bank or post office.",
+     "explanation": "At the bank or post office you use polite requests: Could you send this parcel? I'd like to open an account. Words such as deposit, withdraw, stamp and form are useful. Say what you want clearly and politely.",
+     "vocabulary": [
+      {
+       "word": "account",
+       "meaning": "money record at a bank",
+       "example": "I'd like to open an account.",
+       "id": "rekening"
+      },
+      {
+       "word": "deposit",
+       "meaning": "to put money in the bank",
+       "example": "I want to deposit money.",
+       "id": "menyetor"
+      },
+      {
+       "word": "parcel",
+       "meaning": "package for sending",
+       "example": "Could you send this parcel?",
+       "id": "paket"
+      },
+      {
+       "word": "stamp",
+       "meaning": "small paper to put on a letter",
+       "example": "One stamp, please.",
+       "id": "prangko"
+      },
+      {
+       "word": "withdraw",
+       "meaning": "to take money out",
+       "example": "I need to withdraw cash.",
+       "id": "menarik"
+      },
+      {
+       "word": "form",
+       "meaning": "paper to fill in",
+       "example": "Please fill in this form.",
+       "id": "formulir"
+      }
+     ],
+     "grammar": {
+      "point": "Could you...? I'd like to...",
+      "rule": "Could you + base verb...? I'd like to + base verb... Please fill in this form.",
+      "examples": [
+       "Could you send this parcel to Bali?",
+       "I'd like to open an account."
+      ],
+      "exercises": [
+       {
+        "q": "Could you ___ this parcel?",
+        "options": [
+         "sending",
+         "sends",
+         "to send",
+         "send"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "I'd like ___ an account.",
+        "options": [
+         "to open",
+         "open",
+         "opening",
+         "opens"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Please fill ___ this form.",
+        "options": [
+         "on",
+         "in",
+         "at",
+         "by"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Customer",
+        "t": "Good morning. Could you send this parcel to Bali?"
+       },
+       {
+        "s": "Clerk",
+        "t": "Yes. Please fill in this form."
+       },
+       {
+        "s": "Customer",
+        "t": "How much is it?"
+       },
+       {
+        "s": "Clerk",
+        "t": "Fifty thousand rupiah. It arrives in three days."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Where is the parcel going?",
+        "options": [
+         "To Jakarta",
+         "To Bandung",
+         "To Bali",
+         "To Medan"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "How long does it take?",
+        "options": [
+         "Three days",
+         "One day",
+         "One week",
+         "Five days"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask to send a parcel. Ask about the price and time.",
+      "model_answer": "Good morning. Could you send this parcel to Bandung, please? How much is it? How long does it take? Do I need to fill in a form?",
+      "useful_phrases": [
+       "Could you send...?",
+       "How much is it?",
+       "How long does it take?",
+       "I'd like to..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "theme": "Experiences",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Have you ever...?",
+     "goal": "I can ask about life experiences.",
+     "explanation": "To talk about life experience, use the present perfect with ever and never: Have you ever tried sushi? I've never flown. Form it with have/has + past participle. We don't say when, because the time is not important.",
+     "vocabulary": [
+      {
+       "word": "ever",
+       "meaning": "at any time",
+       "example": "Have you ever been to Japan?",
+       "id": "pernah"
+      },
+      {
+       "word": "never",
+       "meaning": "not at any time",
+       "example": "I have never flown.",
+       "id": "tidak pernah"
+      },
+      {
+       "word": "tried",
+       "meaning": "tested something",
+       "example": "I've tried durian.",
+       "id": "mencoba"
+      },
+      {
+       "word": "visited",
+       "meaning": "been to a place",
+       "example": "She has visited Bali.",
+       "id": "mengunjungi"
+      },
+      {
+       "word": "met",
+       "meaning": "saw someone for the first time",
+       "example": "I've met a famous singer.",
+       "id": "bertemu"
+      },
+      {
+       "word": "flown",
+       "meaning": "traveled by plane (past participle)",
+       "example": "I've never flown.",
+       "id": "terbang"
+      }
+     ],
+     "grammar": {
+      "point": "present perfect: ever, never",
+      "rule": "Present perfect: have/has + past participle. Have you ever...? Yes, I have. / No, I haven't. I've never...",
+      "examples": [
+       "Have you ever visited Bali? Yes, I have.",
+       "I've never flown in a plane."
+      ],
+      "exercises": [
+       {
+        "q": "Have you ___ tried sushi?",
+        "options": [
+         "never",
+         "yet",
+         "ever",
+         "already"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "She ___ never flown.",
+        "options": [
+         "have",
+         "is",
+         "did",
+         "has"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "I have ___ Bali twice. (visit)",
+        "options": [
+         "visit",
+         "visited",
+         "visiting",
+         "visits"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lia",
+        "t": "Have you ever flown in a plane, Rico?"
+       },
+       {
+        "s": "Rico",
+        "t": "Yes, I have. I flew to Bali last year. Have you?"
+       },
+       {
+        "s": "Lia",
+        "t": "No, I haven't. But I've tried scuba diving."
+       },
+       {
+        "s": "Rico",
+        "t": "Really? I've never tried that."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Has Lia ever flown?",
+        "options": [
+         "No, she hasn't",
+         "Yes, she has",
+         "Once",
+         "Twice"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What has Lia tried?",
+        "options": [
+         "Scuba diving",
+         "Surfing",
+         "Skiing",
+         "Climbing"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask your partner four 'Have you ever...?' questions and answer them.",
+      "model_answer": "Have you ever visited another country? Have you ever tried sushi? Have you ever met a famous person? Have you ever flown in a plane?",
+      "useful_phrases": [
+       "Have you ever...?",
+       "Yes, I have.",
+       "No, I haven't.",
+       "I've never..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Recent news",
+     "goal": "I can talk about things that have just happened.",
+     "explanation": "To share recent news we use the present perfect with just, already and yet. I've just passed my exam. She has already arrived. Have you finished yet? Just and already go before the past participle, yet goes at the end.",
+     "vocabulary": [
+      {
+       "word": "just",
+       "meaning": "a short time ago",
+       "example": "I've just finished.",
+       "id": "baru saja"
+      },
+      {
+       "word": "already",
+       "meaning": "before now",
+       "example": "She has already left.",
+       "id": "sudah"
+      },
+      {
+       "word": "yet",
+       "meaning": "until now (questions and negatives)",
+       "example": "Have you eaten yet?",
+       "id": "belum"
+      },
+      {
+       "word": "finished",
+       "meaning": "completed",
+       "example": "I've finished my work.",
+       "id": "selesai"
+      },
+      {
+       "word": "passed",
+       "meaning": "succeeded in an exam",
+       "example": "He has passed the exam.",
+       "id": "lulus"
+      },
+      {
+       "word": "arrived",
+       "meaning": "got to a place",
+       "example": "They have arrived.",
+       "id": "tiba"
+      }
+     ],
+     "grammar": {
+      "point": "present perfect: just, already, yet",
+      "rule": "just/already between have and past participle: I've just arrived. yet at the end of questions/negatives: Have you finished yet? I haven't finished yet.",
+      "examples": [
+       "I've just passed my exam.",
+       "Have you eaten yet? Not yet."
+      ],
+      "exercises": [
+       {
+        "q": "I've ___ finished my work. (a moment ago)",
+        "options": [
+         "just",
+         "yet",
+         "ever",
+         "never"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Has she arrived ___?",
+        "options": [
+         "just",
+         "already",
+         "yet",
+         "ever"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "I haven't called him ___.",
+        "options": [
+         "yet",
+         "just",
+         "already",
+         "ever"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Voice",
+        "t": "Hi Mum, it's me. I've just passed my driving test!"
+       },
+       {
+        "s": "Voice",
+        "t": "I've already told Dad and my sister. They're very happy."
+       },
+       {
+        "s": "Voice",
+        "t": "We haven't had a party yet. Call me back!"
+       }
+      ],
+      "questions": [
+       {
+        "q": "What news does the speaker have?",
+        "options": [
+         "She has a new job",
+         "She passed her driving test",
+         "She is moving",
+         "She is sick"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Have they had a party yet?",
+        "options": [
+         "Yes, already",
+         "Maybe",
+         "They are having it now",
+         "No, not yet"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Tell a friend your news using just, already and yet.",
+      "model_answer": "I've just got a new job! I've already told my family. I haven't told my friends yet. We're going to celebrate this weekend.",
+      "useful_phrases": [
+       "I've just...",
+       "I've already...",
+       "I haven't ... yet.",
+       "Guess what!"
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Unusual hobbies",
+     "goal": "I can talk about a skill I have learned.",
+     "explanation": "To say how long something has continued, use the present perfect with for and since. Use for with a period of time (for two years) and since with a starting point (since 2020). Talk about hobbies and clubs.",
+     "vocabulary": [
+      {
+       "word": "for",
+       "meaning": "used with a period of time",
+       "example": "I've played for two years.",
+       "id": "selama"
+      },
+      {
+       "word": "since",
+       "meaning": "used with a starting point",
+       "example": "I've lived here since 2019.",
+       "id": "sejak"
+      },
+      {
+       "word": "learn",
+       "meaning": "to get knowledge",
+       "example": "I want to learn guitar.",
+       "id": "belajar"
+      },
+      {
+       "word": "practice",
+       "meaning": "to do again and again to improve",
+       "example": "I practice every day.",
+       "id": "berlatih"
+      },
+      {
+       "word": "member",
+       "meaning": "person in a group",
+       "example": "I'm a member of a club.",
+       "id": "anggota"
+      },
+      {
+       "word": "club",
+       "meaning": "group of people with the same interest",
+       "example": "I joined a chess club.",
+       "id": "klub"
+      }
+     ],
+     "grammar": {
+      "point": "present perfect with for and since",
+      "rule": "for + period: for two years, for a month. since + point in time: since 2020, since Monday. Use present perfect: I have played guitar for two years.",
+      "examples": [
+       "I have played the guitar for two years.",
+       "She has been a member since 2020."
+      ],
+      "exercises": [
+       {
+        "q": "I've played chess ___ five years.",
+        "options": [
+         "since",
+         "during",
+         "for",
+         "from"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "He has been a member ___ 2021.",
+        "options": [
+         "since",
+         "for",
+         "in",
+         "at"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She ___ practiced every day for a month.",
+        "options": [
+         "have",
+         "has",
+         "is",
+         "did"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "How long have you played the guitar, Tom?"
+       },
+       {
+        "s": "Tom",
+        "t": "I've played it for three years. I started in 2022."
+       },
+       {
+        "s": "Host",
+        "t": "Are you a member of a club?"
+       },
+       {
+        "s": "Tom",
+        "t": "Yes, I've been a member of the music club since last year."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How long has he played the guitar?",
+        "options": [
+         "One year",
+         "Since last year",
+         "Five years",
+         "Three years"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Since when is he a club member?",
+        "options": [
+         "Since last year",
+         "For three years",
+         "Since 2022",
+         "For a month"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Talk about something you have done for a long time. Use for and since.",
+      "model_answer": "I have played badminton for five years. I started when I was ten. I've been a member of the club since 2022. I practice twice a week.",
+      "useful_phrases": [
+       "I've ... for...",
+       "I've ... since...",
+       "I started when...",
+       "I practice..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Memorable moments",
+     "goal": "I can tell a short story about a memorable event.",
+     "explanation": "When you tell a story, use the past simple for finished events with a time (Last year I went to Japan), and the present perfect for experience without a time (I've been to Japan). Words like amazing, scary and finally help describe feelings.",
+     "vocabulary": [
+      {
+       "word": "amazing",
+       "meaning": "wonderful",
+       "example": "It was an amazing day.",
+       "id": "menakjubkan"
+      },
+      {
+       "word": "scary",
+       "meaning": "making you afraid",
+       "example": "The movie was scary.",
+       "id": "menakutkan"
+      },
+      {
+       "word": "proud",
+       "meaning": "happy about what you did",
+       "example": "I was proud of my son.",
+       "id": "bangga"
+      },
+      {
+       "word": "surprised",
+       "meaning": "feeling that something was unexpected",
+       "example": "I was surprised to see him.",
+       "id": "terkejut"
+      },
+      {
+       "word": "luckily",
+       "meaning": "by good luck",
+       "example": "Luckily, we caught the train.",
+       "id": "untungnya"
+      },
+      {
+       "word": "finally",
+       "meaning": "after a long time",
+       "example": "Finally, we arrived.",
+       "id": "akhirnya"
+      }
+     ],
+     "grammar": {
+      "point": "past simple vs present perfect",
+      "rule": "Past simple with a finished time: I went to Japan in 2023. Present perfect for experience: I've been to Japan. Never use a finished time with present perfect.",
+      "examples": [
+       "I went to Bali last year.",
+       "I've been to Bali twice."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ to Japan in 2023.",
+        "options": [
+         "went",
+         "have been",
+         "go",
+         "am going"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I ___ to Japan twice. (experience)",
+        "options": [
+         "went",
+         "go",
+         "have been",
+         "was going"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "___ , we arrived at midnight.",
+        "options": [
+         "Finally",
+         "Ever",
+         "Since",
+         "Yet"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Anna",
+        "t": "Last summer I went hiking in the mountains. It was amazing."
+       },
+       {
+        "s": "Anna",
+        "t": "But on the second day I got lost. I was scared."
+       },
+       {
+        "s": "Anna",
+        "t": "Luckily, a guide found me. Finally, we reached the top and I felt proud."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What happened on the second day?",
+        "options": [
+         "She found a guide",
+         "She got lost",
+         "She reached the top",
+         "She went home"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "How did she feel at the top?",
+        "options": [
+         "Scared",
+         "Surprised",
+         "Tired only",
+         "Proud"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Tell the story of a memorable day. Say what happened and how you felt.",
+      "model_answer": "Last year I went to Bali with my friends. It was amazing. The first day we went to the beach. I was surprised because the water was warm. Finally, we watched the sunset and I felt happy.",
+      "useful_phrases": [
+       "Last ... I...",
+       "It was amazing/scary.",
+       "Luckily...",
+       "Finally..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

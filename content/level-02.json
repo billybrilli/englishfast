@@ -1,0 +1,2198 @@
+{
+ "level": 2,
+ "cefr": "A1",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Getting Around",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Asking for directions",
+     "goal": "I can ask for and understand simple directions.",
+     "explanation": "To ask the way, say 'Excuse me, where is the bank?' To give directions we use imperatives, which are commands with no subject: Turn left. Go straight. Use words like corner, near and far to describe where a place is. Always be polite when you ask.",
+     "vocabulary": [
+      {
+       "word": "turn left",
+       "meaning": "to go to the left side",
+       "example": "Turn left at the corner.",
+       "id": "belok kiri"
+      },
+      {
+       "word": "turn right",
+       "meaning": "to go to the right side",
+       "example": "Turn right after the bank.",
+       "id": "belok kanan"
+      },
+      {
+       "word": "straight",
+       "meaning": "without turning",
+       "example": "Go straight for two blocks.",
+       "id": "lurus"
+      },
+      {
+       "word": "corner",
+       "meaning": "where two streets meet",
+       "example": "The shop is on the corner.",
+       "id": "sudut jalan"
+      },
+      {
+       "word": "near",
+       "meaning": "not far",
+       "example": "The bank is near here.",
+       "id": "dekat"
+      },
+      {
+       "word": "far",
+       "meaning": "a long way",
+       "example": "The station is far from here.",
+       "id": "jauh"
+      }
+     ],
+     "grammar": {
+      "point": "imperatives; prepositions of place",
+      "rule": "Imperatives use the base verb: Turn left. Go straight. Negative: Don't turn. Prepositions of place: next to, opposite, behind, between.",
+      "examples": [
+       "Go straight and turn right at the corner.",
+       "The bank is opposite the post office."
+      ],
+      "exercises": [
+       {
+        "q": "___ left at the corner.",
+        "options": [
+         "Turning",
+         "To turn",
+         "Turn",
+         "Turns"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "The bank is ___ the supermarket. (beside)",
+        "options": [
+         "next to",
+         "between",
+         "across",
+         "behind"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The park is not near; it is ___.",
+        "options": [
+         "close",
+         "next",
+         "straight",
+         "far"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Tourist",
+        "t": "Excuse me, where is the bank?"
+       },
+       {
+        "s": "Local",
+        "t": "Go straight for two blocks. Turn left at the corner."
+       },
+       {
+        "s": "Tourist",
+        "t": "Is it far?"
+       },
+       {
+        "s": "Local",
+        "t": "No, it's near. It's next to the post office."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Where is the bank?",
+        "options": [
+         "Behind the station",
+         "Next to the post office",
+         "Far from here",
+         "On the right"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What does the man do at the corner?",
+        "options": [
+         "Turn left",
+         "Turn right",
+         "Go straight",
+         "Stop"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give directions from your home to a shop near you.",
+      "model_answer": "Go out of my house and turn left. Go straight for two blocks. Turn right at the corner. The shop is next to the bank.",
+      "useful_phrases": [
+       "Go straight...",
+       "Turn left/right at...",
+       "It's next to...",
+       "It's near/far."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Using public transport",
+     "goal": "I can ask about buses and trains.",
+     "explanation": "We use 'by' to talk about transport: by bus, by train, by car. To ask how long a journey is, say 'How long does it take?' Use words like ticket, platform and schedule at a station. Listen for times and platform numbers.",
+     "vocabulary": [
+      {
+       "word": "bus stop",
+       "meaning": "place where a bus stops",
+       "example": "The bus stop is near my house.",
+       "id": "halte bus"
+      },
+      {
+       "word": "station",
+       "meaning": "place where trains stop",
+       "example": "The station is busy in the morning.",
+       "id": "stasiun"
+      },
+      {
+       "word": "ticket",
+       "meaning": "paper for a journey",
+       "example": "One ticket to Bandung, please.",
+       "id": "tiket"
+      },
+      {
+       "word": "platform",
+       "meaning": "where you wait for a train",
+       "example": "The train leaves from platform 3.",
+       "id": "peron"
+      },
+      {
+       "word": "late",
+       "meaning": "after the planned time",
+       "example": "The train is late.",
+       "id": "terlambat"
+      },
+      {
+       "word": "schedule",
+       "meaning": "list of times",
+       "example": "Check the schedule.",
+       "id": "jadwal"
+      }
+     ],
+     "grammar": {
+      "point": "by + transport; How long does it take?",
+      "rule": "by + transport (no article): by bus, by train. How long does it take? It takes + time: It takes an hour.",
+      "examples": [
+       "I go to work by train. It takes forty minutes.",
+       "How long does it take to get there?"
+      ],
+      "exercises": [
+       {
+        "q": "I go to school ___ bus.",
+        "options": [
+         "in",
+         "with",
+         "by",
+         "at"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "How long ___ it take?",
+        "options": [
+         "does",
+         "do",
+         "is",
+         "are"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The train is ___, so we must wait.",
+        "options": [
+         "early",
+         "late",
+         "fast",
+         "near"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Voice",
+        "t": "The train to Bandung is late. It will leave from platform three at ten forty."
+       },
+       {
+        "s": "Buyer",
+        "t": "One ticket to Bandung, please."
+       },
+       {
+        "s": "Clerk",
+        "t": "That's 120,000 rupiah. It takes three hours."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Which platform does the train leave from?",
+        "options": [
+         "Platform ten",
+         "Platform forty",
+         "Platform one",
+         "Platform three"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "How long is the trip?",
+        "options": [
+         "Three hours",
+         "Ten hours",
+         "One hour",
+         "Forty minutes"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Buy a train ticket. Ask when the train leaves and how long it takes.",
+      "model_answer": "Hello. One ticket to Bandung, please. When does the train leave? How long does it take? Which platform is it? Thank you.",
+      "useful_phrases": [
+       "One ticket to..., please.",
+       "When does it leave?",
+       "How long does it take?",
+       "Which platform?"
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Places in town",
+     "goal": "I can describe places in a town.",
+     "explanation": "To describe a place, we use there is and there are. In questions and negatives we use any: Are there any shops? There aren't any parks. Use a lot of for big numbers. Think about the places in your town.",
+     "vocabulary": [
+      {
+       "word": "post office",
+       "meaning": "place to send letters",
+       "example": "There is a post office on Main Street.",
+       "id": "kantor pos"
+      },
+      {
+       "word": "hospital",
+       "meaning": "place for sick people",
+       "example": "The hospital is big.",
+       "id": "rumah sakit"
+      },
+      {
+       "word": "park",
+       "meaning": "green public place",
+       "example": "There is a park near my house.",
+       "id": "taman"
+      },
+      {
+       "word": "library",
+       "meaning": "place with many books",
+       "example": "The library is quiet.",
+       "id": "perpustakaan"
+      },
+      {
+       "word": "market",
+       "meaning": "place to buy food",
+       "example": "There is a market on Sundays.",
+       "id": "pasar"
+      },
+      {
+       "word": "bridge",
+       "meaning": "road over a river",
+       "example": "The bridge is old.",
+       "id": "jembatan"
+      }
+     ],
+     "grammar": {
+      "point": "there is/there are with any, a lot of",
+      "rule": "There is/are + noun. Questions and negatives: Are there any...? There aren't any... A lot of = many.",
+      "examples": [
+       "There is a big park and there are a lot of shops.",
+       "Are there any hospitals? No, there aren't any."
+      ],
+      "exercises": [
+       {
+        "q": "There ___ a library near my house.",
+        "options": [
+         "is",
+         "are",
+         "have",
+         "has"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Are there ___ parks in your town?",
+        "options": [
+         "some",
+         "a",
+         "any",
+         "an"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "There are ___ shops on this street.",
+        "options": [
+         "much",
+         "a lot of",
+         "a",
+         "an"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Eva",
+        "t": "Tell me about your neighborhood, Hari."
+       },
+       {
+        "s": "Hari",
+        "t": "There is a small park and a market. There are a lot of shops."
+       },
+       {
+        "s": "Eva",
+        "t": "Is there a hospital?"
+       },
+       {
+        "s": "Hari",
+        "t": "No, there isn't. But there is a clinic."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is in Hari's neighborhood?",
+        "options": [
+         "A park and a market",
+         "A hospital",
+         "A cinema",
+         "A bridge"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Is there a hospital?",
+        "options": [
+         "Yes, a big one",
+         "Yes, a small one",
+         "We don't know",
+         "No, but there is a clinic"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe the area where you live: what there is and what there isn't.",
+      "model_answer": "I live in a quiet area. There is a small park and a market. There are a lot of shops. There isn't a hospital, but there is a clinic.",
+      "useful_phrases": [
+       "There is...",
+       "There are a lot of...",
+       "There isn't...",
+       "Are there any...?"
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Making plans to go out",
+     "goal": "I can suggest and accept a plan.",
+     "explanation": "To make plans with a friend, use Let's and Why don't we...? Let's go to the cinema. Why don't we visit the museum? Agree with Good idea or say Sorry, I can't. Use tonight and tomorrow to give the time.",
+     "vocabulary": [
+      {
+       "word": "cinema",
+       "meaning": "place to watch films",
+       "example": "Let's go to the cinema.",
+       "id": "bioskop"
+      },
+      {
+       "word": "museum",
+       "meaning": "place with old or special things",
+       "example": "We visited the museum.",
+       "id": "museum"
+      },
+      {
+       "word": "meet",
+       "meaning": "to see someone at a place",
+       "example": "Let's meet at six.",
+       "id": "bertemu"
+      },
+      {
+       "word": "tonight",
+       "meaning": "this evening",
+       "example": "What are you doing tonight?",
+       "id": "malam ini"
+      },
+      {
+       "word": "tomorrow",
+       "meaning": "the day after today",
+       "example": "See you tomorrow.",
+       "id": "besok"
+      },
+      {
+       "word": "invite",
+       "meaning": "to ask someone to come",
+       "example": "I invite you to my party.",
+       "id": "mengundang"
+      }
+     ],
+     "grammar": {
+      "point": "Let's...; Why don't we...?",
+      "rule": "Let's + base verb (suggest). Why don't we + base verb? (suggest). Replies: Good idea! / Sorry, I can't.",
+      "examples": [
+       "Let's go to the cinema tonight.",
+       "Why don't we meet at six?"
+      ],
+      "exercises": [
+       {
+        "q": "Let's ___ a movie tonight.",
+        "options": [
+         "watch",
+         "watching",
+         "watches",
+         "to watch"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Why don't we ___ the museum?",
+        "options": [
+         "visiting",
+         "visit",
+         "visits",
+         "to visit"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "A: Let's meet at six. B: ___.",
+        "options": [
+         "Good idea",
+         "I'm fine",
+         "It's red",
+         "Don't know"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lena",
+        "t": "What are you doing tonight?"
+       },
+       {
+        "s": "Tom",
+        "t": "Nothing. Why?"
+       },
+       {
+        "s": "Lena",
+        "t": "Let's go to the cinema. Why don't we meet at seven?"
+       },
+       {
+        "s": "Tom",
+        "t": "Good idea. See you at the cinema."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Where will they go?",
+        "options": [
+         "To the museum",
+         "To the park",
+         "To a cafe",
+         "To the cinema"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "When will they meet?",
+        "options": [
+         "At six",
+         "At eight",
+         "At seven",
+         "At noon"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Suggest a plan to a friend. Say where, when and what to do.",
+      "model_answer": "Let's go to the museum tomorrow. Why don't we meet at ten? Then we can have lunch together.",
+      "useful_phrases": [
+       "Let's...",
+       "Why don't we...?",
+       "Good idea!",
+       "Sorry, I can't."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Past Events",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Yesterday",
+     "goal": "I can say where I was and how I felt.",
+     "explanation": "We use was and were to talk about the past. Use was with I, he, she and it, and were with you, we and they. Yesterday, last night and two days ago are time words for the past. Say where you were and how you felt.",
+     "vocabulary": [
+      {
+       "word": "yesterday",
+       "meaning": "the day before today",
+       "example": "I was at home yesterday.",
+       "id": "kemarin"
+      },
+      {
+       "word": "last night",
+       "meaning": "the evening before today",
+       "example": "She was tired last night.",
+       "id": "tadi malam"
+      },
+      {
+       "word": "tired",
+       "meaning": "needing sleep",
+       "example": "We were tired.",
+       "id": "lelah"
+      },
+      {
+       "word": "busy",
+       "meaning": "having a lot to do",
+       "example": "He was busy.",
+       "id": "sibuk"
+      },
+      {
+       "word": "at home",
+       "meaning": "in your house",
+       "example": "They were at home.",
+       "id": "di rumah"
+      },
+      {
+       "word": "ago",
+       "meaning": "before now",
+       "example": "I was there two days ago.",
+       "id": "yang lalu"
+      }
+     ],
+     "grammar": {
+      "point": "past simple of be: was/were",
+      "rule": "Past of be: was (I/he/she/it), were (you/we/they). Negative: wasn't/weren't. Questions: Was he...? Were you...?",
+      "examples": [
+       "I was at home yesterday.",
+       "They weren't busy last night."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ at home yesterday.",
+        "options": [
+         "were",
+         "was",
+         "am",
+         "be"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "They ___ tired last night.",
+        "options": [
+         "were",
+         "was",
+         "are",
+         "been"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ you at school on Monday?",
+        "options": [
+         "Were",
+         "Was",
+         "Are",
+         "Is"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Dina",
+        "t": "Where were you yesterday, Ari?"
+       },
+       {
+        "s": "Ari",
+        "t": "I was at home. I was tired."
+       },
+       {
+        "s": "Dina",
+        "t": "Were your parents at home too?"
+       },
+       {
+        "s": "Ari",
+        "t": "No, they weren't. They were at work."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Where was Ari yesterday?",
+        "options": [
+         "At work",
+         "At school",
+         "At home",
+         "At the cinema"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Where were Ari's parents?",
+        "options": [
+         "At home",
+         "At school",
+         "At the market",
+         "At work"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say where you were yesterday and how you felt.",
+      "model_answer": "Yesterday I was at home in the morning. In the afternoon I was at the market. I was tired in the evening.",
+      "useful_phrases": [
+       "Yesterday I was...",
+       "I wasn't...",
+       "I was tired/busy.",
+       "Two days ago..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "What did you do?",
+     "goal": "I can talk about finished actions.",
+     "explanation": "For finished actions in the past, use the past simple. With regular verbs add -ed: watched, played, cooked. If the verb ends in -e, add only -d: lived. Tell what you did last weekend in order.",
+     "vocabulary": [
+      {
+       "word": "watched",
+       "meaning": "saw a TV show or film",
+       "example": "I watched TV last night.",
+       "id": "menonton"
+      },
+      {
+       "word": "played",
+       "meaning": "did a game or sport",
+       "example": "They played football.",
+       "id": "bermain"
+      },
+      {
+       "word": "cooked",
+       "meaning": "prepared food",
+       "example": "She cooked dinner.",
+       "id": "memasak"
+      },
+      {
+       "word": "visited",
+       "meaning": "went to see",
+       "example": "We visited my aunt.",
+       "id": "mengunjungi"
+      },
+      {
+       "word": "cleaned",
+       "meaning": "made clean",
+       "example": "I cleaned the house.",
+       "id": "membersihkan"
+      },
+      {
+       "word": "called",
+       "meaning": "phoned",
+       "example": "He called his mother.",
+       "id": "menelepon"
+      }
+     ],
+     "grammar": {
+      "point": "past simple regular verbs",
+      "rule": "Past simple regular: verb + -ed (watched). Negative: didn't + base verb: I didn't watch TV.",
+      "examples": [
+       "I cleaned my room and cooked lunch.",
+       "She didn't call me."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ TV last night.",
+        "options": [
+         "watched",
+         "watch",
+         "watching",
+         "watches"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She ___ her aunt on Sunday.",
+        "options": [
+         "visit",
+         "visiting",
+         "visits",
+         "visited"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "We ___ football yesterday.",
+        "options": [
+         "not played",
+         "didn't play",
+         "didn't played",
+         "don't play"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Kim",
+        "t": "What did you do last weekend?"
+       },
+       {
+        "s": "Rob",
+        "t": "I cleaned the house and cooked dinner."
+       },
+       {
+        "s": "Kim",
+        "t": "Did you watch a movie?"
+       },
+       {
+        "s": "Rob",
+        "t": "Yes, I watched a comedy on Sunday night."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What did Rob cook?",
+        "options": [
+         "Lunch",
+         "Breakfast",
+         "Dinner",
+         "Soup"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "When did he watch a movie?",
+        "options": [
+         "On Sunday night",
+         "On Saturday morning",
+         "On Friday",
+         "On Monday"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Tell three things you did last weekend.",
+      "model_answer": "Last weekend I cleaned my room. I cooked dinner for my family. I watched a movie on Sunday evening.",
+      "useful_phrases": [
+       "Last weekend I...",
+       "Then I...",
+       "I didn't...",
+       "It was..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Holidays",
+     "goal": "I can talk about a past trip.",
+     "explanation": "Many common verbs have irregular past forms: go becomes went, see becomes saw, eat becomes ate, have becomes had. You have to learn them by heart. Use them to tell about a holiday: where you went, what you saw and ate.",
+     "vocabulary": [
+      {
+       "word": "holiday",
+       "meaning": "time away from work or school",
+       "example": "We had a great holiday.",
+       "id": "liburan"
+      },
+      {
+       "word": "beach",
+       "meaning": "sandy place by the sea",
+       "example": "We went to the beach.",
+       "id": "pantai"
+      },
+      {
+       "word": "hotel",
+       "meaning": "place to stay when traveling",
+       "example": "The hotel was clean.",
+       "id": "hotel"
+      },
+      {
+       "word": "souvenir",
+       "meaning": "something you buy to remember a trip",
+       "example": "I bought a souvenir.",
+       "id": "oleh-oleh"
+      },
+      {
+       "word": "trip",
+       "meaning": "a journey",
+       "example": "It was a short trip.",
+       "id": "perjalanan"
+      },
+      {
+       "word": "photo",
+       "meaning": "picture from a camera",
+       "example": "I took many photos.",
+       "id": "foto"
+      }
+     ],
+     "grammar": {
+      "point": "common irregular past verbs: go, see, eat, have",
+      "rule": "Irregular past: go-went, see-saw, eat-ate, have-had, buy-bought, take-took. Negative: didn't + base form.",
+      "examples": [
+       "We went to the beach and ate fish.",
+       "I didn't see the museum."
+      ],
+      "exercises": [
+       {
+        "q": "We ___ to the beach last year.",
+        "options": [
+         "went",
+         "go",
+         "goes",
+         "going"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She ___ a lot of photos.",
+        "options": [
+         "take",
+         "taked",
+         "took",
+         "takes"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "They ___ seafood at the hotel.",
+        "options": [
+         "eated",
+         "ate",
+         "eat",
+         "eats"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Joy",
+        "t": "How was your holiday?"
+       },
+       {
+        "s": "Max",
+        "t": "It was great. We went to Bali. We stayed in a small hotel."
+       },
+       {
+        "s": "Joy",
+        "t": "What did you do?"
+       },
+       {
+        "s": "Max",
+        "t": "We went to the beach and ate fresh fish. I bought a souvenir."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Where did Max go?",
+        "options": [
+         "To Bali",
+         "To Bandung",
+         "To Japan",
+         "To Medan"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What did he buy?",
+        "options": [
+         "A hotel",
+         "A ticket",
+         "A book",
+         "A souvenir"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe your last holiday: where you went, what you did and ate.",
+      "model_answer": "Last year I went to Lombok. We stayed in a small hotel. We went to the beach every day and ate fresh fish. I took a lot of photos.",
+      "useful_phrases": [
+       "Last year I went to...",
+       "We stayed in...",
+       "We ate...",
+       "I bought..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Asking about the past",
+     "goal": "I can ask and answer questions about past events.",
+     "explanation": "To ask about the past, use did with the base verb: Did you go? What did you eat? In short answers say Yes, I did or No, I didn't. Use question words when, where, who and why to ask for details. Use first and then to order events.",
+     "vocabulary": [
+      {
+       "word": "when",
+       "meaning": "at what time",
+       "example": "When did you arrive?",
+       "id": "kapan"
+      },
+      {
+       "word": "where",
+       "meaning": "at what place",
+       "example": "Where did you go?",
+       "id": "di mana"
+      },
+      {
+       "word": "who",
+       "meaning": "which person",
+       "example": "Who did you meet?",
+       "id": "siapa"
+      },
+      {
+       "word": "why",
+       "meaning": "for what reason",
+       "example": "Why did you leave?",
+       "id": "mengapa"
+      },
+      {
+       "word": "first",
+       "meaning": "before everything else",
+       "example": "First we had cake.",
+       "id": "pertama"
+      },
+      {
+       "word": "then",
+       "meaning": "after that",
+       "example": "Then we sang.",
+       "id": "lalu"
+      }
+     ],
+     "grammar": {
+      "point": "did + subject + base verb; did/didn't",
+      "rule": "Question: Did + subject + base verb? Short answers: Yes, I did. / No, I didn't. Wh- questions: Where did you go?",
+      "examples": [
+       "Did you have a party? Yes, I did.",
+       "Where did you go? Who did you meet?"
+      ],
+      "exercises": [
+       {
+        "q": "___ you go to the party?",
+        "options": [
+         "Did",
+         "Do",
+         "Were",
+         "Are"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Where did she ___ yesterday?",
+        "options": [
+         "go",
+         "went",
+         "goes",
+         "going"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Did he call? No, he ___.",
+        "options": [
+         "wasn't",
+         "doesn't",
+         "didn't",
+         "don't"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Did you have a party for your birthday, Sita?"
+       },
+       {
+        "s": "Sita",
+        "t": "Yes, I did. We went to a restaurant."
+       },
+       {
+        "s": "Host",
+        "t": "Who did you invite?"
+       },
+       {
+        "s": "Sita",
+        "t": "My family and friends. First we ate, then we had cake."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Where was the party?",
+        "options": [
+         "At home",
+         "At a restaurant",
+         "At a park",
+         "At the cinema"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What did they do first?",
+        "options": [
+         "They had cake",
+         "They sang",
+         "They danced",
+         "They ate"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask your partner four questions about his or her last birthday.",
+      "model_answer": "When was your last birthday? Did you have a party? Who did you invite? What did you eat?",
+      "useful_phrases": [
+       "When did you...?",
+       "Did you...?",
+       "Who did you...?",
+       "What did you...?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Health and Body",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Parts of the body",
+     "goal": "I can name body parts and say where it hurts.",
+     "explanation": "When something hurts, say 'My head hurts' or 'I have a headache'. Body parts like arm and leg have regular plural forms, except some, such as foot-feet and tooth-teeth. In a clinic, tell the nurse exactly where it hurts.",
+     "vocabulary": [
+      {
+       "word": "head",
+       "meaning": "top part of the body",
+       "example": "My head hurts.",
+       "id": "kepala"
+      },
+      {
+       "word": "back",
+       "meaning": "rear part of the body",
+       "example": "His back hurts.",
+       "id": "punggung"
+      },
+      {
+       "word": "arm",
+       "meaning": "body part between shoulder and hand",
+       "example": "I hurt my arm.",
+       "id": "lengan"
+      },
+      {
+       "word": "leg",
+       "meaning": "body part for walking",
+       "example": "Her leg hurts.",
+       "id": "kaki"
+      },
+      {
+       "word": "stomach",
+       "meaning": "belly",
+       "example": "My stomach hurts after lunch.",
+       "id": "perut"
+      },
+      {
+       "word": "throat",
+       "meaning": "inside of the neck",
+       "example": "I have a sore throat.",
+       "id": "tenggorokan"
+      }
+     ],
+     "grammar": {
+      "point": "my + body part + hurts; plural nouns",
+      "rule": "My + body part + hurts (singular) or hurt (plural): My head hurts. My legs hurt. Irregular plurals: foot-feet, tooth-teeth.",
+      "examples": [
+       "My back hurts. My arms hurt.",
+       "I have a headache."
+      ],
+      "exercises": [
+       {
+        "q": "My head ___.",
+        "options": [
+         "hurts",
+         "hurt",
+         "hurting",
+         "hurted"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "My legs ___.",
+        "options": [
+         "hurts",
+         "hurting",
+         "is hurt",
+         "hurt"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "One foot, two ___.",
+        "options": [
+         "feet",
+         "foots",
+         "feets",
+         "foot"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Nurse",
+        "t": "What's the matter?"
+       },
+       {
+        "s": "Patient",
+        "t": "My stomach hurts and I have a sore throat."
+       },
+       {
+        "s": "Nurse",
+        "t": "Does your head hurt too?"
+       },
+       {
+        "s": "Patient",
+        "t": "No, but my back hurts a little."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What hurts a little?",
+        "options": [
+         "His head",
+         "His arm",
+         "His back",
+         "His leg"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Does his head hurt?",
+        "options": [
+         "Yes",
+         "No",
+         "A lot",
+         "We don't know"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say where it hurts. Tell a nurse about three parts of the body.",
+      "model_answer": "My head hurts. My throat is sore and my stomach hurts too. My back is OK.",
+      "useful_phrases": [
+       "My ... hurts.",
+       "I have a ...ache.",
+       "It hurts a lot.",
+       "Here, please."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "At the pharmacy",
+     "goal": "I can ask for medicine and understand simple advice.",
+     "explanation": "At the pharmacy we ask for medicine and listen to advice. Use should and shouldn't to give advice: You should rest. You shouldn't drink cold water. Medicine can be a pill, a cream or a syrup.",
+     "vocabulary": [
+      {
+       "word": "medicine",
+       "meaning": "something that helps you get well",
+       "example": "Take this medicine twice a day.",
+       "id": "obat"
+      },
+      {
+       "word": "pill",
+       "meaning": "small hard medicine",
+       "example": "One pill, please.",
+       "id": "pil"
+      },
+      {
+       "word": "cream",
+       "meaning": "soft medicine for the skin",
+       "example": "Put cream on your arm.",
+       "id": "krim"
+      },
+      {
+       "word": "headache",
+       "meaning": "pain in the head",
+       "example": "I have a headache.",
+       "id": "sakit kepala"
+      },
+      {
+       "word": "cold",
+       "meaning": "a mild illness with a runny nose",
+       "example": "I have a cold.",
+       "id": "pilek"
+      },
+      {
+       "word": "fever",
+       "meaning": "high body temperature",
+       "example": "He has a fever.",
+       "id": "demam"
+      }
+     ],
+     "grammar": {
+      "point": "should/shouldn't",
+      "rule": "should / shouldn't + base verb to give advice: You should rest. You shouldn't work.",
+      "examples": [
+       "You should drink water and rest.",
+       "You shouldn't eat sweet food."
+      ],
+      "exercises": [
+       {
+        "q": "You ___ rest if you have a fever.",
+        "options": [
+         "shouldn't",
+         "are",
+         "should",
+         "does"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "You ___ drink cold water.",
+        "options": [
+         "should",
+         "shouldn't",
+         "are",
+         "is"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "He ___ to see a doctor.",
+        "options": [
+         "should go",
+         "should going",
+         "should goes",
+         "should to go"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Customer",
+        "t": "Hello, I have a headache. Do you have some medicine?"
+       },
+       {
+        "s": "Pharmacist",
+        "t": "Yes, take one pill after eating. You should drink a lot of water."
+       },
+       {
+        "s": "Customer",
+        "t": "Should I stay at home?"
+       },
+       {
+        "s": "Pharmacist",
+        "t": "Yes, you should rest today."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When should he take the pill?",
+        "options": [
+         "Before sleeping",
+         "In the morning",
+         "Twice a day",
+         "After eating"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What else should he do?",
+        "options": [
+         "Rest and drink water",
+         "Go to work",
+         "Exercise",
+         "Eat sweets"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask a pharmacist for medicine for a headache.",
+      "model_answer": "Hello. I have a headache. Do you have some medicine? How many pills should I take? Thank you.",
+      "useful_phrases": [
+       "I have a...",
+       "Do you have some medicine for...?",
+       "How many should I take?",
+       "Thank you."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Feeling sick",
+     "goal": "I can say I am sick and make an appointment.",
+     "explanation": "When you feel sick, tell the doctor: I have a cough or I feel tired. Use have with illnesses and feel with adjectives. On the phone you can book an appointment: I'd like an appointment for Tuesday, please. Say your name and your problem.",
+     "vocabulary": [
+      {
+       "word": "doctor",
+       "meaning": "person who helps sick people",
+       "example": "I want to see a doctor.",
+       "id": "dokter"
+      },
+      {
+       "word": "appointment",
+       "meaning": "a planned time to meet",
+       "example": "I have an appointment at ten.",
+       "id": "janji temu"
+      },
+      {
+       "word": "cough",
+       "meaning": "noise from your throat",
+       "example": "He has a bad cough.",
+       "id": "batuk"
+      },
+      {
+       "word": "sore",
+       "meaning": "painful",
+       "example": "I have a sore throat.",
+       "id": "nyeri"
+      },
+      {
+       "word": "sick",
+       "meaning": "not well",
+       "example": "I feel sick.",
+       "id": "sakit"
+      },
+      {
+       "word": "rest",
+       "meaning": "to relax and sleep",
+       "example": "You should rest.",
+       "id": "istirahat"
+      }
+     ],
+     "grammar": {
+      "point": "have + illness; I feel + adjective",
+      "rule": "have + illness: I have a cold. feel + adjective: I feel tired. Ask for time: I'd like an appointment for Monday.",
+      "examples": [
+       "I have a cough and I feel sick.",
+       "I'd like an appointment at three."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ a cold.",
+        "options": [
+         "am",
+         "feel",
+         "have",
+         "do"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "I ___ very tired.",
+        "options": [
+         "feel",
+         "have",
+         "do",
+         "make"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I'd like an ___ for Tuesday.",
+        "options": [
+         "appointment",
+         "appoint",
+         "meeting",
+         "doctor"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Clinic",
+        "t": "Good morning. How can I help?"
+       },
+       {
+        "s": "Caller",
+        "t": "I have a cough and I feel tired. I'd like an appointment."
+       },
+       {
+        "s": "Clinic",
+        "t": "Is tomorrow at ten OK?"
+       },
+       {
+        "s": "Caller",
+        "t": "Yes, thank you. My name is Putri."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the caller's problem?",
+        "options": [
+         "A broken arm",
+         "A cough and tiredness",
+         "A headache",
+         "A stomachache"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What time is the appointment?",
+        "options": [
+         "Today at ten",
+         "Tuesday at two",
+         "Friday at nine",
+         "Tomorrow at ten"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Call a clinic and book an appointment. Say your name and your problem.",
+      "model_answer": "Hello, my name is Putri. I have a cough and I feel tired. I'd like an appointment for tomorrow morning, please.",
+      "useful_phrases": [
+       "I'd like an appointment.",
+       "I have a...",
+       "I feel...",
+       "Is ... OK?"
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Healthy habits",
+     "goal": "I can talk about a healthy lifestyle.",
+     "explanation": "Healthy habits keep us strong. Use adverbs of frequency such as always and sometimes to talk about habits, and should to give tips. For example: You should walk every day and drink more water. Give simple, clear advice.",
+     "vocabulary": [
+      {
+       "word": "exercise",
+       "meaning": "physical activity",
+       "example": "I exercise three times a week.",
+       "id": "olahraga"
+      },
+      {
+       "word": "sleep",
+       "meaning": "to rest at night",
+       "example": "You should sleep eight hours.",
+       "id": "tidur"
+      },
+      {
+       "word": "vegetables",
+       "meaning": "carrots, spinach, etc.",
+       "example": "Eat more vegetables.",
+       "id": "sayuran"
+      },
+      {
+       "word": "sugar",
+       "meaning": "sweet white food",
+       "example": "Don't eat too much sugar.",
+       "id": "gula"
+      },
+      {
+       "word": "walk",
+       "meaning": "to go on foot",
+       "example": "Walk for thirty minutes.",
+       "id": "berjalan"
+      },
+      {
+       "word": "water",
+       "meaning": "drink with no color",
+       "example": "Drink eight glasses of water.",
+       "id": "air"
+      }
+     ],
+     "grammar": {
+      "point": "adverbs of frequency; You should...",
+      "rule": "You should + base verb (advice). Add frequency: You should always sleep early. Use too much for uncountable nouns: too much sugar.",
+      "examples": [
+       "You should drink more water.",
+       "You shouldn't eat too much sugar."
+      ],
+      "exercises": [
+       {
+        "q": "You ___ walk every day.",
+        "options": [
+         "shouldn't",
+         "are",
+         "does",
+         "should"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "You shouldn't eat ___ sugar.",
+        "options": [
+         "too much",
+         "too many",
+         "a lot",
+         "few"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I ___ eat vegetables. (every day)",
+        "options": [
+         "never",
+         "always",
+         "sometimes",
+         "rarely"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Doctor",
+        "t": "Today I'll give you three tips. First, you should walk every day."
+       },
+       {
+        "s": "Doctor",
+        "t": "Second, you should eat more vegetables and drink eight glasses of water."
+       },
+       {
+        "s": "Doctor",
+        "t": "Third, you shouldn't eat too much sugar."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the first tip?",
+        "options": [
+         "Drink soda",
+         "Eat more sugar",
+         "Walk every day",
+         "Sleep less"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What shouldn't you eat too much?",
+        "options": [
+         "Sugar",
+         "Vegetables",
+         "Rice",
+         "Fruit"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give three tips for staying healthy.",
+      "model_answer": "You should exercise three times a week. You should eat more vegetables and drink water. You shouldn't eat too much sugar.",
+      "useful_phrases": [
+       "You should...",
+       "You shouldn't...",
+       "Always...",
+       "It's good for you."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "theme": "Free Time",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Hobbies and sports",
+     "goal": "I can say what I can and can't do.",
+     "explanation": "To talk about ability use can and can't. I can swim. She can't draw. Use the base verb after can. To ask: Can you play the guitar? Yes, I can. / No, I can't. Talk about your hobbies and sports.",
+     "vocabulary": [
+      {
+       "word": "swim",
+       "meaning": "to move in water",
+       "example": "I can swim.",
+       "id": "berenang"
+      },
+      {
+       "word": "draw",
+       "meaning": "to make pictures with a pencil",
+       "example": "She can draw well.",
+       "id": "menggambar"
+      },
+      {
+       "word": "sing",
+       "meaning": "to make music with your voice",
+       "example": "He can sing.",
+       "id": "bernyanyi"
+      },
+      {
+       "word": "football",
+       "meaning": "a game with a ball and two goals",
+       "example": "We play football on Sunday.",
+       "id": "sepak bola"
+      },
+      {
+       "word": "badminton",
+       "meaning": "a game with a racket and shuttlecock",
+       "example": "I play badminton with friends.",
+       "id": "bulu tangkis"
+      },
+      {
+       "word": "guitar",
+       "meaning": "an instrument with six strings",
+       "example": "He can play the guitar.",
+       "id": "gitar"
+      }
+     ],
+     "grammar": {
+      "point": "can/can't for ability",
+      "rule": "can + base verb for ability. Negative: can't (cannot). Question: Can you...? Short answer: Yes, I can. / No, I can't.",
+      "examples": [
+       "I can swim but I can't draw.",
+       "Can you play the guitar? Yes, I can."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ swim very well.",
+        "options": [
+         "can",
+         "can't to",
+         "cans",
+         "am"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She ___ play the guitar. (no)",
+        "options": [
+         "can",
+         "can't",
+         "cans",
+         "doesn't can"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "___ you sing? Yes, I can.",
+        "options": [
+         "Do",
+         "Are",
+         "Can",
+         "Does"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ben",
+        "t": "What can you do, Lisa?"
+       },
+       {
+        "s": "Lisa",
+        "t": "I can swim and I can draw. I can't play the guitar."
+       },
+       {
+        "s": "Ben",
+        "t": "I can play the guitar and badminton."
+       },
+       {
+        "s": "Lisa",
+        "t": "Great! Can you sing?"
+       },
+       {
+        "s": "Ben",
+        "t": "No, I can't."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What can Lisa do?",
+        "options": [
+         "Play the guitar",
+         "Sing",
+         "Play badminton",
+         "Swim and draw"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Can Ben sing?",
+        "options": [
+         "No, he can't",
+         "Yes, he can",
+         "A little",
+         "We don't know"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say three things you can do and one thing you can't do.",
+      "model_answer": "I can swim. I can play badminton. I can cook rice. I can't play the guitar.",
+      "useful_phrases": [
+       "I can...",
+       "I can't...",
+       "Can you...?",
+       "I'm good at..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Invitations",
+     "goal": "I can invite someone and reply politely.",
+     "explanation": "To invite someone, use Would you like to...? To accept, say I'd love to. To refuse politely, say Sorry, I can't and give a reason. Use words like party, free and busy. Always be kind when you decline.",
+     "vocabulary": [
+      {
+       "word": "party",
+       "meaning": "event with food and friends",
+       "example": "Would you like to come to my party?",
+       "id": "pesta"
+      },
+      {
+       "word": "join",
+       "meaning": "to take part",
+       "example": "Please join us.",
+       "id": "bergabung"
+      },
+      {
+       "word": "free",
+       "meaning": "not busy",
+       "example": "Are you free on Saturday?",
+       "id": "luang"
+      },
+      {
+       "word": "busy",
+       "meaning": "having a lot to do",
+       "example": "I'm busy tonight.",
+       "id": "sibuk"
+      },
+      {
+       "word": "welcome",
+       "meaning": "glad to have someone",
+       "example": "You are welcome to come.",
+       "id": "selamat datang"
+      },
+      {
+       "word": "sorry",
+       "meaning": "word to say you feel bad",
+       "example": "Sorry, I can't come.",
+       "id": "maaf"
+      }
+     ],
+     "grammar": {
+      "point": "Would you like to...? I'd love to / Sorry, I can't",
+      "rule": "Would you like to + base verb? Accept: I'd love to. Refuse: Sorry, I can't. I'm busy.",
+      "examples": [
+       "Would you like to come to my party?",
+       "I'd love to. / Sorry, I can't. I'm busy."
+      ],
+      "exercises": [
+       {
+        "q": "Would you like ___ come?",
+        "options": [
+         "for",
+         "at",
+         "by",
+         "to"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "A: Would you like to join us? B: ___.",
+        "options": [
+         "I'd love to",
+         "I'm Tom",
+         "It's Monday",
+         "No, thanks, I do"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Sorry, I ___ come. I'm busy.",
+        "options": [
+         "can't",
+         "can",
+         "cans",
+         "am"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Voicemail",
+        "t": "Hi Nina, it's Jake. I'm having a party on Saturday at seven."
+       },
+       {
+        "s": "Voicemail",
+        "t": "Would you like to come? There will be food and music."
+       },
+       {
+        "s": "Voicemail",
+        "t": "Call me back if you're free. Bye!"
+       }
+      ],
+      "questions": [
+       {
+        "q": "When is the party?",
+        "options": [
+         "Sunday at seven",
+         "Saturday at seven",
+         "Friday at six",
+         "Monday at eight"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What does Jake ask Nina to do?",
+        "options": [
+         "Bring food",
+         "Come early",
+         "Call him back",
+         "Buy a gift"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Invite a friend to a party, then reply to an invitation.",
+      "model_answer": "Would you like to come to my party on Saturday? It's at seven. ... I'd love to, but I'm busy that night. Sorry!",
+      "useful_phrases": [
+       "Would you like to...?",
+       "I'd love to.",
+       "Sorry, I can't.",
+       "Are you free on...?"
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Weather and seasons",
+     "goal": "I can describe weather and what people are doing.",
+     "explanation": "We use the present continuous for actions happening now: It's raining. I'm wearing a coat. Form it with am/is/are + verb-ing. Use weather words like sunny, rainy and windy, and say what the temperature is like.",
+     "vocabulary": [
+      {
+       "word": "sunny",
+       "meaning": "with a lot of sun",
+       "example": "It's sunny today.",
+       "id": "cerah"
+      },
+      {
+       "word": "rainy",
+       "meaning": "with rain",
+       "example": "It's rainy in the morning.",
+       "id": "hujan"
+      },
+      {
+       "word": "windy",
+       "meaning": "with a lot of wind",
+       "example": "It's windy at the beach.",
+       "id": "berangin"
+      },
+      {
+       "word": "cold",
+       "meaning": "low in temperature",
+       "example": "It's cold in winter.",
+       "id": "dingin"
+      },
+      {
+       "word": "hot",
+       "meaning": "high in temperature",
+       "example": "It's hot in summer.",
+       "id": "panas"
+      },
+      {
+       "word": "umbrella",
+       "meaning": "thing you hold over you in the rain",
+       "example": "Take an umbrella.",
+       "id": "payung"
+      }
+     ],
+     "grammar": {
+      "point": "present continuous; It's + weather",
+      "rule": "Present continuous: am/is/are + verb-ing. It's raining. I'm reading. Negative: I'm not reading.",
+      "examples": [
+       "It's raining and I'm staying at home.",
+       "They are not playing outside."
+      ],
+      "exercises": [
+       {
+        "q": "It ___ raining now.",
+        "options": [
+         "is",
+         "are",
+         "am",
+         "be"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I ___ wearing a coat.",
+        "options": [
+         "am",
+         "is",
+         "are",
+         "be"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She is ___ a book.",
+        "options": [
+         "read",
+         "reads",
+         "reading",
+         "to read"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Reporter",
+        "t": "Good morning. It's sunny and hot in Jakarta today."
+       },
+       {
+        "s": "Reporter",
+        "t": "But it's raining in Bandung and it's windy on the coast."
+       },
+       {
+        "s": "Reporter",
+        "t": "Take an umbrella if you are traveling there."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What's the weather in Bandung?",
+        "options": [
+         "Sunny",
+         "Rainy",
+         "Snowy",
+         "Cloudy only"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What should travelers take?",
+        "options": [
+         "A coat",
+         "A hat",
+         "A fan",
+         "An umbrella"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe today's weather and what you are doing.",
+      "model_answer": "It's sunny and hot today. I'm sitting at home and I'm drinking cold water. My friend is playing outside.",
+      "useful_phrases": [
+       "It's sunny/rainy/windy.",
+       "I'm ...ing.",
+       "It's hot/cold.",
+       "Take an umbrella."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Describing a photo",
+     "goal": "I can describe what is happening in a picture.",
+     "explanation": "To describe a photo, use the present continuous: She's smiling. They are standing behind a car. Say who is in the photo, what they are doing and what they are wearing. Use behind, next to and in front of to place people.",
+     "vocabulary": [
+      {
+       "word": "smiling",
+       "meaning": "showing happiness with your face",
+       "example": "She is smiling.",
+       "id": "tersenyum"
+      },
+      {
+       "word": "standing",
+       "meaning": "on your feet, not sitting",
+       "example": "The man is standing.",
+       "id": "berdiri"
+      },
+      {
+       "word": "sitting",
+       "meaning": "on a chair or ground",
+       "example": "They are sitting on a bench.",
+       "id": "duduk"
+      },
+      {
+       "word": "holding",
+       "meaning": "carrying in your hands",
+       "example": "He is holding a bag.",
+       "id": "memegang"
+      },
+      {
+       "word": "wearing",
+       "meaning": "having clothes on",
+       "example": "She is wearing a red dress.",
+       "id": "memakai"
+      },
+      {
+       "word": "behind",
+       "meaning": "at the back of",
+       "example": "The tree is behind the house.",
+       "id": "di belakang"
+      }
+     ],
+     "grammar": {
+      "point": "present continuous for actions now",
+      "rule": "Use is/are + verb-ing to describe a photo. Prepositions: behind, in front of, next to, between.",
+      "examples": [
+       "A girl is sitting next to a boy.",
+       "The man is wearing a hat and holding a bag."
+      ],
+      "exercises": [
+       {
+        "q": "The boy is ___ a hat.",
+        "options": [
+         "wears",
+         "wear",
+         "wore",
+         "wearing"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Two girls ___ smiling.",
+        "options": [
+         "is",
+         "are",
+         "am",
+         "be"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The tree is ___ the house. (at the back)",
+        "options": [
+         "behind",
+         "next",
+         "in",
+         "on"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Kim",
+        "t": "Look at this photo! That's my family at the beach."
+       },
+       {
+        "s": "Ron",
+        "t": "Who is the woman standing behind the umbrella?"
+       },
+       {
+        "s": "Kim",
+        "t": "That's my mother. She's wearing a blue hat."
+       },
+       {
+        "s": "Ron",
+        "t": "And the boy sitting next to her?"
+       },
+       {
+        "s": "Kim",
+        "t": "That's my brother. He's holding a ball."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is Kim's mother wearing?",
+        "options": [
+         "A red dress",
+         "A white shirt",
+         "A blue hat",
+         "Sunglasses"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What is her brother holding?",
+        "options": [
+         "A ball",
+         "A bag",
+         "An umbrella",
+         "A phone"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe a photo for one minute. Say who is there, what they are doing and wearing.",
+      "model_answer": "This is a photo of my friends at a park. Two girls are sitting on a bench and smiling. A boy is standing behind them. He is wearing a red shirt and holding a ball.",
+      "useful_phrases": [
+       "In the photo there is/are...",
+       "He/She is wearing...",
+       "They are ...ing.",
+       "Behind/next to..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2178 @@
+{
+ "level": 4,
+ "cefr": "A2",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Social Life",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Telling a story",
+     "goal": "I can tell what was happening at a past moment.",
+     "explanation": "To tell a story about the past, use the past continuous for an action in progress (I was walking) and the past simple for a shorter action that interrupted it (I saw a dog). Link them with while and when. Words like suddenly and meanwhile make a story lively.",
+     "vocabulary": [
+      {
+       "word": "while",
+       "meaning": "during the time that",
+       "example": "I was cooking while he was reading.",
+       "id": "sementara"
+      },
+      {
+       "word": "when",
+       "meaning": "at the time that",
+       "example": "I was walking when it rained.",
+       "id": "ketika"
+      },
+      {
+       "word": "suddenly",
+       "meaning": "quickly and unexpectedly",
+       "example": "Suddenly, the lights went out.",
+       "id": "tiba-tiba"
+      },
+      {
+       "word": "meanwhile",
+       "meaning": "at the same time",
+       "example": "Meanwhile, my sister was sleeping.",
+       "id": "sementara itu"
+      },
+      {
+       "word": "noticed",
+       "meaning": "saw or became aware",
+       "example": "I noticed a strange noise.",
+       "id": "menyadari"
+      },
+      {
+       "word": "realized",
+       "meaning": "understood suddenly",
+       "example": "I realized I had no keys.",
+       "id": "menyadari"
+      }
+     ],
+     "grammar": {
+      "point": "past continuous",
+      "rule": "Past continuous: was/were + verb-ing for a longer action. Past simple for the interrupting action: I was walking when I saw a dog. while + continuous, when + simple.",
+      "examples": [
+       "I was cooking when the phone rang.",
+       "While we were eating, the lights went out."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ TV when the phone rang.",
+        "options": [
+         "watched",
+         "was watching",
+         "am watching",
+         "watch"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "While she ___, he was cooking.",
+        "options": [
+         "was reading",
+         "read",
+         "reads",
+         "has read"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I was walking home ___ it started to rain.",
+        "options": [
+         "while",
+         "during",
+         "when",
+         "because"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lisa",
+        "t": "Guess what happened yesterday! I was walking to the station when I met my old teacher."
+       },
+       {
+        "s": "Lisa",
+        "t": "While we were talking, I noticed my train was leaving."
+       },
+       {
+        "s": "Lisa",
+        "t": "Suddenly I ran, and luckily I caught it."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What was Lisa doing when she met her teacher?",
+        "options": [
+         "Taking the train",
+         "Cooking dinner",
+         "Reading",
+         "Walking to the station"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What did she notice?",
+        "options": [
+         "Her train was leaving",
+         "Her bag was open",
+         "It was raining",
+         "Her phone rang"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Tell what you were doing when something unexpected happened.",
+      "model_answer": "Last week I was cooking dinner when the lights went out. While I was looking for a candle, my brother called. Suddenly the lights came back on.",
+      "useful_phrases": [
+       "I was ...ing when...",
+       "While I was...",
+       "Suddenly...",
+       "Meanwhile..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Meeting and greeting",
+     "goal": "I can start and end small talk.",
+     "explanation": "Small talk is short, friendly conversation. Use question tags to check or keep the conversation going: It's a nice day, isn't it? You're from Jakarta, aren't you? Use a positive tag after a negative sentence and a negative tag after a positive one. Answer with short answers.",
+     "vocabulary": [
+      {
+       "word": "how's it going",
+       "meaning": "a casual way to say hello",
+       "example": "Hi! How's it going?",
+       "id": "apa kabar"
+      },
+      {
+       "word": "by the way",
+       "meaning": "to add a new topic",
+       "example": "By the way, are you free later?",
+       "id": "omong-omong"
+      },
+      {
+       "word": "catch up",
+       "meaning": "to share recent news",
+       "example": "Let's catch up soon.",
+       "id": "bertukar kabar"
+      },
+      {
+       "word": "speak soon",
+       "meaning": "goodbye phrase",
+       "example": "OK, speak soon!",
+       "id": "sampai nanti"
+      },
+      {
+       "word": "keep in touch",
+       "meaning": "to stay in contact",
+       "example": "Let's keep in touch.",
+       "id": "tetap berhubungan"
+      },
+      {
+       "word": "actually",
+       "meaning": "in fact",
+       "example": "Actually, I live nearby.",
+       "id": "sebenarnya"
+      }
+     ],
+     "grammar": {
+      "point": "question tags (basic); short answers",
+      "rule": "Positive statement + negative tag: It's nice, isn't it? Negative statement + positive tag: You don't smoke, do you? Answer: Yes, it is. / No, it isn't.",
+      "examples": [
+       "It's a nice party, isn't it?",
+       "You aren't tired, are you?"
+      ],
+      "exercises": [
+       {
+        "q": "It's a nice day, ___?",
+        "options": [
+         "isn't it",
+         "is it",
+         "doesn't it",
+         "aren't it"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "You like coffee, ___?",
+        "options": [
+         "do you",
+         "aren't you",
+         "isn't you",
+         "don't you"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "She isn't here, ___?",
+        "options": [
+         "is she",
+         "isn't she",
+         "does she",
+         "was she"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Dan",
+        "t": "Hi! How's it going? Nice party, isn't it?"
+       },
+       {
+        "s": "Mei",
+        "t": "Yes, it is. You're Tom's friend, aren't you?"
+       },
+       {
+        "s": "Dan",
+        "t": "Actually, I'm his colleague. By the way, I'm Dan."
+       },
+       {
+        "s": "Mei",
+        "t": "I'm Mei. Let's keep in touch."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Who is Dan?",
+        "options": [
+         "Tom's friend",
+         "Mei's brother",
+         "Tom's colleague",
+         "Tom's boss"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What does Mei suggest at the end?",
+        "options": [
+         "Leaving the party",
+         "Keeping in touch",
+         "Dancing",
+         "Calling Tom"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Have a one-minute small-talk conversation with a partner. Use at least two question tags.",
+      "model_answer": "Hi, how's it going? It's a nice place, isn't it? You live nearby, don't you? By the way, I'm Rini. Let's keep in touch!",
+      "useful_phrases": [
+       "It's ..., isn't it?",
+       "You ..., aren't you?",
+       "By the way...",
+       "Let's keep in touch."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Invitations and refusals",
+     "goal": "I can accept or decline politely.",
+     "explanation": "When you receive an invitation, reply politely. To accept, say I'd love to. To refuse, say Unfortunately, I have other plans. Add a reason and suggest another time: Maybe next time. Thank the person even when you decline.",
+     "vocabulary": [
+      {
+       "word": "I'd love to",
+       "meaning": "a polite way to accept",
+       "example": "I'd love to come.",
+       "id": "saya senang sekali"
+      },
+      {
+       "word": "unfortunately",
+       "meaning": "sadly",
+       "example": "Unfortunately, I can't come.",
+       "id": "sayangnya"
+      },
+      {
+       "word": "other plans",
+       "meaning": "something else arranged",
+       "example": "I have other plans.",
+       "id": "rencana lain"
+      },
+      {
+       "word": "maybe next time",
+       "meaning": "a polite way to refuse",
+       "example": "Maybe next time.",
+       "id": "mungkin lain kali"
+      },
+      {
+       "word": "thanks anyway",
+       "meaning": "thanks even when refusing",
+       "example": "Thanks anyway.",
+       "id": "terima kasih tetap"
+      },
+      {
+       "word": "confirm",
+       "meaning": "to say something is sure",
+       "example": "Can you confirm by Friday?",
+       "id": "konfirmasi"
+      }
+     ],
+     "grammar": {
+      "point": "modal requests; polite refusals",
+      "rule": "Polite requests/invitations: Would you like to...? Could you come...? Refusing: Unfortunately I can't because... Suggest another time: How about next week?",
+      "examples": [
+       "Would you like to come to dinner? Unfortunately, I have other plans.",
+       "Could you confirm by Friday?"
+      ],
+      "exercises": [
+       {
+        "q": "Would you like ___ to dinner?",
+        "options": [
+         "to come",
+         "come",
+         "coming",
+         "comes"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___, I can't come. I have other plans.",
+        "options": [
+         "Luckily",
+         "Finally",
+         "Actually",
+         "Unfortunately"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Can you ___ by Friday?",
+        "options": [
+         "confirming",
+         "confirm",
+         "confirmed",
+         "confirms"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Would you like to come to my birthday dinner on Saturday?"
+       },
+       {
+        "s": "Guest",
+        "t": "Thank you! Unfortunately, I have other plans that night."
+       },
+       {
+        "s": "Host",
+        "t": "That's a pity. How about lunch on Sunday?"
+       },
+       {
+        "s": "Guest",
+        "t": "I'd love to. Could you send me the address?"
+       }
+      ],
+      "questions": [
+       {
+        "q": "Can the guest come on Saturday?",
+        "options": [
+         "Yes, she can",
+         "Maybe",
+         "No, she has other plans",
+         "Only for lunch"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What does she agree to?",
+        "options": [
+         "Lunch on Sunday",
+         "Dinner on Saturday",
+         "A party on Friday",
+         "A trip"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Decline an invitation politely and suggest another time.",
+      "model_answer": "Thank you for inviting me. Unfortunately, I have other plans on Saturday. Maybe next time? How about lunch on Sunday?",
+      "useful_phrases": [
+       "Thank you for inviting me.",
+       "Unfortunately...",
+       "How about...?",
+       "Maybe next time."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Describing events",
+     "goal": "I can describe a social event.",
+     "explanation": "Use adjectives ending in -ed to describe how we feel (bored, excited, tired) and adjectives ending in -ing to describe what causes the feeling (boring, exciting, tiring). A boring movie makes you bored. Use them to review an event.",
+     "vocabulary": [
+      {
+       "word": "boring",
+       "meaning": "not interesting",
+       "example": "The speech was boring.",
+       "id": "membosankan"
+      },
+      {
+       "word": "exciting",
+       "meaning": "making you feel energy",
+       "example": "The party was exciting.",
+       "id": "menyenangkan"
+      },
+      {
+       "word": "tiring",
+       "meaning": "making you tired",
+       "example": "The trip was tiring.",
+       "id": "melelahkan"
+      },
+      {
+       "word": "interested",
+       "meaning": "wanting to know more",
+       "example": "I'm interested in art.",
+       "id": "tertarik"
+      },
+      {
+       "word": "relaxed",
+       "meaning": "calm and comfortable",
+       "example": "I felt relaxed.",
+       "id": "santai"
+      },
+      {
+       "word": "crowded",
+       "meaning": "full of people",
+       "example": "The hall was crowded.",
+       "id": "ramai"
+      }
+     ],
+     "grammar": {
+      "point": "adjectives with -ed/-ing",
+      "rule": "-ed describes the person's feeling: I was bored. -ing describes the thing: The film was boring.",
+      "examples": [
+       "I was bored because the film was boring.",
+       "The trip was tiring and we were tired."
+      ],
+      "exercises": [
+       {
+        "q": "The movie was ___.",
+        "options": [
+         "bored",
+         "boring",
+         "bore",
+         "boringly"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "I felt ___ after the long trip.",
+        "options": [
+         "tired",
+         "tiring",
+         "tire",
+         "tires"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She is ___ in music.",
+        "options": [
+         "interesting",
+         "interest",
+         "interested",
+         "interests"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ria",
+        "t": "How was the wedding?"
+       },
+       {
+        "s": "Gina",
+        "t": "It was exciting but very crowded. The speeches were a bit boring."
+       },
+       {
+        "s": "Ria",
+        "t": "Were you tired?"
+       },
+       {
+        "s": "Gina",
+        "t": "Yes, I was. But I felt happy and relaxed at the end."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What was boring?",
+        "options": [
+         "The food",
+         "The music",
+         "The dancing",
+         "The speeches"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "How did Gina feel at the end?",
+        "options": [
+         "Happy and relaxed",
+         "Bored",
+         "Angry",
+         "Worried"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe an event you attended, and how you felt.",
+      "model_answer": "Last month I went to a concert. It was exciting but crowded. The music was amazing and I was very happy. I was tired afterwards.",
+      "useful_phrases": [
+       "It was exciting/boring.",
+       "I was interested/bored.",
+       "It was crowded.",
+       "I felt..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Food and Culture",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Describing food",
+     "goal": "I can describe tastes and ingredients.",
+     "explanation": "When we talk about food, we use countable nouns (an egg, two eggs) and uncountable nouns (rice, water). Use some, any, a lot of, a little and a few. Descriptive adjectives like fresh, salty and sour help explain the taste.",
+     "vocabulary": [
+      {
+       "word": "ingredient",
+       "meaning": "one of the foods in a dish",
+       "example": "Rice is the main ingredient.",
+       "id": "bahan"
+      },
+      {
+       "word": "fresh",
+       "meaning": "new and not old",
+       "example": "I use fresh vegetables.",
+       "id": "segar"
+      },
+      {
+       "word": "salty",
+       "meaning": "with a lot of salt",
+       "example": "The soup is too salty.",
+       "id": "asin"
+      },
+      {
+       "word": "sour",
+       "meaning": "with a sharp taste like lemon",
+       "example": "The fruit is sour.",
+       "id": "asam"
+      },
+      {
+       "word": "bowl",
+       "meaning": "deep dish",
+       "example": "A bowl of soup, please.",
+       "id": "mangkuk"
+      },
+      {
+       "word": "portion",
+       "meaning": "amount of food for one person",
+       "example": "This is a big portion.",
+       "id": "porsi"
+      }
+     ],
+     "grammar": {
+      "point": "countable and uncountable nouns; quantifiers",
+      "rule": "Countable: a few, many, a/an. Uncountable: a little, much. Both: some, a lot of, any.",
+      "examples": [
+       "There are a few eggs and a little milk.",
+       "We don't have much rice."
+      ],
+      "exercises": [
+       {
+        "q": "I need ___ eggs.",
+        "options": [
+         "a little",
+         "much",
+         "a",
+         "a few"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "There is ___ milk left.",
+        "options": [
+         "a little",
+         "a few",
+         "many",
+         "a"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "We don't have ___ rice.",
+        "options": [
+         "many",
+         "much",
+         "a few",
+         "several"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ana",
+        "t": "This is nasi goreng. The main ingredients are rice, egg and a little chicken."
+       },
+       {
+        "s": "Ana",
+        "t": "I use fresh vegetables and not much oil."
+       },
+       {
+        "s": "Ana",
+        "t": "It's a bit salty, but a lot of people love it."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What are the main ingredients?",
+        "options": [
+         "Noodles and fish",
+         "Beef and potatoes",
+         "Rice, egg and chicken",
+         "Bread and cheese"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "How does Ana describe the dish?",
+        "options": [
+         "A bit salty",
+         "Very sweet",
+         "Sour",
+         "Cold"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe your favorite dish: ingredients, taste and portion.",
+      "model_answer": "My favorite dish is soto ayam. The main ingredients are chicken, rice and fresh vegetables. It is a little salty and very tasty. A portion is quite big.",
+      "useful_phrases": [
+       "The main ingredients are...",
+       "It is a little salty/sour.",
+       "It has a lot of...",
+       "A portion is..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Following a recipe",
+     "goal": "I can follow and give simple instructions.",
+     "explanation": "To explain how to cook, use sequencers (first, next, then, finally) and imperatives (chop, boil, fry, add). Use much with uncountable nouns and many with countable nouns in questions: How much oil? How many eggs? Give clear, short steps.",
+     "vocabulary": [
+      {
+       "word": "chop",
+       "meaning": "to cut into small pieces",
+       "example": "Chop the onions.",
+       "id": "memotong"
+      },
+      {
+       "word": "boil",
+       "meaning": "to heat water until it bubbles",
+       "example": "Boil the water.",
+       "id": "merebus"
+      },
+      {
+       "word": "fry",
+       "meaning": "to cook in hot oil",
+       "example": "Fry the egg.",
+       "id": "menggoreng"
+      },
+      {
+       "word": "mix",
+       "meaning": "to put together",
+       "example": "Mix the flour and water.",
+       "id": "mencampur"
+      },
+      {
+       "word": "add",
+       "meaning": "to put more in",
+       "example": "Add some salt.",
+       "id": "menambahkan"
+      },
+      {
+       "word": "serve",
+       "meaning": "to put food on the table",
+       "example": "Serve with rice.",
+       "id": "menyajikan"
+      }
+     ],
+     "grammar": {
+      "point": "sequencers; imperatives; much/many",
+      "rule": "Sequencers: first, then, next, finally. Imperatives: Chop..., Boil... Questions: How much oil? (uncountable) How many eggs? (countable)",
+      "examples": [
+       "First chop the onions. Then fry them in a little oil.",
+       "How many eggs do you need?"
+      ],
+      "exercises": [
+       {
+        "q": "First, ___ the onions.",
+        "options": [
+         "chopping",
+         "chopped",
+         "chops",
+         "chop"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "How ___ eggs do you need?",
+        "options": [
+         "many",
+         "much",
+         "a lot",
+         "few"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How ___ oil do you use?",
+        "options": [
+         "many",
+         "much",
+         "few",
+         "several"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Chef",
+        "t": "First, chop the onions and garlic."
+       },
+       {
+        "s": "Chef",
+        "t": "Then fry them in a little oil. Add the rice and two eggs."
+       },
+       {
+        "s": "Chef",
+        "t": "Finally, add some salt and serve hot."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What do you do first?",
+        "options": [
+         "Chop the onions and garlic",
+         "Fry the rice",
+         "Add salt",
+         "Serve"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What do you add last?",
+        "options": [
+         "Eggs",
+         "Rice",
+         "Salt",
+         "Oil"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain how to make a simple dish in four steps.",
+      "model_answer": "First, boil some water. Then add the noodles. Next, add some vegetables and an egg. Finally, serve the noodles in a bowl.",
+      "useful_phrases": [
+       "First...",
+       "Then...",
+       "Next, add...",
+       "Finally, serve..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Eating out",
+     "goal": "I can ask about dishes and special diets.",
+     "explanation": "When you eat out, tell the waiter about your diet: I'm vegetarian. I'm allergic to nuts. Use too much and too many for excess, and enough for the right amount: There isn't enough salt. A starter, a main course and a dessert make a full meal.",
+     "vocabulary": [
+      {
+       "word": "vegetarian",
+       "meaning": "not eating meat",
+       "example": "I'm vegetarian.",
+       "id": "vegetarian"
+      },
+      {
+       "word": "allergic",
+       "meaning": "having a bad reaction to something",
+       "example": "I'm allergic to nuts.",
+       "id": "alergi"
+      },
+      {
+       "word": "starter",
+       "meaning": "first dish of a meal",
+       "example": "I'll have soup as a starter.",
+       "id": "hidangan pembuka"
+      },
+      {
+       "word": "main course",
+       "meaning": "the biggest dish of a meal",
+       "example": "The main course is fish.",
+       "id": "hidangan utama"
+      },
+      {
+       "word": "dessert",
+       "meaning": "sweet dish at the end",
+       "example": "I'd like a dessert.",
+       "id": "hidangan penutup"
+      },
+      {
+       "word": "tip",
+       "meaning": "extra money for good service",
+       "example": "Leave a tip.",
+       "id": "tip"
+      }
+     ],
+     "grammar": {
+      "point": "too much/too many/enough",
+      "rule": "too much + uncountable, too many + countable, enough + noun / adjective + enough: The soup isn't hot enough.",
+      "examples": [
+       "There is too much salt in the soup.",
+       "There aren't enough chairs."
+      ],
+      "exercises": [
+       {
+        "q": "There is ___ sugar in this tea.",
+        "options": [
+         "too many",
+         "too much",
+         "enough many",
+         "a few"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "There are ___ people in the restaurant.",
+        "options": [
+         "too much",
+         "enough much",
+         "too many",
+         "a little"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "The soup isn't hot ___.",
+        "options": [
+         "enough",
+         "too",
+         "much",
+         "many"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Waiter",
+        "t": "Are you ready to order?"
+       },
+       {
+        "s": "Guest",
+        "t": "Yes. I'm vegetarian and I'm allergic to nuts. Is there any meat in the soup?"
+       },
+       {
+        "s": "Waiter",
+        "t": "No, but there are a few peanuts in the salad."
+       },
+       {
+        "s": "Guest",
+        "t": "Then I'll have the soup as a starter and the pasta as a main course."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the guest allergic to?",
+        "options": [
+         "Nuts",
+         "Eggs",
+         "Fish",
+         "Milk"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does he order as a starter?",
+        "options": [
+         "The salad",
+         "Pasta",
+         "Dessert",
+         "The soup"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask the waiter about ingredients and order a three-course meal.",
+      "model_answer": "Excuse me, I'm allergic to nuts. Are there any nuts in the salad? Then I'll have the soup as a starter, the fish as a main course and a dessert, please.",
+      "useful_phrases": [
+       "I'm allergic to...",
+       "Is there any...?",
+       "As a starter...",
+       "Could I have the bill?"
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Food traditions",
+     "goal": "I can talk about a food tradition.",
+     "explanation": "We use the present simple to talk about customs and traditions: In my country we eat special food at festivals. Time expressions such as every year, on the first day and at New Year show when things happen. Describe who does what and why.",
+     "vocabulary": [
+      {
+       "word": "festival",
+       "meaning": "a special celebration",
+       "example": "We have a festival every year.",
+       "id": "festival"
+      },
+      {
+       "word": "tradition",
+       "meaning": "a custom passed down for years",
+       "example": "It is an old tradition.",
+       "id": "tradisi"
+      },
+      {
+       "word": "special",
+       "meaning": "not ordinary",
+       "example": "We cook special food.",
+       "id": "istimewa"
+      },
+      {
+       "word": "serve",
+       "meaning": "to give food to guests",
+       "example": "We serve rice and chicken.",
+       "id": "menyajikan"
+      },
+      {
+       "word": "family",
+       "meaning": "parents, children, relatives",
+       "example": "The whole family eats together.",
+       "id": "keluarga"
+      },
+      {
+       "word": "celebrate",
+       "meaning": "to do something special for an event",
+       "example": "We celebrate Eid together.",
+       "id": "merayakan"
+      }
+     ],
+     "grammar": {
+      "point": "present simple for customs; time expressions",
+      "rule": "Present simple for customs: We eat ketupat at Eid. Time expressions: every year, at New Year, on the first day.",
+      "examples": [
+       "Every year we celebrate Eid with the family.",
+       "They serve ketupat on the first day."
+      ],
+      "exercises": [
+       {
+        "q": "We ___ ketupat every Eid.",
+        "options": [
+         "eats",
+         "eating",
+         "ate",
+         "eat"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Every year they ___ a big party.",
+        "options": [
+         "have",
+         "has",
+         "having",
+         "had"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "We celebrate ___ the first day.",
+        "options": [
+         "in",
+         "on",
+         "at",
+         "by"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Guide",
+        "t": "At Eid, many families in Indonesia eat ketupat with chicken curry."
+       },
+       {
+        "s": "Guide",
+        "t": "The whole family gathers and everyone wears new clothes."
+       },
+       {
+        "s": "Guide",
+        "t": "It is a special day and people celebrate for several days."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What do many families eat at Eid?",
+        "options": [
+         "Ketupat with chicken curry",
+         "Pizza",
+         "Noodles",
+         "Sandwiches"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How long do people celebrate?",
+        "options": [
+         "One hour",
+         "One week only",
+         "Several days",
+         "One month"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe a food tradition in your country: when, what and who.",
+      "model_answer": "At Eid in my country we eat ketupat and rendang. The whole family gathers every year. We wear new clothes and visit our neighbors. It is a very special day.",
+      "useful_phrases": [
+       "Every year we...",
+       "We usually eat...",
+       "The whole family...",
+       "It's a tradition."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "City Life",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Rules and signs",
+     "goal": "I can understand and explain simple rules.",
+     "explanation": "Rules are shown with must, mustn't and have to. Use must for strong rules and mustn't for prohibitions: You must wear a seat belt. You mustn't park here. Compare with don't have to, which means not necessary.",
+     "vocabulary": [
+      {
+       "word": "allowed",
+       "meaning": "permitted",
+       "example": "Smoking is not allowed.",
+       "id": "diizinkan"
+      },
+      {
+       "word": "forbidden",
+       "meaning": "not permitted",
+       "example": "Parking is forbidden here.",
+       "id": "dilarang"
+      },
+      {
+       "word": "fine",
+       "meaning": "money you pay for breaking a rule",
+       "example": "The fine is 100,000.",
+       "id": "denda"
+      },
+      {
+       "word": "queue",
+       "meaning": "a line of people waiting",
+       "example": "Please join the queue.",
+       "id": "antrean"
+      },
+      {
+       "word": "litter",
+       "meaning": "rubbish on the ground",
+       "example": "Don't drop litter.",
+       "id": "sampah"
+      },
+      {
+       "word": "speed limit",
+       "meaning": "highest speed allowed",
+       "example": "The speed limit is 50.",
+       "id": "batas kecepatan"
+      }
+     ],
+     "grammar": {
+      "point": "must/mustn't; have to",
+      "rule": "must/have to = necessary. mustn't = forbidden. don't have to = not necessary. You must stop at red lights; you don't have to drive fast.",
+      "examples": [
+       "You mustn't park here.",
+       "You don't have to pay to enter."
+      ],
+      "exercises": [
+       {
+        "q": "You ___ park here. It's forbidden.",
+        "options": [
+         "don't have to",
+         "mustn't",
+         "can",
+         "should"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "You ___ wear a helmet on a motorbike.",
+        "options": [
+         "must",
+         "don't have to",
+         "can't",
+         "needn't"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Entry is free; you ___ pay.",
+        "options": [
+         "mustn't",
+         "must",
+         "don't have to",
+         "can't"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Voice",
+        "t": "Attention please. Smoking is not allowed in this area."
+       },
+       {
+        "s": "Voice",
+        "t": "Passengers must join the queue and mustn't block the doors."
+       },
+       {
+        "s": "Voice",
+        "t": "The speed limit on this road is 40. The fine for speeding is 500,000 rupiah."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is not allowed?",
+        "options": [
+         "Eating",
+         "Talking",
+         "Reading",
+         "Smoking"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What is the speed limit?",
+        "options": [
+         "40",
+         "50",
+         "30",
+         "60"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain three rules in a place you know, such as a school or a library.",
+      "model_answer": "In my school you must wear a uniform. You mustn't use your phone in class. You don't have to bring lunch because there is a canteen.",
+      "useful_phrases": [
+       "You must...",
+       "You mustn't...",
+       "You don't have to...",
+       "It is forbidden to..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Living in a city",
+     "goal": "I can talk about advantages and disadvantages.",
+     "explanation": "To talk about the good and bad sides of city life use too and enough. Traffic is too heavy. There aren't enough parks. Compare city and countryside and say which one you prefer and why.",
+     "vocabulary": [
+      {
+       "word": "traffic",
+       "meaning": "cars on the road",
+       "example": "Traffic is terrible in the morning.",
+       "id": "lalu lintas"
+      },
+      {
+       "word": "crowded",
+       "meaning": "full of people",
+       "example": "The city is crowded.",
+       "id": "padat"
+      },
+      {
+       "word": "noise",
+       "meaning": "loud sound",
+       "example": "I don't like the noise.",
+       "id": "kebisingan"
+      },
+      {
+       "word": "pollution",
+       "meaning": "dirty air or water",
+       "example": "Pollution is a problem.",
+       "id": "polusi"
+      },
+      {
+       "word": "public transport",
+       "meaning": "buses and trains for everyone",
+       "example": "Public transport is cheap.",
+       "id": "transportasi umum"
+      },
+      {
+       "word": "nightlife",
+       "meaning": "entertainment at night",
+       "example": "The city has great nightlife.",
+       "id": "kehidupan malam"
+      }
+     ],
+     "grammar": {
+      "point": "too, enough, not enough",
+      "rule": "too + adjective (more than you want): too crowded. not + adjective + enough: not quiet enough. There aren't enough + noun: There aren't enough parks.",
+      "examples": [
+       "The city is too noisy for me.",
+       "There aren't enough parks."
+      ],
+      "exercises": [
+       {
+        "q": "The traffic is ___ heavy in the morning.",
+        "options": [
+         "very much",
+         "enough",
+         "too",
+         "so many"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "The streets are not clean ___.",
+        "options": [
+         "enough",
+         "too",
+         "very",
+         "much"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "There aren't ___ parks in the city.",
+        "options": [
+         "too",
+         "very",
+         "many much",
+         "enough"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ani",
+        "t": "I prefer the city. There is a lot of nightlife and public transport."
+       },
+       {
+        "s": "Beni",
+        "t": "But it's too crowded and noisy. And the pollution is terrible."
+       },
+       {
+        "s": "Ani",
+        "t": "The countryside is boring."
+       },
+       {
+        "s": "Beni",
+        "t": "Not for me. It's quiet and the air is clean."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Why does Ani like the city?",
+        "options": [
+         "Quiet and clean air",
+         "Nightlife and public transport",
+         "Cheap houses",
+         "Beautiful parks"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What does Beni dislike about the city?",
+        "options": [
+         "Crowds, noise and pollution",
+         "The price",
+         "The weather",
+         "The food"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say if you prefer the city or the countryside and why.",
+      "model_answer": "I prefer the city because there is a lot of public transport and many shops. But it's too noisy and crowded. There aren't enough parks.",
+      "useful_phrases": [
+       "I prefer... because...",
+       "It's too...",
+       "There aren't enough...",
+       "On the other hand..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Giving advice about a city",
+     "goal": "I can give travel tips.",
+     "explanation": "Locals give visitors advice with should and ought to: You should try the street food. You ought to avoid rush hour. Use if to give conditions: If you go early, you will avoid the crowds. Words like safe, local and hidden gem are useful.",
+     "vocabulary": [
+      {
+       "word": "avoid",
+       "meaning": "to stay away from",
+       "example": "Avoid rush hour.",
+       "id": "menghindari"
+      },
+      {
+       "word": "safe",
+       "meaning": "not dangerous",
+       "example": "The area is safe at night.",
+       "id": "aman"
+      },
+      {
+       "word": "local",
+       "meaning": "from the place",
+       "example": "Ask a local for help.",
+       "id": "penduduk lokal"
+      },
+      {
+       "word": "tip",
+       "meaning": "useful advice",
+       "example": "Here's a tip for you.",
+       "id": "tips"
+      },
+      {
+       "word": "hidden gem",
+       "meaning": "a wonderful place few people know",
+       "example": "This cafe is a hidden gem.",
+       "id": "permata tersembunyi"
+      },
+      {
+       "word": "rush hour",
+       "meaning": "time of heavy traffic",
+       "example": "Avoid rush hour.",
+       "id": "jam sibuk"
+      }
+     ],
+     "grammar": {
+      "point": "should/ought to; if you...",
+      "rule": "should / ought to + base verb for advice. If + present, will + base verb: If you go early, you will avoid the crowds.",
+      "examples": [
+       "You should try the local food.",
+       "You ought to avoid rush hour."
+      ],
+      "exercises": [
+       {
+        "q": "You ___ avoid rush hour.",
+        "options": [
+         "shouldn't",
+         "should",
+         "are",
+         "did"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "You ought ___ try the food.",
+        "options": [
+         "to",
+         "for",
+         "at",
+         "in"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "If you go early, you ___ the crowds.",
+        "options": [
+         "avoid",
+         "avoided",
+         "would avoid",
+         "will avoid"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Local",
+        "t": "My tip is to visit the old town in the morning. You should avoid rush hour."
+       },
+       {
+        "s": "Visitor",
+        "t": "Is it safe at night?"
+       },
+       {
+        "s": "Local",
+        "t": "Yes, it's safe. If you want a hidden gem, you ought to try the little cafe behind the market."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When should visitors go to the old town?",
+        "options": [
+         "At night",
+         "At noon",
+         "In the morning",
+         "In the evening"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Where is the hidden gem?",
+        "options": [
+         "Behind the market",
+         "Next to the station",
+         "In the old town square",
+         "At the airport"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give a visitor advice about your city: three things to do and one to avoid.",
+      "model_answer": "You should visit the old market. You ought to try the street food. If you go early, you will avoid the crowds. You should avoid rush hour.",
+      "useful_phrases": [
+       "You should...",
+       "You ought to...",
+       "If you..., you will...",
+       "Avoid..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Problems in the neighborhood",
+     "goal": "I can report a simple problem.",
+     "explanation": "When something is wrong in the neighborhood, you can call the city service. Use the present perfect for recent problems: The street light has stopped working. Use the passive to say what happens to things: The road is repaired every year. Be polite and give details.",
+     "vocabulary": [
+      {
+       "word": "broken",
+       "meaning": "damaged and not working",
+       "example": "The lamp is broken.",
+       "id": "rusak"
+      },
+      {
+       "word": "leak",
+       "meaning": "when liquid comes out of a pipe",
+       "example": "There is a leak in the street.",
+       "id": "kebocoran"
+      },
+      {
+       "word": "complain",
+       "meaning": "to say that you are not happy",
+       "example": "I want to complain about the noise.",
+       "id": "mengeluh"
+      },
+      {
+       "word": "repair",
+       "meaning": "to fix",
+       "example": "They will repair the road.",
+       "id": "memperbaiki"
+      },
+      {
+       "word": "noisy",
+       "meaning": "making a lot of sound",
+       "example": "The neighbors are noisy.",
+       "id": "berisik"
+      },
+      {
+       "word": "report",
+       "meaning": "to tell someone about a problem",
+       "example": "I'd like to report a problem.",
+       "id": "melaporkan"
+      }
+     ],
+     "grammar": {
+      "point": "present perfect for recent problems; passive intro",
+      "rule": "Present perfect for recent news: The light has stopped working. Passive: be + past participle: The road is repaired every year.",
+      "examples": [
+       "The street light has stopped working.",
+       "The road was repaired last month."
+      ],
+      "exercises": [
+       {
+        "q": "The street light ___ stopped working.",
+        "options": [
+         "have",
+         "has",
+         "is",
+         "did"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The road ___ repaired every year.",
+        "options": [
+         "is",
+         "are",
+         "has",
+         "do"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I'd like to ___ a problem.",
+        "options": [
+         "reporting",
+         "reported",
+         "reports",
+         "report"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Resident",
+        "t": "Hello, I'd like to report a problem. A water pipe has broken on Mawar Street."
+       },
+       {
+        "s": "Operator",
+        "t": "Thank you. Has it been leaking for a long time?"
+       },
+       {
+        "s": "Resident",
+        "t": "Since this morning. The road is already wet."
+       },
+       {
+        "s": "Operator",
+        "t": "We will send someone today."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the problem?",
+        "options": [
+         "A broken water pipe",
+         "A noisy neighbor",
+         "A broken street light",
+         "A blocked road"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "When will they send someone?",
+        "options": [
+         "Tomorrow",
+         "Next week",
+         "Today",
+         "In an hour"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Report a problem in your street to the city service.",
+      "model_answer": "Hello, I'd like to report a problem. A street light has stopped working on my street. It has been broken since Monday. Could you repair it, please?",
+      "useful_phrases": [
+       "I'd like to report...",
+       "It has been ... since...",
+       "Could you repair...?",
+       "Thank you for your help."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "theme": "Plans and Predictions",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Predictions",
+     "goal": "I can predict what will happen.",
+     "explanation": "To make predictions, use will and won't, and might when you are not sure. I think it will rain. She might be late. Add probably, definitely or perhaps to show how sure you are. Weather and technology are common topics.",
+     "vocabulary": [
+      {
+       "word": "probably",
+       "meaning": "likely",
+       "example": "It will probably rain.",
+       "id": "mungkin besar kemungkinan"
+      },
+      {
+       "word": "definitely",
+       "meaning": "for sure",
+       "example": "I will definitely come.",
+       "id": "pasti"
+      },
+      {
+       "word": "perhaps",
+       "meaning": "maybe",
+       "example": "Perhaps he will call.",
+       "id": "barangkali"
+      },
+      {
+       "word": "future",
+       "meaning": "time to come",
+       "example": "The future is bright.",
+       "id": "masa depan"
+      },
+      {
+       "word": "prediction",
+       "meaning": "a guess about what will happen",
+       "example": "Her prediction was right.",
+       "id": "prediksi"
+      },
+      {
+       "word": "forecast",
+       "meaning": "report of expected weather",
+       "example": "The forecast says rain.",
+       "id": "ramalan"
+      }
+     ],
+     "grammar": {
+      "point": "will/won't; might",
+      "rule": "will / won't + base verb for predictions. might = possible. probably goes after will and before won't: It will probably rain. It probably won't rain.",
+      "examples": [
+       "It will probably rain tomorrow.",
+       "She might be late."
+      ],
+      "exercises": [
+       {
+        "q": "I think it ___ rain tomorrow.",
+        "options": [
+         "is",
+         "does",
+         "has",
+         "will"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "She ___ come. I'm not sure.",
+        "options": [
+         "will",
+         "might",
+         "does",
+         "is"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "It will ___ rain tonight. (very likely)",
+        "options": [
+         "probably",
+         "perhaps",
+         "never",
+         "yet"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Radio",
+        "t": "Here is the weather forecast. Tomorrow will be cloudy with a chance of rain."
+       },
+       {
+        "s": "Radio",
+        "t": "It will probably rain in the afternoon. Temperatures will be around 28 degrees."
+       },
+       {
+        "s": "Radio",
+        "t": "On Sunday it might be sunny, but we are not sure."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What will the weather probably be like tomorrow afternoon?",
+        "options": [
+         "Sunny",
+         "Snowy",
+         "Rainy",
+         "Windy"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What might happen on Sunday?",
+        "options": [
+         "It might be sunny",
+         "It will definitely rain",
+         "It will be cold",
+         "It will snow"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Make three predictions about next year using will, won't and might.",
+      "model_answer": "I think I will start a new job next year. I probably won't move house. I might travel to Japan.",
+      "useful_phrases": [
+       "I think... will...",
+       "I probably won't...",
+       "I might...",
+       "Perhaps..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Promises and offers",
+     "goal": "I can make offers and promises.",
+     "explanation": "Use will to decide something at the moment of speaking, to offer help or to promise: I'll carry that for you. I'll call you tonight. Short forms with 'll are very common in speech. Say Don't worry to calm someone.",
+     "vocabulary": [
+      {
+       "word": "promise",
+       "meaning": "to say you will definitely do something",
+       "example": "I promise I'll be there.",
+       "id": "janji"
+      },
+      {
+       "word": "offer",
+       "meaning": "to say you will help",
+       "example": "I'll offer you a ride.",
+       "id": "menawarkan"
+      },
+      {
+       "word": "carry",
+       "meaning": "to hold and move something",
+       "example": "I'll carry your bag.",
+       "id": "membawa"
+      },
+      {
+       "word": "help",
+       "meaning": "to make something easier",
+       "example": "Can I help you?",
+       "id": "membantu"
+      },
+      {
+       "word": "remind",
+       "meaning": "to make someone remember",
+       "example": "I'll remind you tomorrow.",
+       "id": "mengingatkan"
+      },
+      {
+       "word": "don't worry",
+       "meaning": "a way to calm someone",
+       "example": "Don't worry, I'll help.",
+       "id": "jangan khawatir"
+      }
+     ],
+     "grammar": {
+      "point": "will for decisions, offers and promises",
+      "rule": "will for spontaneous decisions, offers and promises: I'll carry it. I won't be late. Short form: I'll, you'll, he'll.",
+      "examples": [
+       "I'll carry your bag. Don't worry.",
+       "I promise I won't be late."
+      ],
+      "exercises": [
+       {
+        "q": "That bag looks heavy. I ___ carry it for you.",
+        "options": [
+         "am going to",
+         "'ll",
+         "would",
+         "was"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "I ___ be late, I promise.",
+        "options": [
+         "don't",
+         "am not",
+         "will",
+         "won't"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "A: I forgot my wallet. B: ___ lend you some money.",
+        "options": [
+         "I'm going to",
+         "I would",
+         "I'll",
+         "I did"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Sam",
+        "t": "I have a lot of boxes to move and I'm tired."
+       },
+       {
+        "s": "Ria",
+        "t": "Don't worry, I'll help you carry them."
+       },
+       {
+        "s": "Sam",
+        "t": "Thank you! Can you come at ten?"
+       },
+       {
+        "s": "Ria",
+        "t": "Sure. I'll be there at ten and I'll bring my brother, too."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does Ria offer to do?",
+        "options": [
+         "Help carry boxes",
+         "Cook lunch",
+         "Drive him home",
+         "Call a friend"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What time will Ria come?",
+        "options": [
+         "At ten",
+         "At nine",
+         "At eleven",
+         "At noon"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Offer to help a friend with a problem and make a promise.",
+      "model_answer": "You look tired. Don't worry, I'll help you with your homework. I'll come at six. I promise I won't be late.",
+      "useful_phrases": [
+       "I'll help you.",
+       "Don't worry.",
+       "I promise I'll...",
+       "I'll remind you."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "If this happens...",
+     "goal": "I can talk about possible results.",
+     "explanation": "The first conditional describes a real possible future: If it rains, we will stay at home. Use if + present simple, will + base verb. Unless means if not. As soon as shows what happens right after. Talk about plans that depend on the weather.",
+     "vocabulary": [
+      {
+       "word": "if",
+       "meaning": "used for a condition",
+       "example": "If it rains, we will stay home.",
+       "id": "jika"
+      },
+      {
+       "word": "unless",
+       "meaning": "if not",
+       "example": "Unless it rains, we will go.",
+       "id": "kecuali jika"
+      },
+      {
+       "word": "as soon as",
+       "meaning": "immediately when",
+       "example": "I'll call as soon as I arrive.",
+       "id": "segera setelah"
+      },
+      {
+       "word": "result",
+       "meaning": "what happens afterwards",
+       "example": "The result was good.",
+       "id": "hasil"
+      },
+      {
+       "word": "miss",
+       "meaning": "to fail to catch",
+       "example": "If you hurry, you won't miss the bus.",
+       "id": "ketinggalan"
+      },
+      {
+       "word": "catch",
+       "meaning": "to get on a bus or train",
+       "example": "We will catch the last train.",
+       "id": "mengejar"
+      }
+     ],
+     "grammar": {
+      "point": "first conditional",
+      "rule": "First conditional: if + present simple, will + base verb. unless = if not. as soon as + present simple.",
+      "examples": [
+       "If it rains, we will stay at home.",
+       "I'll call you as soon as I arrive."
+      ],
+      "exercises": [
+       {
+        "q": "If it ___ tomorrow, we will stay at home.",
+        "options": [
+         "will rain",
+         "rained",
+         "rains",
+         "raining"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "We will go ___ it rains. (if not)",
+        "options": [
+         "unless",
+         "if",
+         "because",
+         "so"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I'll call you as soon as I ___.",
+        "options": [
+         "will arrive",
+         "arrive",
+         "arrived",
+         "arriving"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Tina",
+        "t": "What are you doing this weekend, Mark?"
+       },
+       {
+        "s": "Mark",
+        "t": "If the weather is good, we will go to the beach."
+       },
+       {
+        "s": "Tina",
+        "t": "And if it rains?"
+       },
+       {
+        "s": "Mark",
+        "t": "We'll stay home and watch movies. I'll call you as soon as I know."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What will they do if the weather is good?",
+        "options": [
+         "Go to the beach",
+         "Stay home",
+         "Watch movies",
+         "Go shopping"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "When will Mark call?",
+        "options": [
+         "Tomorrow",
+         "Tonight",
+         "On Sunday",
+         "As soon as he knows"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say what you will do if the weather is bad this weekend, and what you will do if it is good.",
+      "model_answer": "If the weather is good, I will go to the park with my friends. If it rains, I will stay home and read. I'll call my friend as soon as I decide.",
+      "useful_phrases": [
+       "If..., I will...",
+       "Unless...",
+       "As soon as...",
+       "If it rains..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Goals and ambitions",
+     "goal": "I can describe my goals.",
+     "explanation": "To talk about goals and plans, use going to for plans you have already decided and will for sudden decisions. I'm going to save money for a trip. I want to improve my English. Words like goal, ambition and achieve are useful when talking about your future.",
+     "vocabulary": [
+      {
+       "word": "goal",
+       "meaning": "something you want to achieve",
+       "example": "My goal is to learn English.",
+       "id": "tujuan"
+      },
+      {
+       "word": "ambition",
+       "meaning": "a strong wish to succeed",
+       "example": "She has a big ambition.",
+       "id": "ambisi"
+      },
+      {
+       "word": "achieve",
+       "meaning": "to succeed in doing",
+       "example": "I want to achieve my dream.",
+       "id": "mencapai"
+      },
+      {
+       "word": "plan",
+       "meaning": "an idea of what you will do",
+       "example": "I have a plan.",
+       "id": "rencana"
+      },
+      {
+       "word": "save",
+       "meaning": "to keep money",
+       "example": "I'm going to save money.",
+       "id": "menabung"
+      },
+      {
+       "word": "improve",
+       "meaning": "to get better",
+       "example": "I want to improve my English.",
+       "id": "meningkatkan"
+      }
+     ],
+     "grammar": {
+      "point": "going to vs will; want to",
+      "rule": "going to for decided plans: I'm going to save money. will for sudden decisions: I'll call him now. want to + base verb: I want to improve.",
+      "examples": [
+       "I'm going to save money for a trip.",
+       "I want to improve my English."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ going to save money this year.",
+        "options": [
+         "am",
+         "is",
+         "are",
+         "will"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I want ___ my English.",
+        "options": [
+         "improve",
+         "to improve",
+         "improving",
+         "improved"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The phone is ringing. I ___ answer it!",
+        "options": [
+         "am going to",
+         "will to",
+         "'ll",
+         "would"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "What are your goals for the next five years, Dewi?"
+       },
+       {
+        "s": "Dewi",
+        "t": "I'm going to finish my degree and I want to improve my English."
+       },
+       {
+        "s": "Host",
+        "t": "What is your biggest ambition?"
+       },
+       {
+        "s": "Dewi",
+        "t": "To open my own cafe. I'm going to save money every month."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is Dewi's biggest ambition?",
+        "options": [
+         "To finish her degree",
+         "To travel",
+         "To teach English",
+         "To open her own cafe"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What is she going to do every month?",
+        "options": [
+         "Save money",
+         "Study abroad",
+         "Take a trip",
+         "Change jobs"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe your goals for the next five years.",
+      "model_answer": "In five years I want to speak English well. I'm going to take a course and practice every day. I'm also going to save money to start my own business.",
+      "useful_phrases": [
+       "I want to...",
+       "I'm going to...",
+       "My goal is...",
+       "In five years..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
