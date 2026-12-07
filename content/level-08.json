@@ -1,0 +1,1632 @@
+{
+ "level": 8,
+ "cefr": "B2",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Manners and Etiquette",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Giving advice on local customs to a colleague",
+     "goal": "I can advise a colleague about cultural expectations.",
+     "explanation": "When you advise a new colleague on local customs, soften your advice with adverbs of degree such as quite, rather, fairly and slightly, and use modal verbs: You should probably arrive a bit early. It is quite normal to greet everyone. Mention what is appropriate, what is expected and what is considered taboo.",
+     "vocabulary": [
+      {
+       "word": "appropriate",
+       "meaning": "suitable for the situation",
+       "example": "Smart clothes are appropriate for meetings.",
+       "id": "pantas"
+      },
+      {
+       "word": "expected",
+       "meaning": "normal and required by others",
+       "example": "Punctuality is expected.",
+       "id": "diharapkan"
+      },
+      {
+       "word": "taboo",
+       "meaning": "something people avoid saying or doing",
+       "example": "Discussing salary is taboo here.",
+       "id": "tabu"
+      },
+      {
+       "word": "courteous",
+       "meaning": "polite and respectful",
+       "example": "He was courteous to everyone.",
+       "id": "sopan"
+      },
+      {
+       "word": "awkward",
+       "meaning": "uncomfortable",
+       "example": "It felt awkward to refuse.",
+       "id": "canggung"
+      },
+      {
+       "word": "norm",
+       "meaning": "what is usual in a group",
+       "example": "Long lunches are the norm.",
+       "id": "norma"
+      }
+     ],
+     "grammar": {
+      "point": "adverbs of degree; modal advice",
+      "rule": "Adverbs of degree: quite, rather, fairly, slightly, extremely, absolutely. Modal advice: should (probably), had better, it is advisable to. Softening: You might want to..., It's probably best to...",
+      "examples": [
+       "It's quite normal to greet everyone in the office.",
+       "You should probably arrive a little early."
+      ],
+      "exercises": [
+       {
+        "q": "It is ___ common to share food at lunch.",
+        "options": [
+         "very much",
+         "too",
+         "quite",
+         "enough"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "You ___ want to dress smartly for meetings.",
+        "options": [
+         "might",
+         "are",
+         "do",
+         "did"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "It's probably ___ to ask before taking photos.",
+        "options": [
+         "best",
+         "good than",
+         "better as",
+         "well"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Manager",
+        "t": "Welcome to the team, Paul. A few notes on how we work here. It is quite normal to greet everyone in the morning, even people you don't know."
+       },
+       {
+        "s": "Paul",
+        "t": "Noted. Is there a dress code?"
+       },
+       {
+        "s": "Manager",
+        "t": "Fairly relaxed, but you should probably dress smartly for client meetings. And it's considered taboo to talk about salaries openly."
+       },
+       {
+        "s": "Paul",
+        "t": "Thanks, that helps. I don't want to feel awkward on my first week."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is considered taboo?",
+        "options": [
+         "Greeting colleagues",
+         "Talking about salaries openly",
+         "Eating lunch together",
+         "Wearing smart clothes"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "How is the dress code described?",
+        "options": [
+         "Very strict",
+         "Casual always",
+         "Not needed",
+         "Fairly relaxed, but smart for client meetings"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Advise a new colleague on workplace manners. Use adverbs of degree and softening modals.",
+      "model_answer": "You should probably arrive a little early, because punctuality is quite important here. It's rather common to greet everyone in the morning. You might want to avoid discussing salaries, as that's considered awkward.",
+      "useful_phrases": [
+       "It's quite/fairly normal to...",
+       "You should probably...",
+       "You might want to...",
+       "It's considered taboo to..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Asking for a favor",
+     "goal": "I can ask and respond to favors politely.",
+     "explanation": "When you ask for a favor, be indirect: Would you mind covering my shift on Friday? I was wondering if you could help me. Use mind + -ing and phrases that show you recognize the inconvenience. Thank the person warmly and offer something in return.",
+     "vocabulary": [
+      {
+       "word": "favor",
+       "meaning": "a kind act you ask for",
+       "example": "Could I ask you a favor?",
+       "id": "bantuan"
+      },
+      {
+       "word": "mind",
+       "meaning": "to be bothered by",
+       "example": "Would you mind helping me?",
+       "id": "keberatan"
+      },
+      {
+       "word": "owe",
+       "meaning": "to have a debt of thanks",
+       "example": "I owe you one.",
+       "id": "berutang budi"
+      },
+      {
+       "word": "inconvenience",
+       "meaning": "trouble or difficulty",
+       "example": "I'm sorry for the inconvenience.",
+       "id": "ketidaknyamanan"
+      },
+      {
+       "word": "grateful",
+       "meaning": "thankful",
+       "example": "I'd be really grateful.",
+       "id": "berterima kasih"
+      },
+      {
+       "word": "cover for",
+       "meaning": "to do someone's work",
+       "example": "Could you cover for me on Friday?",
+       "id": "menggantikan"
+      }
+     ],
+     "grammar": {
+      "point": "indirect requests; would you mind + -ing",
+      "rule": "Indirect requests: Would you mind + -ing? I was wondering if you could + base verb. Could I ask you to...? Answers: Not at all. / No problem. / I'm afraid I can't because...",
+      "examples": [
+       "Would you mind covering my shift on Friday?",
+       "I was wondering if you could review my report."
+      ],
+      "exercises": [
+       {
+        "q": "Would you mind ___ my shift?",
+        "options": [
+         "covering",
+         "to cover",
+         "cover",
+         "covers"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I was wondering if you ___ help me.",
+        "options": [
+         "can to",
+         "do",
+         "would to",
+         "could"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "A: Would you mind helping me? B: ___.",
+        "options": [
+         "Not at all",
+         "Yes, I would",
+         "No, I wouldn't help",
+         "I do"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ana",
+        "t": "Hi Raka, would you mind covering my shift on Friday? I have a family event."
+       },
+       {
+        "s": "Raka",
+        "t": "Friday evening? Let me check. Actually, I have a dentist appointment at five."
+       },
+       {
+        "s": "Ana",
+        "t": "Oh, I see. I was wondering if you could cover just the morning, then."
+       },
+       {
+        "s": "Raka",
+        "t": "That's fine. I'll do the morning. You owe me a coffee!"
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does Ana ask?",
+        "options": [
+         "To lend money",
+         "To join a meeting",
+         "To cover her shift",
+         "To drive her"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What will Raka do?",
+        "options": [
+         "Cover all day",
+         "Cover the morning only",
+         "Refuse",
+         "Cover the evening"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask a colleague for a favor in a polite and indirect way. Offer something in return.",
+      "model_answer": "I was wondering if you could help me with my presentation. Would you mind checking my slides before Friday? I'd be really grateful, and I'll buy you lunch next week.",
+      "useful_phrases": [
+       "I was wondering if you could...",
+       "Would you mind -ing...?",
+       "I'd be really grateful.",
+       "I owe you one."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Office etiquette",
+     "goal": "I can discuss rules and norms at work.",
+     "explanation": "Shared offices need clear rules. Use modals of obligation and prohibition: You must keep the kitchen clean. You mustn't take confidential papers home. You don't have to attend the Friday meeting. Talk about dress code, noise and shared space.",
+     "vocabulary": [
+      {
+       "word": "dress code",
+       "meaning": "rules about what to wear",
+       "example": "The dress code is smart casual.",
+       "id": "aturan berpakaian"
+      },
+      {
+       "word": "shared space",
+       "meaning": "an area used by many people",
+       "example": "The kitchen is a shared space.",
+       "id": "ruang bersama"
+      },
+      {
+       "word": "punctual",
+       "meaning": "arriving at the right time",
+       "example": "Please be punctual.",
+       "id": "tepat waktu"
+      },
+      {
+       "word": "interrupt",
+       "meaning": "to speak while someone else is speaking",
+       "example": "Don't interrupt your colleagues.",
+       "id": "menyela"
+      },
+      {
+       "word": "confidential",
+       "meaning": "secret",
+       "example": "The files are confidential.",
+       "id": "rahasia"
+      },
+      {
+       "word": "courteous",
+       "meaning": "polite",
+       "example": "Be courteous to visitors.",
+       "id": "sopan"
+      }
+     ],
+     "grammar": {
+      "point": "modals of obligation and prohibition",
+      "rule": "must / have to (obligation), mustn't (prohibition), don't have to / needn't (no obligation), be allowed to (permission), should (advice). Passive modals: Files must be locked away.",
+      "examples": [
+       "You must keep the kitchen clean.",
+       "You don't have to attend the Friday meeting."
+      ],
+      "exercises": [
+       {
+        "q": "You ___ leave confidential papers on your desk.",
+        "options": [
+         "don't have to",
+         "needn't",
+         "should to",
+         "mustn't"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Staff ___ wear a uniform; it's optional.",
+        "options": [
+         "don't have to",
+         "mustn't",
+         "must",
+         "can't"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Phones ___ be used in meetings. (not allowed)",
+        "options": [
+         "needn't",
+         "mustn't",
+         "don't have to",
+         "may"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lead",
+        "t": "Let's agree on rules for the shared office. First, everyone must keep the kitchen clean."
+       },
+       {
+        "s": "Dina",
+        "t": "And phones mustn't be used in meetings, right?"
+       },
+       {
+        "s": "Lead",
+        "t": "Correct. Also, you don't have to attend the Friday briefing, but confidential files must be locked away every evening."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Which rule is about meetings?",
+        "options": [
+         "You must stay late",
+         "Everyone has to speak",
+         "Phones mustn't be used",
+         "Food is forbidden"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What must be locked away?",
+        "options": [
+         "Confidential files",
+         "Laptops",
+         "Chairs",
+         "Phones"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Propose three rules for a shared office. Use must, mustn't and don't have to.",
+      "model_answer": "I think everyone must keep the kitchen clean. Confidential papers mustn't be left on desks. And we don't have to attend the Friday meeting, but we should be punctual for all others.",
+      "useful_phrases": [
+       "Everyone must...",
+       "... mustn't...",
+       "We don't have to...",
+       "I suggest that..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Expressing sympathy",
+     "goal": "I can express sympathy appropriately.",
+     "explanation": "To express sympathy, use warm, soft language: I'm so sorry to hear that. Please accept my condolences. If there's anything I can do, just let me know. Avoid giving advice too early. Show you are listening and offer support.",
+     "vocabulary": [
+      {
+       "word": "condolences",
+       "meaning": "words of sympathy after a death",
+       "example": "Please accept my condolences.",
+       "id": "belasungkawa"
+      },
+      {
+       "word": "sorry to hear",
+       "meaning": "a phrase expressing sympathy",
+       "example": "I'm sorry to hear about your father.",
+       "id": "turut prihatin"
+      },
+      {
+       "word": "support",
+       "meaning": "help and encouragement",
+       "example": "We are here to support you.",
+       "id": "dukungan"
+      },
+      {
+       "word": "difficult time",
+       "meaning": "a hard period",
+       "example": "It must be a difficult time.",
+       "id": "masa sulit"
+      },
+      {
+       "word": "thoughts",
+       "meaning": "sympathy and care",
+       "example": "You're in our thoughts.",
+       "id": "pikiran"
+      },
+      {
+       "word": "comfort",
+       "meaning": "to make someone feel better",
+       "example": "I hope this gives you comfort.",
+       "id": "menghibur"
+      }
+     ],
+     "grammar": {
+      "point": "expressions of sympathy; softening language",
+      "rule": "Sympathy: I'm so sorry to hear that. That must be really difficult. Please accept my condolences. Softening: I can only imagine..., If there's anything I can do... Avoid: You should..., At least...",
+      "examples": [
+       "I'm so sorry to hear about your father.",
+       "If there's anything I can do, please let me know."
+      ],
+      "exercises": [
+       {
+        "q": "I'm so ___ to hear about your loss.",
+        "options": [
+         "pity",
+         "sorry",
+         "happy",
+         "sad of"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "That ___ be a really difficult time.",
+        "options": [
+         "does",
+         "has",
+         "must",
+         "can to"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "If there's anything I can do, please ___ me know.",
+        "options": [
+         "let",
+         "say",
+         "give",
+         "do"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Caller",
+        "t": "Hi Mei, I just heard about your grandmother. I'm so sorry to hear that."
+       },
+       {
+        "s": "Mei",
+        "t": "Thank you. It's a difficult time for the family."
+       },
+       {
+        "s": "Caller",
+        "t": "I can only imagine. Please take all the time you need, and if there's anything I can do for you at work, just let me know."
+       },
+       {
+        "s": "Mei",
+        "t": "That means a lot. Thank you for calling."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Why is the caller calling?",
+        "options": [
+         "To express sympathy",
+         "To ask for a favor",
+         "To invite her",
+         "To offer a job"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does the caller offer?",
+        "options": [
+         "Money",
+         "A holiday",
+         "A new job",
+         "Help with work"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Respond with sympathy to a colleague who tells you bad news. Keep your tone warm and soft.",
+      "model_answer": "I'm so sorry to hear that. That must be a really difficult time for you. Please take all the time you need, and if there's anything I can do, just let me know. You're in my thoughts.",
+      "useful_phrases": [
+       "I'm so sorry to hear that.",
+       "That must be...",
+       "If there's anything I can do...",
+       "You're in my thoughts."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Workplace Communication",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Running a meeting",
+     "goal": "I can open, lead and close a meeting.",
+     "explanation": "To run a meeting, open it clearly, follow the agenda and summarize action points. Use modal verbs of deduction to talk about unclear situations: She must be stuck in traffic. He might be on leave. That can't be right. Close the meeting by confirming who does what.",
+     "vocabulary": [
+      {
+       "word": "agenda",
+       "meaning": "list of topics for a meeting",
+       "example": "The agenda has five items.",
+       "id": "agenda"
+      },
+      {
+       "word": "action point",
+       "meaning": "a task decided in a meeting",
+       "example": "The action points are on the board.",
+       "id": "poin tindakan"
+      },
+      {
+       "word": "minutes",
+       "meaning": "official notes of a meeting",
+       "example": "I'll send the minutes tomorrow.",
+       "id": "notulen"
+      },
+      {
+       "word": "chair",
+       "meaning": "to lead a meeting",
+       "example": "Sam will chair today's meeting.",
+       "id": "memimpin"
+      },
+      {
+       "word": "item",
+       "meaning": "a topic on the agenda",
+       "example": "The next item is the budget.",
+       "id": "butir"
+      },
+      {
+       "word": "wrap up",
+       "meaning": "to finish",
+       "example": "Let's wrap up now.",
+       "id": "menyudahi"
+      }
+     ],
+     "grammar": {
+      "point": "modal verbs of deduction: must, might, can't",
+      "rule": "Deduction: must be (95% sure), might/may/could be (possible), can't be (sure it's not). Past: must have + past participle. She must be stuck in traffic. He can't have forgotten.",
+      "examples": [
+       "She must be stuck in traffic.",
+       "That can't be right; the figures don't match."
+      ],
+      "exercises": [
+       {
+        "q": "She isn't here. She ___ be stuck in traffic.",
+        "options": [
+         "can't",
+         "must",
+         "has",
+         "does"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "That ___ be right. The totals don't match.",
+        "options": [
+         "can't",
+         "must",
+         "might to",
+         "do"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "He ___ be on leave. I'm not sure.",
+        "options": [
+         "must to",
+         "does",
+         "might",
+         "can't"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Chair",
+        "t": "Good morning, everyone. Let's start. The first item on the agenda is the budget."
+       },
+       {
+        "s": "Chair",
+        "t": "Dian isn't here yet. She must be stuck in traffic. We'll begin without her."
+       },
+       {
+        "s": "Chair",
+        "t": "To wrap up, the action points are: Tom checks the figures and Lia sends the minutes by tomorrow."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Why isn't Dian here?",
+        "options": [
+         "She is probably in traffic",
+         "She is sick",
+         "She resigned",
+         "She is on holiday"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Who sends the minutes?",
+        "options": [
+         "Tom",
+         "Dian",
+         "The chair",
+         "Lia"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Lead the first five minutes of a meeting: welcome, agenda, one deduction, assign action points.",
+      "model_answer": "Good morning, everyone, and thank you for coming. Our agenda has three items: progress, budget and next steps. Rita isn't here; she must be in traffic. Let's begin. At the end, I'll confirm the action points.",
+      "useful_phrases": [
+       "Let's get started.",
+       "The first item on the agenda is...",
+       "She must be.../He might be...",
+       "To wrap up..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Disagreeing diplomatically",
+     "goal": "I can disagree politely.",
+     "explanation": "To disagree diplomatically, soften your opinion with hedging language: I see your point; however, I have a few concerns. With respect, I wonder whether we should consider an alternative. Acknowledge the other view first, then explain your reservation. This keeps the relationship positive.",
+     "vocabulary": [
+      {
+       "word": "I see your point",
+       "meaning": "phrase to acknowledge another opinion",
+       "example": "I see your point, however...",
+       "id": "saya mengerti maksud Anda"
+      },
+      {
+       "word": "however",
+       "meaning": "used to introduce a contrast",
+       "example": "However, the deadline is tight.",
+       "id": "namun"
+      },
+      {
+       "word": "with respect",
+       "meaning": "polite phrase before disagreeing",
+       "example": "With respect, I disagree.",
+       "id": "dengan hormat"
+      },
+      {
+       "word": "alternative",
+       "meaning": "another possible option",
+       "example": "Is there an alternative?",
+       "id": "alternatif"
+      },
+      {
+       "word": "concern",
+       "meaning": "worry",
+       "example": "I have a concern about the cost.",
+       "id": "kekhawatiran"
+      },
+      {
+       "word": "reservation",
+       "meaning": "doubt",
+       "example": "I have some reservations.",
+       "id": "keraguan"
+      }
+     ],
+     "grammar": {
+      "point": "hedging language; concession",
+      "rule": "Hedging: I tend to think..., It seems to me that..., I'm not entirely convinced..., Perhaps we could... Concession: Although/While I see your point, ...; That may be true, but...",
+      "examples": [
+       "I see your point, however, I have a few concerns.",
+       "I'm not entirely convinced the deadline is realistic."
+      ],
+      "exercises": [
+       {
+        "q": "I see your point, ___, I have a concern.",
+        "options": [
+         "because",
+         "however",
+         "so",
+         "although"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "I'm not ___ convinced that it's realistic.",
+        "options": [
+         "entirely",
+         "complete",
+         "totally of",
+         "very to"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ I see your point, I still disagree.",
+        "options": [
+         "Because",
+         "Unless",
+         "So",
+         "While"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lead",
+        "t": "I propose we launch the app by the end of this month."
+       },
+       {
+        "s": "Sofia",
+        "t": "I see your point, but I have some reservations. With respect, the testing isn't finished."
+       },
+       {
+        "s": "Lead",
+        "t": "We could release it in stages."
+       },
+       {
+        "s": "Sofia",
+        "t": "That's an interesting alternative. I'm not entirely convinced, but perhaps a pilot with 100 users would be safer."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is Sofia's main concern?",
+        "options": [
+         "The budget is too big",
+         "The team is too small",
+         "The testing isn't finished",
+         "The name is wrong"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What does she suggest?",
+        "options": [
+         "A pilot with 100 users",
+         "Launching immediately",
+         "Cancelling the app",
+         "Hiring more staff"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Disagree politely with a proposal at work. Use a hedging phrase and an alternative.",
+      "model_answer": "I see your point, but I have some reservations. With respect, I'm not entirely convinced we can finish by Friday. Perhaps we could extend the deadline by a week, or reduce the scope?",
+      "useful_phrases": [
+       "I see your point, however...",
+       "With respect...",
+       "I'm not entirely convinced...",
+       "Perhaps we could..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Presenting results",
+     "goal": "I can present data in short talks.",
+     "explanation": "To present results, describe trends with verbs like increase, decline, fluctuate and remain steady, and adverbs like sharply, gradually and slightly. The passive helps you report data: Sales were boosted by a new campaign. Refer to figures and forecasts with precision.",
+     "vocabulary": [
+      {
+       "word": "increase",
+       "meaning": "to rise",
+       "example": "Sales increased by 10%.",
+       "id": "meningkat"
+      },
+      {
+       "word": "decline",
+       "meaning": "to fall",
+       "example": "Profits declined slightly.",
+       "id": "menurun"
+      },
+      {
+       "word": "fluctuate",
+       "meaning": "to go up and down",
+       "example": "Prices fluctuate every month.",
+       "id": "berfluktuasi"
+      },
+      {
+       "word": "steady",
+       "meaning": "not changing",
+       "example": "Sales remained steady.",
+       "id": "stabil"
+      },
+      {
+       "word": "figures",
+       "meaning": "numbers",
+       "example": "The figures show growth.",
+       "id": "angka"
+      },
+      {
+       "word": "forecast",
+       "meaning": "prediction",
+       "example": "The forecast is positive.",
+       "id": "perkiraan"
+      }
+     ],
+     "grammar": {
+      "point": "describing trends; passive reporting",
+      "rule": "Trend verbs: rise, increase, grow / fall, drop, decline / fluctuate / remain steady. Adverbs: sharply, steadily, gradually, slightly. Passive reporting: Sales were boosted by the campaign.",
+      "examples": [
+       "Sales increased sharply in the second quarter.",
+       "Profits remained steady and were boosted by the new product."
+      ],
+      "exercises": [
+       {
+        "q": "Sales ___ sharply in March.",
+        "options": [
+         "raise",
+         "rised",
+         "risen",
+         "rose"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Prices ___ throughout the year; they went up and down.",
+        "options": [
+         "fluctuated",
+         "declined",
+         "remained",
+         "dropped steadily"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Profit ___ by the new campaign.",
+        "options": [
+         "boosted",
+         "boosts",
+         "was boosted",
+         "has boost"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Presenter",
+        "t": "As you can see from the chart, sales rose sharply in the second quarter, reaching 2.4 million."
+       },
+       {
+        "s": "Presenter",
+        "t": "Then they declined slightly in the third quarter, before remaining steady until December."
+       },
+       {
+        "s": "Presenter",
+        "t": "The forecast for next year is positive; growth is expected to reach eight percent."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What happened to sales in the second quarter?",
+        "options": [
+         "They rose sharply",
+         "They fell",
+         "They stayed the same",
+         "They fluctuated"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is the forecast for next year?",
+        "options": [
+         "A decline",
+         "Growth of eight percent",
+         "No change",
+         "A small loss"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Present three data points clearly. Use trend verbs and adverbs.",
+      "model_answer": "Sales rose sharply in March to 3,000 units. In April, they declined slightly, then remained steady until June. Our forecast is that sales will grow by five percent next quarter.",
+      "useful_phrases": [
+       "... rose/fell sharply...",
+       "... remained steady...",
+       "The figures show...",
+       "The forecast is..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Feedback conversations",
+     "goal": "I can give and receive feedback.",
+     "explanation": "In feedback conversations, report what was said and give constructive advice. Reported speech helps you refer to earlier comments: My manager said that I needed to improve my time management. Use conditional advice: If you delegated more, you would have more time. Balance strengths and areas for development.",
+     "vocabulary": [
+      {
+       "word": "constructive",
+       "meaning": "helpful and positive",
+       "example": "She gave constructive feedback.",
+       "id": "membangun"
+      },
+      {
+       "word": "improve",
+       "meaning": "to get better",
+       "example": "I want to improve my skills.",
+       "id": "meningkatkan"
+      },
+      {
+       "word": "strength",
+       "meaning": "good quality",
+       "example": "Your strength is communication.",
+       "id": "kekuatan"
+      },
+      {
+       "word": "area for development",
+       "meaning": "something to get better at",
+       "example": "Time management is an area for development.",
+       "id": "area pengembangan"
+      },
+      {
+       "word": "review",
+       "meaning": "a formal assessment",
+       "example": "I have a review next week.",
+       "id": "penilaian"
+      },
+      {
+       "word": "goal",
+       "meaning": "something you want to achieve",
+       "example": "Set a clear goal.",
+       "id": "tujuan"
+      }
+     ],
+     "grammar": {
+      "point": "reported speech for feedback; conditional advice",
+      "rule": "Reported feedback: She said that I needed to improve... / He told me I was doing well. Conditional advice: If you delegated more, you would have more time. Use positive framing: strength, area for development.",
+      "examples": [
+       "My manager said that I needed to improve my time management.",
+       "If you delegated more, you would have more time."
+      ],
+      "exercises": [
+       {
+        "q": "My manager said I ___ improve my planning.",
+        "options": [
+         "needed to",
+         "need to",
+         "will need",
+         "am needing"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "If you ___ more, you would have more time.",
+        "options": [
+         "delegated",
+         "delegate",
+         "will delegate",
+         "delegating"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Time management is an area for ___.",
+        "options": [
+         "developed",
+         "development",
+         "develop",
+         "developing"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Manager",
+        "t": "Thanks for coming, Ira. Your strength is clearly communication; clients say that you listen very carefully."
+       },
+       {
+        "s": "Manager",
+        "t": "One area for development is time management. If you delegated more, you'd have more time for planning."
+       },
+       {
+        "s": "Ira",
+        "t": "That's fair. I'd like to set a goal to hand over two tasks per week."
+       },
+       {
+        "s": "Manager",
+        "t": "Excellent. Let's review it in a month."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is Ira's strength?",
+        "options": [
+         "Planning",
+         "Writing",
+         "Communication",
+         "Sales"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What is her goal?",
+        "options": [
+         "To work longer hours",
+         "To leave the job",
+         "To get a promotion",
+         "To hand over two tasks per week"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give constructive feedback to a colleague. Mention a strength, an area for development and a suggestion.",
+      "model_answer": "One of your strengths is teamwork; everyone says you are very supportive. An area for development is meeting deadlines. If you started tasks earlier, you would have more time. Let's set a goal and review it next month.",
+      "useful_phrases": [
+       "One of your strengths is...",
+       "An area for development is...",
+       "If you..., you would...",
+       "Let's set a goal."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Media and News",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Understanding headlines",
+     "goal": "I can understand news headlines.",
+     "explanation": "Headlines have their own grammar: articles and auxiliary verbs are often removed, and the present simple is used for past events. 'Minister resigns' means that the minister resigned. Words like breaking, exclusive and coverage describe how news is reported.",
+     "vocabulary": [
+      {
+       "word": "headline",
+       "meaning": "title of a news story",
+       "example": "The headline was misleading.",
+       "id": "judul berita"
+      },
+      {
+       "word": "reporter",
+       "meaning": "person who writes news",
+       "example": "The reporter interviewed the mayor.",
+       "id": "wartawan"
+      },
+      {
+       "word": "source",
+       "meaning": "where information comes from",
+       "example": "The source is reliable.",
+       "id": "sumber"
+      },
+      {
+       "word": "breaking",
+       "meaning": "very recent news",
+       "example": "Breaking news: a storm is coming.",
+       "id": "berita terkini"
+      },
+      {
+       "word": "coverage",
+       "meaning": "how much news is reported",
+       "example": "TV coverage of the event was wide.",
+       "id": "liputan"
+      },
+      {
+       "word": "exclusive",
+       "meaning": "only available from one source",
+       "example": "An exclusive interview.",
+       "id": "eksklusif"
+      }
+     ],
+     "grammar": {
+      "point": "headline grammar; present tense for past events",
+      "rule": "Headline style: drop articles and be; present simple for past: 'Minister resigns' = The minister has resigned/resigned. Infinitive for future: 'Mayor to open bridge' = The mayor will open the bridge. Passive: 'Man arrested'.",
+      "examples": [
+       "Minister resigns after scandal.",
+       "Mayor to open new bridge."
+      ],
+      "exercises": [
+       {
+        "q": "'Minister resigns' means the minister ___.",
+        "options": [
+         "has resigned",
+         "will resign",
+         "is resigning",
+         "would resign"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "'Mayor to open bridge' means the mayor ___ the bridge.",
+        "options": [
+         "opened",
+         "opens",
+         "has opened",
+         "will open"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "'Man arrested' means a man ___.",
+        "options": [
+         "arrests",
+         "was arrested",
+         "will arrest",
+         "is arresting"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Anchor",
+        "t": "Breaking news this hour. Minister resigns after scandal; the prime minister has accepted her resignation."
+       },
+       {
+        "s": "Anchor",
+        "t": "In other news, city to open new bridge next month, and an exclusive report reveals that two workers were injured last week."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What happened to the minister?",
+        "options": [
+         "She was promoted",
+         "She was arrested",
+         "She resigned",
+         "She moved abroad"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "When will the bridge open?",
+        "options": [
+         "Next month",
+         "Next week",
+         "Tomorrow",
+         "Last month"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Summarize a news item in your own words. Rewrite one headline in full sentences.",
+      "model_answer": "The headline says 'Mayor to open bridge'. This means the mayor will open a new bridge next month. The report says the bridge will help reduce traffic, but some people are worried about safety.",
+      "useful_phrases": [
+       "The headline says...",
+       "This means that...",
+       "According to the report...",
+       "The main point is..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Reporting what was said",
+     "goal": "I can report speech and opinions accurately.",
+     "explanation": "To report what someone said, use a reporting verb that shows their purpose: claim, deny, suggest, warn, announce, insist. Each has its own pattern: He denied taking the money. She warned us not to travel. They announced that the school would close. Choose the verb carefully to give the right meaning.",
+     "vocabulary": [
+      {
+       "word": "claim",
+       "meaning": "to say something is true without proof",
+       "example": "He claims that he is innocent.",
+       "id": "mengklaim"
+      },
+      {
+       "word": "deny",
+       "meaning": "to say something is not true",
+       "example": "She denied the accusation.",
+       "id": "menyangkal"
+      },
+      {
+       "word": "suggest",
+       "meaning": "to propose an idea",
+       "example": "They suggested a new plan.",
+       "id": "menyarankan"
+      },
+      {
+       "word": "warn",
+       "meaning": "to tell someone of danger",
+       "example": "He warned us about the storm.",
+       "id": "memperingatkan"
+      },
+      {
+       "word": "announce",
+       "meaning": "to say officially",
+       "example": "They announced the winner.",
+       "id": "mengumumkan"
+      },
+      {
+       "word": "insist",
+       "meaning": "to say firmly",
+       "example": "She insisted on paying.",
+       "id": "bersikeras"
+      }
+     ],
+     "grammar": {
+      "point": "reported speech with reporting verbs",
+      "rule": "Reporting verb patterns: deny/suggest + -ing (He denied taking it). warn/advise + object + (not) to (She warned us not to go). announce/claim + that (They announced that...). insist on + -ing / insist that.",
+      "examples": [
+       "He denied taking the money.",
+       "She warned us not to travel."
+      ],
+      "exercises": [
+       {
+        "q": "He denied ___ the money.",
+        "options": [
+         "taking",
+         "to take",
+         "take",
+         "took"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She warned us ___ travel.",
+        "options": [
+         "not",
+         "to not to",
+         "to",
+         "not to"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "They announced ___ the school would close.",
+        "options": [
+         "to",
+         "for",
+         "that",
+         "what"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Interviewer",
+        "t": "Minister, are the rumors true?"
+       },
+       {
+        "s": "Minister",
+        "t": "I deny taking any money. I insist that the project was legal."
+       },
+       {
+        "s": "Interviewer",
+        "t": "Critics claim you hid the documents."
+       },
+       {
+        "s": "Minister",
+        "t": "That is false. I suggest you read the official report, and I warn you not to repeat these accusations."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What did the minister deny?",
+        "options": [
+         "Taking any money",
+         "Hiding documents",
+         "Resigning",
+         "Moving the project"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What did the minister suggest?",
+        "options": [
+         "Closing the project",
+         "Reading the official report",
+         "Asking critics",
+         "Calling the police"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Report what a speaker said in an interview or speech. Use at least three different reporting verbs.",
+      "model_answer": "The minister denied taking any money. She insisted that the project was legal. Critics claimed that she hid documents, but she suggested that they read the report and warned them not to repeat the accusations.",
+      "useful_phrases": [
+       "He/She denied -ing...",
+       "He/She insisted that...",
+       "He/She warned us not to...",
+       "He/She announced that..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Fact or opinion?",
+     "goal": "I can distinguish fact from opinion and check sources.",
+     "explanation": "Good readers ask: is this fact or opinion? Passive reporting structures are common in news: It is said that the company lost millions. The man is believed to be abroad. Words such as evidence, biased and reliable help you evaluate a story, and verify means to check that something is true.",
+     "vocabulary": [
+      {
+       "word": "evidence",
+       "meaning": "facts that prove something",
+       "example": "There is no evidence for that claim.",
+       "id": "bukti"
+      },
+      {
+       "word": "biased",
+       "meaning": "unfairly supporting one side",
+       "example": "The article is biased.",
+       "id": "bias"
+      },
+      {
+       "word": "reliable",
+       "meaning": "trustworthy",
+       "example": "Is the source reliable?",
+       "id": "terpercaya"
+      },
+      {
+       "word": "rumor",
+       "meaning": "unproven story",
+       "example": "It's just a rumor.",
+       "id": "rumor"
+      },
+      {
+       "word": "misleading",
+       "meaning": "giving the wrong idea",
+       "example": "The headline is misleading.",
+       "id": "menyesatkan"
+      },
+      {
+       "word": "verify",
+       "meaning": "to check that it is true",
+       "example": "Please verify the information.",
+       "id": "memverifikasi"
+      }
+     ],
+     "grammar": {
+      "point": "passive reporting: it is said that",
+      "rule": "Passive reporting: It is said/believed/reported that + clause. Or: Subject + is said/believed to + infinitive: The man is believed to be abroad. For past: is said to have + past participle.",
+      "examples": [
+       "It is said that the company lost millions.",
+       "The man is believed to be abroad."
+      ],
+      "exercises": [
+       {
+        "q": "It ___ said that the company lost millions.",
+        "options": [
+         "are",
+         "does",
+         "has",
+         "is"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "The man is believed ___ abroad.",
+        "options": [
+         "being",
+         "to be",
+         "be",
+         "to being"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The star is reported ___ left the country.",
+        "options": [
+         "to has",
+         "having",
+         "to have",
+         "had"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lecturer",
+        "t": "Let's look at this story. It is said that a famous brand will close its factory, but there is no evidence yet."
+       },
+       {
+        "s": "Lecturer",
+        "t": "The article is believed to be based on a rumor. The headline is misleading, and the author appears biased."
+       },
+       {
+        "s": "Lecturer",
+        "t": "Before you share any story, verify the source and look for reliable evidence."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Why is the story doubtful?",
+        "options": [
+         "There is no evidence",
+         "It is too long",
+         "It is old",
+         "It has pictures"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What should you do before sharing?",
+        "options": [
+         "Verify the source",
+         "Delete it",
+         "Post it quickly",
+         "Ask a friend only"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Evaluate a news story you read recently. Say what is fact, what is opinion and whether it is reliable.",
+      "model_answer": "Recently I read a story saying that the city will ban motorbikes. It is said that this was decided by the council, but there is no evidence. The article looks biased and the headline is misleading, so I would verify it before sharing.",
+      "useful_phrases": [
+       "It is said/believed that...",
+       "There is no evidence...",
+       "The source seems reliable/biased.",
+       "I would verify..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Social media and news",
+     "goal": "I can discuss how people get news today.",
+     "explanation": "To discuss social media and news, use the future perfect for actions completed by a point in the future (By 2030, many people will have stopped reading newspapers) and contrast linkers (although, despite, whereas). Words like algorithm, viral and echo chamber help explain how news spreads.",
+     "vocabulary": [
+      {
+       "word": "algorithm",
+       "meaning": "set of rules a program follows",
+       "example": "The algorithm shows you similar posts.",
+       "id": "algoritma"
+      },
+      {
+       "word": "viral",
+       "meaning": "spreading quickly online",
+       "example": "The video went viral.",
+       "id": "viral"
+      },
+      {
+       "word": "trend",
+       "meaning": "what is popular now",
+       "example": "It's a new trend.",
+       "id": "tren"
+      },
+      {
+       "word": "echo chamber",
+       "meaning": "place where you only hear similar opinions",
+       "example": "Social media can be an echo chamber.",
+       "id": "ruang gema"
+      },
+      {
+       "word": "subscribe",
+       "meaning": "to pay to receive",
+       "example": "I subscribe to a news site.",
+       "id": "berlangganan"
+      },
+      {
+       "word": "influence",
+       "meaning": "to affect",
+       "example": "The media influences opinion.",
+       "id": "memengaruhi"
+      }
+     ],
+     "grammar": {
+      "point": "future perfect; contrast linkers",
+      "rule": "Future perfect: will have + past participle (completed before a future time): By 2030, many people will have stopped buying newspapers. Contrast: Although..., despite + noun/-ing, whereas.",
+      "examples": [
+       "By 2030, many people will have stopped reading newspapers.",
+       "Despite being popular, social media can be unreliable."
+      ],
+      "exercises": [
+       {
+        "q": "By 2030, many people ___ stopped buying newspapers.",
+        "options": [
+         "will have",
+         "will",
+         "would",
+         "are"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ it is popular, social media is often unreliable.",
+        "options": [
+         "Although",
+         "Despite",
+         "However",
+         "Because of"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ its popularity, the platform lost users.",
+        "options": [
+         "Although",
+         "Despite",
+         "Whereas",
+         "Even"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Chair",
+        "t": "Tonight's question: is social media a good source of news?"
+       },
+       {
+        "s": "Mira",
+        "t": "Although it spreads news quickly, an algorithm shows people only what they like, so it becomes an echo chamber."
+       },
+       {
+        "s": "Yoga",
+        "t": "Despite that, many stories go viral and reach people who would never read a newspaper."
+       },
+       {
+        "s": "Mira",
+        "t": "By 2030, newspapers will have lost half their readers, so we need to teach people to verify sources."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is Mira's concern?",
+        "options": [
+         "The price",
+         "The speed",
+         "An echo chamber created by algorithms",
+         "The layout"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What will have happened by 2030?",
+        "options": [
+         "Everyone will read news",
+         "Social media will close",
+         "Newspapers will grow",
+         "Newspapers will have lost half their readers"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Debate whether social media is a good source of news. Use a contrast linker and the future perfect.",
+      "model_answer": "Although social media spreads news quickly, it can create an echo chamber because algorithms show similar posts. Despite this, it gives access to many voices. By 2030, we will have learned to verify sources better, I hope.",
+      "useful_phrases": [
+       "Although...",
+       "Despite...",
+       "By ..., we will have...",
+       "On the other hand..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1616 @@
+{
+ "level": 10,
+ "cefr": "B2",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Careers and Leadership",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Leadership styles",
+     "goal": "I can describe and compare leadership styles.",
+     "explanation": "Leadership styles can be described with adjectives (supportive, authoritative) and with verbs followed by gerunds or infinitives: A good leader avoids micromanaging, tends to delegate and is able to inspire others. Learn which verbs and adjectives take -ing and which take to. Describe a leader and give reasons.",
+     "vocabulary": [
+      {
+       "word": "delegate",
+       "meaning": "to give tasks to others",
+       "example": "Good leaders delegate.",
+       "id": "mendelegasikan"
+      },
+      {
+       "word": "inspire",
+       "meaning": "to motivate",
+       "example": "She inspires her team.",
+       "id": "menginspirasi"
+      },
+      {
+       "word": "authoritative",
+       "meaning": "confident and in control",
+       "example": "He has an authoritative style.",
+       "id": "berwibawa"
+      },
+      {
+       "word": "supportive",
+       "meaning": "helpful and encouraging",
+       "example": "My manager is supportive.",
+       "id": "suportif"
+      },
+      {
+       "word": "vision",
+       "meaning": "clear idea of the future",
+       "example": "She has a clear vision.",
+       "id": "visi"
+      },
+      {
+       "word": "accountable",
+       "meaning": "responsible for results",
+       "example": "Leaders are accountable.",
+       "id": "bertanggung jawab"
+      }
+     ],
+     "grammar": {
+      "point": "gerunds and infinitives after verbs and adjectives",
+      "rule": "+ gerund: avoid, suggest, consider, be used to, be good at, look forward to. + infinitive: tend, manage, be able, be likely, decide, be keen. Both: remember/stop/try (change in meaning).",
+      "examples": [
+       "A good leader avoids micromanaging and tends to delegate.",
+       "She is good at inspiring people and likes to give clear goals."
+      ],
+      "exercises": [
+       {
+        "q": "A good leader avoids ___ everything himself.",
+        "options": [
+         "doing",
+         "to do",
+         "do",
+         "done"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "He tends ___ tasks to the team.",
+        "options": [
+         "to delegate",
+         "delegating",
+         "delegate",
+         "delegated"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She is good at ___ people.",
+        "options": [
+         "to inspire",
+         "inspire",
+         "inspired",
+         "inspiring"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Speaker",
+        "t": "There are three main leadership styles. An authoritative leader tends to make all decisions and is accountable for the result."
+       },
+       {
+        "s": "Speaker",
+        "t": "A supportive leader is good at listening and enjoys developing people. A visionary leader, however, is able to inspire others by describing a clear future."
+       },
+       {
+        "s": "Speaker",
+        "t": "Most successful managers avoid sticking to one style and learn to adapt."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Which leader tends to make all decisions?",
+        "options": [
+         "The supportive leader",
+         "The visionary leader",
+         "The authoritative leader",
+         "The weak leader"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What do most successful managers do?",
+        "options": [
+         "Use one style",
+         "Adapt their style",
+         "Avoid people",
+         "Make no decisions"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe a leader you admire. Use gerunds and infinitives after verbs and adjectives.",
+      "model_answer": "I admire my former manager. She was good at listening and she tended to delegate important tasks. She avoided micromanaging and managed to inspire the team with a clear vision.",
+      "useful_phrases": [
+       "... is good at -ing...",
+       "... tends to...",
+       "... avoids -ing...",
+       "... manages to..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Managing a team",
+     "goal": "I can discuss team management problems.",
+     "explanation": "When you discuss a team problem in the past, use modals of past criticism and possibility: The manager should have talked to them earlier. She could have asked for help. They might have avoided the conflict. This helps you analyze what went wrong without being too harsh.",
+     "vocabulary": [
+      {
+       "word": "motivate",
+       "meaning": "to make someone want to work",
+       "example": "Praise can motivate staff.",
+       "id": "memotivasi"
+      },
+      {
+       "word": "conflict",
+       "meaning": "serious disagreement",
+       "example": "A conflict arose between two members.",
+       "id": "konflik"
+      },
+      {
+       "word": "workload",
+       "meaning": "amount of work",
+       "example": "The workload was too heavy.",
+       "id": "beban kerja"
+      },
+      {
+       "word": "morale",
+       "meaning": "team confidence and spirit",
+       "example": "Morale was low.",
+       "id": "semangat"
+      },
+      {
+       "word": "empower",
+       "meaning": "to give power or confidence",
+       "example": "Empower your staff.",
+       "id": "memberdayakan"
+      },
+      {
+       "word": "reorganize",
+       "meaning": "to arrange differently",
+       "example": "We reorganized the team.",
+       "id": "menata ulang"
+      }
+     ],
+     "grammar": {
+      "point": "modals of past criticism: should have, could have",
+      "rule": "should have + past participle: past criticism (but didn't). could have: past possibility. might have: uncertain past possibility. needn't have: unnecessary action. ought to have.",
+      "examples": [
+       "The manager should have talked to them earlier.",
+       "She could have asked for help."
+      ],
+      "exercises": [
+       {
+        "q": "The manager ___ have spoken to them earlier.",
+        "options": [
+         "must to",
+         "should",
+         "will",
+         "does"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "They ___ have avoided the conflict if they had talked.",
+        "options": [
+         "should to",
+         "did",
+         "could",
+         "will"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "We ___ have rushed; the deadline was next week.",
+        "options": [
+         "needn't",
+         "mustn't",
+         "shouldn't to",
+         "don't"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Director",
+        "t": "Let's talk about what happened in the design team. The workload was heavy and morale dropped."
+       },
+       {
+        "s": "Director",
+        "t": "Frankly, the manager should have talked to the team earlier. She could have reorganized the tasks and asked HR for help."
+       },
+       {
+        "s": "Director",
+        "t": "They might have avoided the conflict if they had had clearer roles."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What dropped in the team?",
+        "options": [
+         "Morale",
+         "Salaries",
+         "Sales",
+         "Staff numbers"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What could the manager have done?",
+        "options": [
+         "Left the job",
+         "Hired a new director",
+         "Stopped working",
+         "Reorganized tasks"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Advise a manager about a team problem. Use should have, could have and might have.",
+      "model_answer": "The manager should have talked to the team earlier. She could have reorganized the workload and asked for help. If she had empowered them, they might have solved the conflict themselves.",
+      "useful_phrases": [
+       "He/She should have...",
+       "He/She could have...",
+       "They might have...",
+       "It would have helped if..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Career change",
+     "goal": "I can talk about changing careers.",
+     "explanation": "When you explain a career change, use mixed conditionals, combining a past condition with a present result: If I had studied engineering, I would be working abroad now. If I weren't so afraid of risk, I would have changed careers earlier. Words like transition, retrain and fulfilling are useful.",
+     "vocabulary": [
+      {
+       "word": "transition",
+       "meaning": "change from one state to another",
+       "example": "The transition was difficult.",
+       "id": "transisi"
+      },
+      {
+       "word": "retrain",
+       "meaning": "to learn new job skills",
+       "example": "He retrained as a nurse.",
+       "id": "pelatihan ulang"
+      },
+      {
+       "word": "risk",
+       "meaning": "chance of loss or danger",
+       "example": "It's a big risk.",
+       "id": "risiko"
+      },
+      {
+       "word": "fulfilling",
+       "meaning": "giving a feeling of satisfaction",
+       "example": "Teaching is fulfilling.",
+       "id": "memuaskan"
+      },
+      {
+       "word": "networking",
+       "meaning": "meeting people for work",
+       "example": "Networking helped me.",
+       "id": "membangun jaringan"
+      },
+      {
+       "word": "stability",
+       "meaning": "not changing or risky",
+       "example": "I wanted stability.",
+       "id": "stabilitas"
+      }
+     ],
+     "grammar": {
+      "point": "mixed conditionals",
+      "rule": "Mixed conditional 1: if + past perfect, would + base verb (past cause, present result): If I had studied engineering, I would be abroad now. Mixed conditional 2: if + past simple, would have + past participle (present state, past result): If I weren't afraid, I would have left earlier.",
+      "examples": [
+       "If I had studied engineering, I would be working abroad now.",
+       "If I weren't so cautious, I would have changed careers earlier."
+      ],
+      "exercises": [
+       {
+        "q": "If I ___ engineering, I'd be working abroad now.",
+        "options": [
+         "had studied",
+         "studied",
+         "would study",
+         "study"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "If I weren't so cautious, I ___ changed careers earlier.",
+        "options": [
+         "will have",
+         "would have",
+         "would",
+         "had"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "If she ___ retrained, she wouldn't be unemployed now.",
+        "options": [
+         "had",
+         "has",
+         "would",
+         "did"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "You moved from banking to teaching. Why?"
+       },
+       {
+        "s": "Guest",
+        "t": "The money was good, but it wasn't fulfilling. If I had listened to myself earlier, I would be teaching for ten years by now."
+       },
+       {
+        "s": "Guest",
+        "t": "If I weren't so afraid of risk, I would have retrained sooner. Networking helped; a friend told me about a scholarship."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What was missing in the banking job?",
+        "options": [
+         "Money",
+         "Time",
+         "Colleagues",
+         "Fulfillment"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What helped him change?",
+        "options": [
+         "An inheritance",
+         "A holiday",
+         "Networking",
+         "A promotion"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain why you would change careers, or why you did. Use at least one mixed conditional.",
+      "model_answer": "I would change to design if I had studied it at university. If I weren't so afraid of instability, I would have started earlier. A career change is a risk, but it is more fulfilling.",
+      "useful_phrases": [
+       "If I had..., I would...",
+       "If I weren't..., I would have...",
+       "It would be more fulfilling.",
+       "The risk is..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Mentoring and coaching",
+     "goal": "I can give guidance as a mentor.",
+     "explanation": "In a mentoring session, you give guidance with conditional advice and report what was said. Use reporting verbs: She advised me to apply, he suggested that I take a course, they encouraged me to try. Words like mentor, milestone and potential describe growth.",
+     "vocabulary": [
+      {
+       "word": "mentor",
+       "meaning": "experienced adviser",
+       "example": "My mentor is a senior manager.",
+       "id": "mentor"
+      },
+      {
+       "word": "guidance",
+       "meaning": "advice and direction",
+       "example": "I need guidance.",
+       "id": "bimbingan"
+      },
+      {
+       "word": "feedback",
+       "meaning": "comments to help improve",
+       "example": "Feedback is helpful.",
+       "id": "umpan balik"
+      },
+      {
+       "word": "growth",
+       "meaning": "development",
+       "example": "I want to see growth.",
+       "id": "pertumbuhan"
+      },
+      {
+       "word": "potential",
+       "meaning": "ability to develop",
+       "example": "You have great potential.",
+       "id": "potensi"
+      },
+      {
+       "word": "milestone",
+       "meaning": "an important point of progress",
+       "example": "This is a milestone.",
+       "id": "tonggak"
+      }
+     ],
+     "grammar": {
+      "point": "conditional advice; reporting verbs",
+      "rule": "advise/encourage/persuade + object + to + base verb: She advised me to apply. suggest + (that) + subject + base verb: He suggested that I take a course. Conditional advice: If I were you, I'd... / If you take that course, you'll...",
+      "examples": [
+       "She advised me to apply for the role.",
+       "He suggested that I take a course."
+      ],
+      "exercises": [
+       {
+        "q": "She advised me ___ for the role.",
+        "options": [
+         "to apply",
+         "applying",
+         "apply",
+         "that apply"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "He suggested that I ___ a course.",
+        "options": [
+         "take",
+         "took",
+         "to take",
+         "taking"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "They encouraged me ___ again.",
+        "options": [
+         "trying",
+         "try",
+         "to try",
+         "tried"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Mentor",
+        "t": "What decision are you facing, Lia?"
+       },
+       {
+        "s": "Lia",
+        "t": "A management role in another city. My boss advised me to accept, but I'm not sure."
+       },
+       {
+        "s": "Mentor",
+        "t": "If I were you, I'd list the pros and cons. I'd also suggest that you talk to someone who has done a similar move. You have great potential, and this could be a milestone."
+       },
+       {
+        "s": "Lia",
+        "t": "Thank you. I'll arrange a call this week."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What decision does Lia face?",
+        "options": [
+         "A university course",
+         "A management role in another city",
+         "A new house",
+         "A holiday"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What does the mentor suggest?",
+        "options": [
+         "Refuse immediately",
+         "Accept at once",
+         "Wait a year",
+         "Talk to someone who made a similar move"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Coach someone through a career decision. Give guidance, ask questions and use conditional advice.",
+      "model_answer": "What is the most important thing for you in this decision? If I were you, I'd list the pros and cons. I'd suggest that you talk to someone in the role. You have great potential, and this could be a milestone.",
+      "useful_phrases": [
+       "If I were you, I'd...",
+       "I'd suggest that you...",
+       "What matters most to you?",
+       "You have great potential."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Law, Rights and Justice",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Rules and rights",
+     "goal": "I can talk about rights and responsibilities.",
+     "explanation": "Explaining rights at work needs clear modals: Employees have the right to rest. Employers must provide a safe workplace. Staff are entitled to sick leave. You aren't allowed to work more than a legal maximum. Distinguish obligation, permission and prohibition precisely.",
+     "vocabulary": [
+      {
+       "word": "right",
+       "meaning": "something you are allowed by law",
+       "example": "You have the right to rest.",
+       "id": "hak"
+      },
+      {
+       "word": "duty",
+       "meaning": "responsibility",
+       "example": "It is your duty to report.",
+       "id": "kewajiban"
+      },
+      {
+       "word": "legal",
+       "meaning": "allowed by law",
+       "example": "Is this legal?",
+       "id": "legal"
+      },
+      {
+       "word": "regulation",
+       "meaning": "official rule",
+       "example": "Safety regulations apply.",
+       "id": "peraturan"
+      },
+      {
+       "word": "entitled",
+       "meaning": "having the right",
+       "example": "You are entitled to leave.",
+       "id": "berhak"
+      },
+      {
+       "word": "violation",
+       "meaning": "breaking a rule",
+       "example": "This is a violation of the law.",
+       "id": "pelanggaran"
+      }
+     ],
+     "grammar": {
+      "point": "modals of obligation, permission and prohibition",
+      "rule": "obligation: must, have to, be required to. permission: may, can, be allowed/entitled to. prohibition: mustn't, can't, be forbidden to. no obligation: needn't, don't have to. Passive: Employees are entitled to...",
+      "examples": [
+       "Employers must provide a safe workplace.",
+       "Employees are entitled to paid sick leave."
+      ],
+      "exercises": [
+       {
+        "q": "Employers ___ provide a safe workplace.",
+        "options": [
+         "may not",
+         "must",
+         "needn't",
+         "can"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Staff ___ work more than the legal maximum.",
+        "options": [
+         "mustn't",
+         "needn't",
+         "don't have to",
+         "may"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Employees ___ entitled to sick leave.",
+        "options": [
+         "does",
+         "has",
+         "are",
+         "do"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lawyer",
+        "t": "Let's look at workers' rights. Employers must provide a safe workplace, and staff are entitled to paid sick leave."
+       },
+       {
+        "s": "Lawyer",
+        "t": "Employees mustn't be forced to work more than the legal maximum, but they don't have to attend unpaid training."
+       },
+       {
+        "s": "Lawyer",
+        "t": "Any violation of these regulations should be reported to the labor office."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What must employers provide?",
+        "options": [
+         "Free meals",
+         "Free transport",
+         "Housing",
+         "A safe workplace"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Where should violations be reported?",
+        "options": [
+         "To the labor office",
+         "To the police only",
+         "To the boss",
+         "Nowhere"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain the rights of employees in your country. Use must, are entitled to and mustn't.",
+      "model_answer": "In my country, employers must provide a safe workplace. Employees are entitled to annual leave and sick leave. Companies mustn't make people work illegally long hours, and any violation should be reported.",
+      "useful_phrases": [
+       "Employers must...",
+       "Employees are entitled to...",
+       "... mustn't...",
+       "Any violation should be..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Crime and punishment",
+     "goal": "I can discuss crime and justice.",
+     "explanation": "In news about crime, passive reporting structures are common: The suspect is believed to have fled. The man is said to be in custody. A witness is reported to have seen the car. Use words like trial, verdict and sentence, and give your opinion carefully.",
+     "vocabulary": [
+      {
+       "word": "sentence",
+       "meaning": "punishment given by a court",
+       "example": "He received a five-year sentence.",
+       "id": "hukuman"
+      },
+      {
+       "word": "witness",
+       "meaning": "person who sees an event",
+       "example": "The witness gave evidence.",
+       "id": "saksi"
+      },
+      {
+       "word": "trial",
+       "meaning": "court process",
+       "example": "The trial lasted a week.",
+       "id": "persidangan"
+      },
+      {
+       "word": "fine",
+       "meaning": "money paid as punishment",
+       "example": "He paid a heavy fine.",
+       "id": "denda"
+      },
+      {
+       "word": "offense",
+       "meaning": "crime",
+       "example": "It was his first offense.",
+       "id": "pelanggaran"
+      },
+      {
+       "word": "verdict",
+       "meaning": "decision of a court",
+       "example": "The verdict was guilty.",
+       "id": "putusan"
+      }
+     ],
+     "grammar": {
+      "point": "passive reporting structures",
+      "rule": "Passive reporting: It is said/believed/reported that... / Subject + is said/believed/reported to + infinitive (present) / to have + past participle (past): The suspect is believed to have fled the country.",
+      "examples": [
+       "The suspect is believed to have fled the country.",
+       "The man is said to be in custody."
+      ],
+      "exercises": [
+       {
+        "q": "The suspect is believed ___ fled the country.",
+        "options": [
+         "to have",
+         "to has",
+         "having",
+         "had"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The man is said ___ in custody.",
+        "options": [
+         "being",
+         "to be",
+         "be",
+         "to being"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "It ___ reported that a witness saw the car.",
+        "options": [
+         "is",
+         "are",
+         "does",
+         "has"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Reporter",
+        "t": "The trial of a man accused of fraud began today. He is said to have stolen over one million dollars."
+       },
+       {
+        "s": "Reporter",
+        "t": "A witness is reported to have seen him at the bank. The verdict is expected on Friday, and he is believed to face a long sentence."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the man accused of?",
+        "options": [
+         "Murder",
+         "Speeding",
+         "Fraud",
+         "Burglary"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "When is the verdict expected?",
+        "options": [
+         "Today",
+         "Next month",
+         "Tomorrow",
+         "On Friday"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give your opinion on punishment for a specific offense. Use one passive reporting structure.",
+      "model_answer": "The man is said to have stolen a large amount of money. In my opinion, a fine is not enough; a prison sentence is appropriate. However, it is believed that rehabilitation reduces repeat offenses, so education should also be provided.",
+      "useful_phrases": [
+       "He is said/believed to...",
+       "In my opinion...",
+       "A sentence/fine is...",
+       "However, it is believed that..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Contracts and agreements",
+     "goal": "I can understand key points of a contract.",
+     "explanation": "Contracts use formal conditional language: The contract will be terminated provided that the notice is given in writing. The client is not liable unless there is a breach of clause 4. Words like provided that, unless and as long as set conditions. Learn to summarize key terms.",
+     "vocabulary": [
+      {
+       "word": "clause",
+       "meaning": "part of a contract",
+       "example": "See clause 4.",
+       "id": "klausul"
+      },
+      {
+       "word": "liable",
+       "meaning": "legally responsible",
+       "example": "The company is liable for damages.",
+       "id": "bertanggung jawab secara hukum"
+      },
+      {
+       "word": "terminate",
+       "meaning": "to end",
+       "example": "Either party can terminate the contract.",
+       "id": "mengakhiri"
+      },
+      {
+       "word": "binding",
+       "meaning": "legally enforceable",
+       "example": "The agreement is binding.",
+       "id": "mengikat"
+      },
+      {
+       "word": "party",
+       "meaning": "person or group in a contract",
+       "example": "Both parties must sign.",
+       "id": "pihak"
+      },
+      {
+       "word": "breach",
+       "meaning": "breaking an agreement",
+       "example": "A breach of contract can lead to penalties.",
+       "id": "pelanggaran kontrak"
+      }
+     ],
+     "grammar": {
+      "point": "formal conditionals; provided that, unless",
+      "rule": "Conditions: provided that / providing / as long as + present (not will): The contract continues provided that payments are made. unless = if not: The client isn't liable unless there is a breach. Formal: should + subject + base verb: Should you wish to terminate...",
+      "examples": [
+       "The contract continues provided that payments are made.",
+       "The client is not liable unless there is a breach."
+      ],
+      "exercises": [
+       {
+        "q": "The contract continues ___ payments are made on time.",
+        "options": [
+         "provided that",
+         "unless",
+         "although",
+         "despite"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "You will not be liable ___ you breach the agreement.",
+        "options": [
+         "provided",
+         "although",
+         "as",
+         "unless"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "___ you wish to terminate, give written notice.",
+        "options": [
+         "Should",
+         "If to",
+         "Were",
+         "Unless"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lawyer",
+        "t": "The key points are these. The agreement is binding and continues provided that the monthly payments are made."
+       },
+       {
+        "s": "Lawyer",
+        "t": "The contract can be terminated by either party, unless there is a breach of clause 4."
+       },
+       {
+        "s": "Lawyer",
+        "t": "Should you wish to end it early, you must give thirty days' written notice."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When does the contract continue?",
+        "options": [
+         "If both parties agree",
+         "If it rains",
+         "If payments are made",
+         "If lawyers sign"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "How much notice is needed to end it early?",
+        "options": [
+         "Seven days",
+         "Thirty days in writing",
+         "Sixty days",
+         "No notice"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Summarize the key terms of an agreement (for example, a rental contract). Use provided that and unless.",
+      "model_answer": "The rental contract lasts one year and continues provided that the rent is paid on time. The tenant is liable for damage unless it is caused by normal use. Either party may terminate the agreement with thirty days' notice.",
+      "useful_phrases": [
+       "... provided that...",
+       "... unless...",
+       "Either party may...",
+       "The agreement is binding."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Debating a law",
+     "goal": "I can argue for or against a law.",
+     "explanation": "In a debate, express concession and contrast with although, despite, in spite of and whereas. Although the law may reduce accidents, it limits personal freedom. Despite its benefits, it is controversial. Words like legislation, enforce and civil liberties are used in political and ethical discussions.",
+     "vocabulary": [
+      {
+       "word": "legislation",
+       "meaning": "laws",
+       "example": "New legislation was passed.",
+       "id": "perundang-undangan"
+      },
+      {
+       "word": "ban",
+       "meaning": "to forbid",
+       "example": "Many cities ban smoking indoors.",
+       "id": "melarang"
+      },
+      {
+       "word": "enforce",
+       "meaning": "to make people obey",
+       "example": "It is hard to enforce the law.",
+       "id": "menegakkan"
+      },
+      {
+       "word": "controversial",
+       "meaning": "causing disagreement",
+       "example": "It is a controversial proposal.",
+       "id": "kontroversial"
+      },
+      {
+       "word": "civil liberties",
+       "meaning": "basic personal freedoms",
+       "example": "The law threatens civil liberties.",
+       "id": "kebebasan sipil"
+      },
+      {
+       "word": "ethical",
+       "meaning": "morally right",
+       "example": "Is it ethical?",
+       "id": "etis"
+      }
+     ],
+     "grammar": {
+      "point": "concession and contrast: although, despite, whereas",
+      "rule": "Although/even though + clause. Despite/in spite of + noun or -ing: Despite being popular, the law is controversial. whereas/while = contrast between two things. Add: Nevertheless, however.",
+      "examples": [
+       "Although the ban may reduce accidents, it limits freedom.",
+       "Despite its benefits, the law is controversial."
+      ],
+      "exercises": [
+       {
+        "q": "___ the ban reduces accidents, it limits freedom.",
+        "options": [
+         "Although",
+         "Despite",
+         "However",
+         "Whereas of"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ being unpopular, the law was passed.",
+        "options": [
+         "Although",
+         "Even",
+         "Though of",
+         "Despite"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Some support it, ___ others oppose it.",
+        "options": [
+         "despite",
+         "although of",
+         "whereas",
+         "unless"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Speaker A",
+        "t": "I propose that the government bans phone use while walking in crowded streets."
+       },
+       {
+        "s": "Speaker B",
+        "t": "Although the intention is good, the law would be almost impossible to enforce."
+       },
+       {
+        "s": "Speaker A",
+        "t": "Despite the difficulty, it would reduce accidents."
+       },
+       {
+        "s": "Speaker B",
+        "t": "Whereas drivers can be fined, pedestrians are harder to monitor, and it threatens civil liberties."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is Speaker B's main objection?",
+        "options": [
+         "It would be hard to enforce",
+         "It is too cheap",
+         "It is unfair to drivers",
+         "It is unnecessary"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does Speaker A say the law would do?",
+        "options": [
+         "Save money",
+         "Reduce accidents",
+         "Increase tourism",
+         "Increase phone use"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Argue for or against a proposed law. Use although, despite and whereas.",
+      "model_answer": "I am against banning cars in the city center. Although it would reduce pollution, it would hurt local businesses. Despite the benefits, it's hard to enforce, whereas improving public transport is more practical.",
+      "useful_phrases": [
+       "Although...",
+       "Despite...",
+       "..., whereas...",
+       "On balance, I..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Arts and Creativity",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Reviewing a film or book",
+     "goal": "I can write and give a review.",
+     "explanation": "When you review a film or book, non-defining relative clauses add extra detail: The film, which was directed by a newcomer, tells the story of a family in crisis. The lead actor, whose performance is powerful, steals the show. Use words like plot, predictable and gripping to give a balanced opinion.",
+     "vocabulary": [
+      {
+       "word": "plot",
+       "meaning": "the story",
+       "example": "The plot is complex.",
+       "id": "alur cerita"
+      },
+      {
+       "word": "character",
+       "meaning": "person in a story",
+       "example": "The main character is likable.",
+       "id": "tokoh"
+      },
+      {
+       "word": "gripping",
+       "meaning": "very exciting",
+       "example": "It is a gripping thriller.",
+       "id": "menegangkan"
+      },
+      {
+       "word": "predictable",
+       "meaning": "easy to guess",
+       "example": "The ending is predictable.",
+       "id": "mudah ditebak"
+      },
+      {
+       "word": "soundtrack",
+       "meaning": "music of a film",
+       "example": "The soundtrack is beautiful.",
+       "id": "soundtrack"
+      },
+      {
+       "word": "adaptation",
+       "meaning": "film or play based on a book",
+       "example": "It's an adaptation of a novel.",
+       "id": "adaptasi"
+      }
+     ],
+     "grammar": {
+      "point": "non-defining relative clauses",
+      "rule": "Non-defining relative clauses add extra information and use commas: The film, which was released in 2023, is a thriller. who for people, which for things, whose for possession. Never use that in non-defining clauses. which can refer to a whole clause: He won, which surprised everyone.",
+      "examples": [
+       "The film, which was directed by a newcomer, is gripping.",
+       "The lead actor, whose performance is powerful, steals the show."
+      ],
+      "exercises": [
+       {
+        "q": "The film, ___ was released in 2023, is a thriller.",
+        "options": [
+         "that",
+         "which",
+         "who",
+         "whose"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The lead actor, ___ performance is powerful, won an award.",
+        "options": [
+         "who",
+         "which",
+         "that",
+         "whose"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "The director, ___ I admire, made a new film.",
+        "options": [
+         "whom",
+         "who's",
+         "which",
+         "what"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Critic",
+        "t": "'The Last Harbor', which was released in March, is a gripping thriller. Its lead, whose performance is powerful, carries the film."
+       },
+       {
+        "s": "Critic",
+        "t": "The plot, which starts slowly, becomes predictable in the final act, but the soundtrack, which was composed by a newcomer, is superb."
+       },
+       {
+        "s": "Critic",
+        "t": "Overall, it's an adaptation worth seeing."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How is the plot described?",
+        "options": [
+         "Slow at first, predictable at the end",
+         "Fast and confusing",
+         "Boring",
+         "Original throughout"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How is the soundtrack?",
+        "options": [
+         "Weak",
+         "Loud",
+         "Superb",
+         "Old"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Review a film or book you know. Use at least two non-defining relative clauses.",
+      "model_answer": "'Parasite', which was directed by Bong Joon-ho, is a clever thriller. The plot, which mixes comedy and drama, is full of surprises. The cast, whose performances are excellent, makes the characters believable. I'd recommend it.",
+      "useful_phrases": [
+       "..., which...,",
+       "..., whose...,",
+       "The plot is...",
+       "I'd recommend it because..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Art and museums",
+     "goal": "I can describe and discuss art.",
+     "explanation": "Participle clauses make descriptions concise: Standing in front of the canvas, I felt calm. The painting, hung in 1890, is now in the museum. Present participles (-ing) show active meaning; past participles (-ed) show passive meaning. Words like canvas, abstract and masterpiece help you describe art.",
+     "vocabulary": [
+      {
+       "word": "canvas",
+       "meaning": "cloth for painting",
+       "example": "The canvas is huge.",
+       "id": "kanvas"
+      },
+      {
+       "word": "exhibition",
+       "meaning": "public display of art",
+       "example": "The exhibition opens today.",
+       "id": "pameran"
+      },
+      {
+       "word": "abstract",
+       "meaning": "not realistic",
+       "example": "I like abstract art.",
+       "id": "abstrak"
+      },
+      {
+       "word": "sculpture",
+       "meaning": "art made in 3D",
+       "example": "The sculpture is made of bronze.",
+       "id": "patung"
+      },
+      {
+       "word": "curator",
+       "meaning": "person who manages a museum",
+       "example": "The curator explained the work.",
+       "id": "kurator"
+      },
+      {
+       "word": "masterpiece",
+       "meaning": "excellent work of art",
+       "example": "It is a masterpiece.",
+       "id": "mahakarya"
+      }
+     ],
+     "grammar": {
+      "point": "participle clauses (introduction)",
+      "rule": "Present participle clause (active): Standing in front of the canvas, I felt calm. Past participle clause (passive): The painting, hung in 1890, is now in the museum. Same subject in both clauses.",
+      "examples": [
+       "Standing in front of the canvas, I felt calm.",
+       "The sculpture, made of bronze, is a masterpiece."
+      ],
+      "exercises": [
+       {
+        "q": "___ in front of the canvas, I felt calm.",
+        "options": [
+         "Stood",
+         "To stand",
+         "Standing",
+         "Stand"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "The painting, ___ in 1890, is famous.",
+        "options": [
+         "hung",
+         "hanging",
+         "hangs",
+         "to hang"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ the exhibition, she took photos.",
+        "options": [
+         "Visited",
+         "Visiting",
+         "Visit",
+         "To visited"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Curator",
+        "t": "Welcome to the exhibition. Standing before you is a masterpiece painted in 1890."
+       },
+       {
+        "s": "Curator",
+        "t": "The canvas, covered in bright abstract shapes, was criticized when it first appeared. Seen today, it looks remarkably modern."
+       },
+       {
+        "s": "Curator",
+        "t": "The sculpture on your left, made of bronze, was cast in 1925."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When was the painting painted?",
+        "options": [
+         "In 1925",
+         "In 1990",
+         "In 1820",
+         "In 1890"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What is the sculpture made of?",
+        "options": [
+         "Bronze",
+         "Wood",
+         "Stone",
+         "Glass"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe an artwork and your reaction. Use at least two participle clauses.",
+      "model_answer": "Standing in front of the painting, I felt calm. The artwork, painted in blue and yellow, shows a quiet village. Looking closely, I noticed tiny details. It is a masterpiece that makes me feel peaceful.",
+      "useful_phrases": [
+       "Standing/Looking..., I...",
+       "..., painted/made..., ...",
+       "The canvas shows...",
+       "It makes me feel..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Music and culture",
+     "goal": "I can discuss music tastes and influence.",
+     "explanation": "Cleft sentences add emphasis. It was the lyrics that moved me. What I love is the rhythm. The thing that surprised me was the live version. Use them to focus on the most important part of what you say about music, culture and taste. Words like lyrics, genre and chart help.",
+     "vocabulary": [
+      {
+       "word": "lyrics",
+       "meaning": "words of a song",
+       "example": "The lyrics are meaningful.",
+       "id": "lirik"
+      },
+      {
+       "word": "genre",
+       "meaning": "type of music or art",
+       "example": "Jazz is my favorite genre.",
+       "id": "genre"
+      },
+      {
+       "word": "composer",
+       "meaning": "person who writes music",
+       "example": "The composer won an award.",
+       "id": "komposer"
+      },
+      {
+       "word": "live",
+       "meaning": "performed in front of an audience",
+       "example": "The live version is better.",
+       "id": "langsung"
+      },
+      {
+       "word": "influence",
+       "meaning": "to affect",
+       "example": "She influenced many artists.",
+       "id": "memengaruhi"
+      },
+      {
+       "word": "chart",
+       "meaning": "list of popular songs",
+       "example": "The song topped the chart.",
+       "id": "tangga lagu"
+      }
+     ],
+     "grammar": {
+      "point": "emphasis with cleft sentences",
+      "rule": "Cleft with it: It was the lyrics that moved me. Cleft with what: What I love is the rhythm. The thing that/All I want is... Use stress and a pause when speaking.",
+      "examples": [
+       "It was the lyrics that moved me.",
+       "What I love most is the rhythm."
+      ],
+      "exercises": [
+       {
+        "q": "It was the lyrics ___ moved me.",
+        "options": [
+         "what",
+         "which is",
+         "who",
+         "that"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "___ I love most is the rhythm.",
+        "options": [
+         "What",
+         "That",
+         "It",
+         "Which"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "It was my sister ___ introduced me to jazz.",
+        "options": [
+         "what",
+         "which",
+         "who",
+         "whose"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Why do you think this song became so popular?"
+       },
+       {
+        "s": "Guest",
+        "t": "What I love is the rhythm, but it's the lyrics that make people connect with it."
+       },
+       {
+        "s": "Host",
+        "t": "And what do you think about the live version?"
+       },
+       {
+        "s": "Guest",
+        "t": "It was the live performance that really changed my mind; the energy of the audience made all the difference."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What connects people to the song?",
+        "options": [
+         "The video",
+         "The lyrics",
+         "The price",
+         "The singer's name"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What changed the guest's mind?",
+        "options": [
+         "The live performance",
+         "A review",
+         "A friend",
+         "A radio show"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain how music affects people. Use at least two cleft sentences.",
+      "model_answer": "Music affects our mood in a powerful way. What I notice is that slow songs calm me down. It is the lyrics that make me feel understood. And it was a live concert that showed me how music can bring people together.",
+      "useful_phrases": [
+       "What I love/notice is...",
+       "It is/was ... that...",
+       "The thing that...",
+       "All I want is..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Creative work and ideas",
+     "goal": "I can explain a creative process.",
+     "explanation": "To link ideas in a presentation, use cohesive devices: firstly, moreover, in addition, as a result, in contrast, to sum up. Explain how you develop a creative idea: inspiration, draft, revise, brainstorm and collaborate. Good linking helps listeners follow your reasoning.",
+     "vocabulary": [
+      {
+       "word": "inspiration",
+       "meaning": "idea that makes you want to create",
+       "example": "Nature gives me inspiration.",
+       "id": "inspirasi"
+      },
+      {
+       "word": "draft",
+       "meaning": "first version",
+       "example": "I wrote a first draft.",
+       "id": "draf"
+      },
+      {
+       "word": "revise",
+       "meaning": "to improve by changing",
+       "example": "I revised the design.",
+       "id": "merevisi"
+      },
+      {
+       "word": "brainstorm",
+       "meaning": "to share ideas freely",
+       "example": "We brainstormed for an hour.",
+       "id": "curah pendapat"
+      },
+      {
+       "word": "original",
+       "meaning": "new and different",
+       "example": "It's an original idea.",
+       "id": "orisinal"
+      },
+      {
+       "word": "collaborate",
+       "meaning": "to work together",
+       "example": "We collaborated with a writer.",
+       "id": "berkolaborasi"
+      }
+     ],
+     "grammar": {
+      "point": "linking ideas: cohesive devices",
+      "rule": "Cohesive devices: sequence (firstly, next, finally), addition (moreover, in addition), result (as a result, therefore), contrast (however, in contrast), summary (to sum up). Avoid repeating 'and then'.",
+      "examples": [
+       "Firstly, we brainstormed; next, we wrote a draft.",
+       "In contrast, the second design was more original."
+      ],
+      "exercises": [
+       {
+        "q": "___, we brainstormed ideas.",
+        "options": [
+         "Although",
+         "Firstly",
+         "Despite",
+         "Whereas"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "We tested the idea; ___, we changed the design.",
+        "options": [
+         "as a result",
+         "however of",
+         "despite",
+         "whereas to"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___, I think the idea is original.",
+        "options": [
+         "In contrast of",
+         "Despite",
+         "To sum up",
+         "So that"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Designer",
+        "t": "Firstly, I look for inspiration. I brainstorm with my team and we collect lots of ideas."
+       },
+       {
+        "s": "Designer",
+        "t": "Next, I write a first draft. Then we revise it several times. In addition, we collaborate with outside experts, which makes the result more original."
+       },
+       {
+        "s": "Designer",
+        "t": "To sum up, creativity needs time and teamwork."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the designer do first?",
+        "options": [
+         "Write a draft",
+         "Revise",
+         "Test",
+         "Look for inspiration"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What does she say creativity needs?",
+        "options": [
+         "Time and teamwork",
+         "Money",
+         "Talent only",
+         "Luck"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe how you develop a creative idea from start to finish. Use at least four linking words.",
+      "model_answer": "Firstly, I look for inspiration in everyday life. Next, I brainstorm with friends. After that, I write a draft and revise it. In addition, I collaborate with someone who has a different view. To sum up, it takes time.",
+      "useful_phrases": [
+       "Firstly...",
+       "Next/After that...",
+       "In addition...",
+       "To sum up..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
