@@ -1,0 +1,1560 @@
+{
+ "level": 16,
+ "cefr": "C2",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Mastery in Professional Contexts",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Chairing high-stakes meetings",
+     "goal": "I can chair complex meetings with authority and tact.",
+     "explanation": "Chairing a high-stakes meeting requires authority and tact. The chair opens the meeting, confirms a quorum, keeps to procedure and manages dissent fairly: I'd like to hear from those who disagree. When a decision is needed the chair puts a resolution to the vote, and records a mandate for action. Firm but courteous control of the floor builds respect.",
+     "vocabulary": [
+      {
+       "word": "chair",
+       "meaning": "to lead a meeting",
+       "example": "She will chair the board.",
+       "id": "memimpin"
+      },
+      {
+       "word": "resolution",
+       "meaning": "formal decision",
+       "example": "The resolution was passed.",
+       "id": "resolusi"
+      },
+      {
+       "word": "dissent",
+       "meaning": "disagreement",
+       "example": "Dissent was recorded.",
+       "id": "perbedaan pendapat"
+      },
+      {
+       "word": "procedure",
+       "meaning": "official way of doing things",
+       "example": "Follow the procedure.",
+       "id": "prosedur"
+      },
+      {
+       "word": "quorum",
+       "meaning": "minimum number to hold a meeting",
+       "example": "We have a quorum.",
+       "id": "kuorum"
+      },
+      {
+       "word": "mandate",
+       "meaning": "authority to act",
+       "example": "The board gave a mandate.",
+       "id": "mandat"
+      }
+     ],
+     "grammar": {
+      "point": "advanced discourse management",
+      "rule": "Discourse management: Let me remind us of the agenda; I'd like to hear from...; Before we move on,...; May I suggest we table this?; Shall we put it to a vote? Controlling the floor: Let's keep to the point; I must ask you to conclude. Summarizing: So the resolution before us is...",
+      "examples": [
+       "Before we move on, I'd like to hear from those who disagree.",
+       "So the resolution before us is to approve the budget."
+      ],
+      "exercises": [
+       {
+        "q": "Before we ___ on, may I hear dissenting views?",
+        "options": [
+         "move",
+         "walk",
+         "go to",
+         "pass"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Shall we put it ___ a vote?",
+        "options": [
+         "to",
+         "for",
+         "in",
+         "at"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "So the ___ before us is to approve the budget.",
+        "options": [
+         "solution",
+         "revolution",
+         "resolution",
+         "resolve"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Chair",
+        "t": "Good morning. We have a quorum, so I call the meeting to order. The resolution before us is to approve the budget."
+       },
+       {
+        "s": "Chair",
+        "t": "Before we move on, I'd like to hear from those who disagree. Shall we put it to a vote? Please note that dissent will be recorded in the minutes."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the chair confirm?",
+        "options": [
+         "A budget",
+         "A quorum",
+         "A contract",
+         "A date"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What happens to dissent?",
+        "options": [
+         "It is ignored",
+         "It cancels the vote",
+         "It is deleted",
+         "It is recorded"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Chair a short simulated board meeting: open, set the agenda, invite dissent and call a vote.",
+      "model_answer": "Good morning. We have a quorum, so I call the meeting to order. The first item is the budget. Before we move on, I'd like to hear from those who disagree. Shall we put the resolution to a vote?",
+      "useful_phrases": [
+       "I call the meeting to order",
+       "The resolution before us is...",
+       "I'd like to hear from...",
+       "Shall we put it to a vote?"
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Writing and presenting reports",
+     "goal": "I can produce and present precise professional reports.",
+     "explanation": "Professional reports follow formal conventions. The executive summary gives the essence in a paragraph, findings present evidence, and recommendations state what to do, with the rationale explained. Appendices hold supporting detail. Formal written structures use the passive, nominalization and precise hedging: It is recommended that..., The findings suggest...",
+     "vocabulary": [
+      {
+       "word": "executive summary",
+       "meaning": "short overview of a report",
+       "example": "Read the executive summary first.",
+       "id": "ringkasan eksekutif"
+      },
+      {
+       "word": "findings",
+       "meaning": "results of an investigation",
+       "example": "The findings were clear.",
+       "id": "temuan"
+      },
+      {
+       "word": "recommendation",
+       "meaning": "advice to act",
+       "example": "The recommendation is to proceed.",
+       "id": "rekomendasi"
+      },
+      {
+       "word": "appendix",
+       "meaning": "extra material at the end",
+       "example": "See Appendix B.",
+       "id": "lampiran"
+      },
+      {
+       "word": "rationale",
+       "meaning": "reason behind a decision",
+       "example": "The rationale is cost.",
+       "id": "alasan"
+      },
+      {
+       "word": "implications",
+       "meaning": "likely consequences",
+       "example": "The implications are significant.",
+       "id": "implikasi"
+      }
+     ],
+     "grammar": {
+      "point": "formal written structures",
+      "rule": "Formal reporting: It is recommended that + base form/should: It is recommended that the board approve the plan. The findings indicate/suggest...; It was found that...; On the basis of the evidence,... Subjunctive after recommend/suggest/propose. Nominalized style: The analysis of the data revealed an increase in costs.",
+      "examples": [
+       "It is recommended that the board approve the plan.",
+       "The analysis of the data revealed an increase in costs."
+      ],
+      "exercises": [
+       {
+        "q": "It is recommended that the board ___ the plan.",
+        "options": [
+         "approves",
+         "approve",
+         "approved",
+         "approving"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The findings ___ that costs have risen.",
+        "options": [
+         "indicates to",
+         "indicating",
+         "indicated at",
+         "indicate"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "On the ___ of the evidence, we propose a review.",
+        "options": [
+         "basis",
+         "base",
+         "bases of",
+         "based"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Presenter",
+        "t": "I'll walk you through the report. The executive summary shows that costs have risen by eight percent. The findings indicate that the main cause is supplier prices."
+       },
+       {
+        "s": "Presenter",
+        "t": "On the basis of the evidence, it is recommended that the board renegotiate contracts. The rationale and implications are set out in the appendix."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How much have costs risen?",
+        "options": [
+         "Eighty percent",
+         "Two percent",
+         "Eight percent",
+         "Twelve percent"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Where is the rationale?",
+        "options": [
+         "In the appendix",
+         "On the cover",
+         "In the minutes",
+         "Nowhere"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Present a short report to senior leaders: findings, recommendation and implications.",
+      "model_answer": "The findings indicate that costs have risen by eight percent, mainly because of supplier prices. On the basis of the evidence, it is recommended that the board renegotiate contracts. The implications and rationale are in the appendix.",
+      "useful_phrases": [
+       "The findings indicate that...",
+       "On the basis of...",
+       "It is recommended that...",
+       "The implications are..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Cross-cultural leadership",
+     "goal": "I can lead across cultures effectively.",
+     "explanation": "Leading across cultures demands awareness that norms differ. Some cultures value flat hierarchy and direct feedback, others respect rank and indirectness. Effective cross-cultural leaders adapt their style, read context, and build an inclusive team. Nuanced phrasing avoids stereotype: In some contexts, feedback may be received differently.",
+     "vocabulary": [
+      {
+       "word": "cross-cultural",
+       "meaning": "involving different cultures",
+       "example": "Cross-cultural training.",
+       "id": "lintas budaya"
+      },
+      {
+       "word": "inclusive",
+       "meaning": "welcoming everyone",
+       "example": "An inclusive workplace.",
+       "id": "inklusif"
+      },
+      {
+       "word": "adapt",
+       "meaning": "to adjust",
+       "example": "Leaders must adapt.",
+       "id": "menyesuaikan"
+      },
+      {
+       "word": "context",
+       "meaning": "situation and background",
+       "example": "Meaning depends on context.",
+       "id": "konteks"
+      },
+      {
+       "word": "hierarchy",
+       "meaning": "system of ranks",
+       "example": "A strong hierarchy.",
+       "id": "hierarki"
+      },
+      {
+       "word": "norm",
+       "meaning": "expected standard",
+       "example": "Cultural norms differ.",
+       "id": "norma"
+      }
+     ],
+     "grammar": {
+      "point": "nuanced intercultural communication",
+      "rule": "Nuanced intercultural language: In some contexts...; Tends to...; It would be a mistake to generalize, but...; What counts as polite varies. Avoid absolutes (All X are...). Hedged comparisons: somewhat, relatively, to a greater extent. Perspective: From my vantage point...",
+      "examples": [
+       "It would be a mistake to generalize, but some cultures tend to prefer indirect feedback.",
+       "What counts as polite varies from one context to another."
+      ],
+      "exercises": [
+       {
+        "q": "It would be a ___ to generalize.",
+        "options": [
+         "mistake",
+         "fault",
+         "error of",
+         "wrong"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Some cultures ___ to prefer indirect feedback.",
+        "options": [
+         "tend",
+         "tends",
+         "tending",
+         "are tend"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What counts as polite ___ from one context to another.",
+        "options": [
+         "vary",
+         "varies",
+         "varying",
+         "is vary"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Speaker",
+        "t": "Leading a multicultural team is a skill. It would be a mistake to generalize, but some cultures tend to prefer indirect feedback."
+       },
+       {
+        "s": "Speaker",
+        "t": "What counts as polite varies from one context to another, so I adapt my style. An inclusive leader invites every voice, regardless of hierarchy or cultural norms."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the speaker warn against?",
+        "options": [
+         "Adapting",
+         "Listening",
+         "Leading",
+         "Generalizing"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What does an inclusive leader do?",
+        "options": [
+         "Follows hierarchy only",
+         "Avoids feedback",
+         "Invites every voice",
+         "Chooses one culture"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain how you would lead a multicultural team.",
+      "model_answer": "It would be a mistake to generalize, but norms around feedback and hierarchy do vary. I would adapt my style to the context, invite every voice, and make expectations explicit so the team feels included.",
+      "useful_phrases": [
+       "It would be a mistake to generalize...",
+       "tend to...",
+       "I would adapt...",
+       "An inclusive team..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Negotiating at executive level",
+     "goal": "I can negotiate at a senior level.",
+     "explanation": "Executive negotiations, such as a merger or acquisition, require strategic indirectness and precision. Parties run due diligence, agree a term sheet, debate valuation and the size of a stake. Skilled negotiators avoid revealing positions too early: We'd need to understand your thinking on valuation before we can respond. Precision about terms prevents later dispute.",
+     "vocabulary": [
+      {
+       "word": "merger",
+       "meaning": "joining of two companies",
+       "example": "The merger was approved.",
+       "id": "merger"
+      },
+      {
+       "word": "acquisition",
+       "meaning": "buying a company",
+       "example": "An acquisition of a rival.",
+       "id": "akuisisi"
+      },
+      {
+       "word": "due diligence",
+       "meaning": "careful investigation before a deal",
+       "example": "Due diligence took weeks.",
+       "id": "uji tuntas"
+      },
+      {
+       "word": "term sheet",
+       "meaning": "outline of deal terms",
+       "example": "We signed the term sheet.",
+       "id": "lembar persyaratan"
+      },
+      {
+       "word": "valuation",
+       "meaning": "estimated worth",
+       "example": "The valuation is too high.",
+       "id": "valuasi"
+      },
+      {
+       "word": "stake",
+       "meaning": "share of ownership",
+       "example": "A 30% stake.",
+       "id": "saham kepemilikan"
+      }
+     ],
+     "grammar": {
+      "point": "strategic indirectness and precision",
+      "rule": "Strategic indirectness: We'd need to understand...before we could respond; It would help us to know...; Subject to due diligence,...; In principle, we're open to... Precision: no later than, not less than, on the condition that. Concessions with conditions: We could consider X, provided that Y.",
+      "examples": [
+       "Subject to due diligence, we are open to acquiring a majority stake.",
+       "We could consider that valuation, provided that earn-out terms are agreed."
+      ],
+      "exercises": [
+       {
+        "q": "___ to due diligence, we are open to the deal.",
+        "options": [
+         "Subject",
+         "Subjected",
+         "Subjecting",
+         "Subjects"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "We could consider it, ___ that terms are agreed.",
+        "options": [
+         "given to",
+         "provided",
+         "provide",
+         "providing"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "We'd need to understand your thinking ___ we respond.",
+        "options": [
+         "before",
+         "after",
+         "while to",
+         "until"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Buyer",
+        "t": "In principle, we are open to acquiring a majority stake, subject to due diligence. We'd need to understand your thinking on valuation before we respond."
+       },
+       {
+        "s": "Seller",
+        "t": "We could consider a lower stake, provided that the term sheet protects our team for two years. The valuation reflects our growth, not our current profit."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the buyer's offer in principle?",
+        "options": [
+         "A merger of equals",
+         "No deal",
+         "A loan",
+         "A majority stake"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What condition does the seller give?",
+        "options": [
+         "A higher price only",
+         "A new CEO",
+         "Protection of the team for two years",
+         "A name change"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Conduct a high-level negotiation (acquisition). Be indirect but precise.",
+      "model_answer": "In principle, we are open to acquiring a majority stake, subject to due diligence. We'd need to understand your thinking on valuation before we respond. We could consider a higher price, provided that key staff are retained for two years.",
+      "useful_phrases": [
+       "In principle, we are open to...",
+       "subject to due diligence",
+       "We'd need to understand...",
+       "provided that..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Culture and Identity",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Language and identity",
+     "goal": "I can discuss how language shapes identity.",
+     "explanation": "Language is tied to identity and belonging. Accent, heritage language and multilingualism shape how people see themselves and how others see them. Code-switching, moving between languages or registers, can signal belonging to several groups. Complex abstract discourse expresses these ideas: Language is not merely a tool of communication but a marker of who we are.",
+     "vocabulary": [
+      {
+       "word": "identity",
+       "meaning": "sense of who one is",
+       "example": "Language shapes identity.",
+       "id": "identitas"
+      },
+      {
+       "word": "belonging",
+       "meaning": "feeling of being part of a group",
+       "example": "A sense of belonging.",
+       "id": "rasa memiliki"
+      },
+      {
+       "word": "accent",
+       "meaning": "way of pronouncing",
+       "example": "She has a mild accent.",
+       "id": "aksen"
+      },
+      {
+       "word": "multilingual",
+       "meaning": "using several languages",
+       "example": "A multilingual society.",
+       "id": "multibahasa"
+      },
+      {
+       "word": "code-switching",
+       "meaning": "alternating between languages",
+       "example": "Code-switching is common.",
+       "id": "alih kode"
+      },
+      {
+       "word": "heritage language",
+       "meaning": "language of one's family origins",
+       "example": "He is learning his heritage language.",
+       "id": "bahasa warisan"
+      }
+     ],
+     "grammar": {
+      "point": "complex abstract discourse",
+      "rule": "Complex abstract discourse: not merely X but Y; the extent to which...; what is at stake is...; to the degree that... Abstract nominalizations: the erosion of heritage languages, a sense of belonging. Embedded clauses: the fact that language marks who we are explains why...",
+      "examples": [
+       "Language is not merely a tool of communication but a marker of identity.",
+       "The extent to which accent shapes perception is striking."
+      ],
+      "exercises": [
+       {
+        "q": "Language is not ___ a tool but a marker of identity.",
+        "options": [
+         "merely",
+         "only of",
+         "just to",
+         "simply as"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The ___ to which accent shapes perception is striking.",
+        "options": [
+         "extend",
+         "extension",
+         "extending",
+         "extent"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What is at ___ is a sense of belonging.",
+        "options": [
+         "steak",
+         "state",
+         "stake",
+         "stack"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Linguist",
+        "t": "Language is not merely a tool of communication but a marker of identity. The extent to which accent shapes perception is striking."
+       },
+       {
+        "s": "Linguist",
+        "t": "Multilingual speakers often code-switch, moving between languages to signal belonging. What is at stake with the loss of a heritage language is a link to family and history."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What do multilingual speakers often do?",
+        "options": [
+         "Code-switch",
+         "Stay silent",
+         "Avoid accents",
+         "Translate everything"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is at stake when a heritage language is lost?",
+        "options": [
+         "Money",
+         "A link to family and history",
+         "Grammar",
+         "Jobs"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Discuss how language relates to identity and belonging, using your own experience.",
+      "model_answer": "Language is not merely a tool of communication but part of who we are. I speak more than one language, and I code-switch depending on whom I talk to. What is at stake when a heritage language fades is a sense of belonging.",
+      "useful_phrases": [
+       "not merely...but...",
+       "the extent to which...",
+       "What is at stake is...",
+       "a sense of belonging"
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Globalization and local culture",
+     "goal": "I can discuss globalization critically.",
+     "explanation": "Globalization connects cultures but may also encourage homogenization, the loss of local difference. Cultural exchange can produce hybrid forms, and soft power spreads influence through culture rather than force. Balanced argumentation presents both sides before concluding: While globalization enriches..., it also threatens...; on balance...",
+     "vocabulary": [
+      {
+       "word": "globalization",
+       "meaning": "worldwide integration",
+       "example": "Globalization changed trade.",
+       "id": "globalisasi"
+      },
+      {
+       "word": "homogenization",
+       "meaning": "becoming uniform",
+       "example": "Cultural homogenization.",
+       "id": "homogenisasi"
+      },
+      {
+       "word": "cultural exchange",
+       "meaning": "sharing of culture",
+       "example": "Cultural exchange enriches.",
+       "id": "pertukaran budaya"
+      },
+      {
+       "word": "preservation",
+       "meaning": "protecting from loss",
+       "example": "Language preservation.",
+       "id": "pelestarian"
+      },
+      {
+       "word": "hybrid",
+       "meaning": "mixture of two things",
+       "example": "A hybrid cuisine.",
+       "id": "hibrida"
+      },
+      {
+       "word": "soft power",
+       "meaning": "influence through culture",
+       "example": "Soft power of film.",
+       "id": "kekuatan lunak"
+      }
+     ],
+     "grammar": {
+      "point": "balanced argumentation",
+      "rule": "Balanced argumentation: On the one hand..., on the other...; While/Whilst + concession; Proponents argue..., whereas critics maintain...; That said,...; On balance,... Signposting conclusion: Weighing these considerations, I would conclude that...",
+      "examples": [
+       "While globalization enriches culture, it also threatens local diversity.",
+       "Proponents argue that exchange is beneficial, whereas critics fear homogenization."
+      ],
+      "exercises": [
+       {
+        "q": "___ globalization enriches culture, it also threatens diversity.",
+        "options": [
+         "While",
+         "Because",
+         "Unless",
+         "So that"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Proponents argue it is beneficial, ___ critics fear homogenization.",
+        "options": [
+         "because",
+         "so",
+         "whereas",
+         "therefore"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "On ___, the benefits outweigh the risks.",
+        "options": [
+         "scale",
+         "balance",
+         "weight",
+         "measure"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Moderator",
+        "t": "Does globalization threaten local culture? While it enriches cultural exchange, it also risks homogenization."
+       },
+       {
+        "s": "Guest",
+        "t": "Proponents argue that hybrid forms such as fusion music enrich everyone, whereas critics fear that soft power from a few countries will dominate. That said, on balance, I think preservation and exchange can coexist."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What do critics fear?",
+        "options": [
+         "Poverty",
+         "War",
+         "Technology",
+         "Dominance by a few cultures' soft power"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What is the guest's conclusion?",
+        "options": [
+         "Preservation and exchange can coexist",
+         "Globalization is bad",
+         "Exchange must stop",
+         "Culture is fixed"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Present a balanced argument about globalization and local culture, then conclude.",
+      "model_answer": "While globalization enriches cultural exchange, it also risks homogenization. Proponents point to hybrid forms like fusion music, whereas critics warn about the soft power of a few countries. On balance, I believe preservation and exchange can coexist.",
+      "useful_phrases": [
+       "While..., it also...",
+       "Proponents argue..., whereas critics...",
+       "That said,...",
+       "On balance,..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Humor and irony",
+     "goal": "I can understand and use humor and irony.",
+     "explanation": "Humor depends on shared understanding. Wit is quick and clever, a pun plays on word meaning, deadpan delivers a joke without emotion, parody imitates for comic effect and satire criticizes through humor. Irony and understatement are central to British humor in particular. Innuendo suggests something indirectly, and context decides whether it is appropriate.",
+     "vocabulary": [
+      {
+       "word": "wit",
+       "meaning": "clever humor",
+       "example": "Her wit is sharp.",
+       "id": "kecerdasan humor"
+      },
+      {
+       "word": "satire",
+       "meaning": "humor that criticizes",
+       "example": "Political satire.",
+       "id": "satire"
+      },
+      {
+       "word": "pun",
+       "meaning": "joke using word meanings",
+       "example": "That is a terrible pun.",
+       "id": "permainan kata"
+      },
+      {
+       "word": "deadpan",
+       "meaning": "humorously serious",
+       "example": "His deadpan delivery.",
+       "id": "datar"
+      },
+      {
+       "word": "parody",
+       "meaning": "comic imitation",
+       "example": "A parody of a film.",
+       "id": "parodi"
+      },
+      {
+       "word": "innuendo",
+       "meaning": "indirect suggestion",
+       "example": "The joke was full of innuendo.",
+       "id": "sindiran"
+      }
+     ],
+     "grammar": {
+      "point": "irony, wordplay and understatement",
+      "rule": "Irony, wordplay and understatement: understatement (It's a bit warm = scorching), irony (Lovely weather = it's raining), puns (Time flies like an arrow; fruit flies like a banana). Describing humor: The humor lies in...; It is funny because...; The joke relies on... Register: deadpan delivery needs a straight face.",
+      "examples": [
+       "The humor lies in the contrast between what is said and what is meant.",
+       "Calling a storm 'a bit breezy' is a typical understatement."
+      ],
+      "exercises": [
+       {
+        "q": "The humor ___ in the contrast between words and meaning.",
+        "options": [
+         "lies",
+         "lays",
+         "lie",
+         "is lie"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Calling a storm 'a bit breezy' is an ___.",
+        "options": [
+         "exaggeration",
+         "order",
+         "insult",
+         "understatement"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "The joke ___ on a pun.",
+        "options": [
+         "relays",
+         "relies",
+         "reliable",
+         "rely of"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Comedian",
+        "t": "British humor loves understatement. 'It's a bit breezy,' someone says, in the middle of a hurricane. The humor lies in the deadpan delivery."
+       },
+       {
+        "s": "Comedian",
+        "t": "Satire and parody work differently: satire criticizes, parody imitates. A good pun relies on double meaning, but innuendo needs care, because context decides whether it works."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the 'breezy' example?",
+        "options": [
+         "Understatement",
+         "Satire",
+         "A pun",
+         "Parody"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does satire do?",
+        "options": [
+         "Imitates only",
+         "Avoids politics",
+         "Criticizes through humor",
+         "Tells puns"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain why a joke or comic style is funny. Mention irony, understatement or wordplay.",
+      "model_answer": "The humor lies in understatement: someone calls a storm 'a bit breezy'. It is funny because of the contrast between words and reality. The delivery is deadpan, and the joke relies on shared understanding.",
+      "useful_phrases": [
+       "The humor lies in...",
+       "It is funny because...",
+       "The joke relies on...",
+       "deadpan / understatement"
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Personal narrative",
+     "goal": "I can tell a compelling personal story.",
+     "explanation": "A personal narrative holds attention through structure and style. A strong story has an arc, a turning point and reflection on what changed. Vivid detail and varied sentence length make an anecdote resonate. Mix past tenses: narrative past, past perfect for background and present tense for reflection.",
+     "vocabulary": [
+      {
+       "word": "anecdote",
+       "meaning": "short personal story",
+       "example": "He told an amusing anecdote.",
+       "id": "anekdot"
+      },
+      {
+       "word": "arc",
+       "meaning": "development of a story",
+       "example": "The arc of the story.",
+       "id": "alur"
+      },
+      {
+       "word": "reflection",
+       "meaning": "thoughtful consideration",
+       "example": "A moment of reflection.",
+       "id": "refleksi"
+      },
+      {
+       "word": "turning point",
+       "meaning": "moment of change",
+       "example": "The turning point came in May.",
+       "id": "titik balik"
+      },
+      {
+       "word": "vivid",
+       "meaning": "clear and detailed",
+       "example": "A vivid description.",
+       "id": "jelas dan hidup"
+      },
+      {
+       "word": "resonate",
+       "meaning": "to strike a chord",
+       "example": "The story resonated with me.",
+       "id": "bergema"
+      }
+     ],
+     "grammar": {
+      "point": "narrative structure and stylistic variety",
+      "rule": "Narrative tenses: past simple for events, past continuous for background (I was walking when...), past perfect for earlier events (I had never seen...), present for reflection (Looking back, I realize...). Style: varied sentence length, vivid verbs, a short sentence for impact. Linkers: Suddenly, Little did I know...",
+      "examples": [
+       "I had never been so nervous when I stepped onto the stage.",
+       "Looking back, I realize it was a turning point."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ never been so nervous before that day.",
+        "options": [
+         "had",
+         "have",
+         "was",
+         "did"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I ___ walking home when the call came.",
+        "options": [
+         "was",
+         "were",
+         "had",
+         "am"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Looking back, I ___ it was a turning point.",
+        "options": [
+         "realized to",
+         "realize",
+         "have realize",
+         "realizing"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Speaker",
+        "t": "I was walking home when the call came. I had never been so nervous. Silence. Then a voice said I had got the job."
+       },
+       {
+        "s": "Speaker",
+        "t": "That was the turning point. Looking back, I realize that moment taught me to take risks, and I think the story resonates because everyone has faced a day like that."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What was the turning point?",
+        "options": [
+         "Losing the job",
+         "Moving house",
+         "A holiday",
+         "Getting the job"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What did the speaker learn?",
+        "options": [
+         "To save money",
+         "To avoid calls",
+         "To take risks",
+         "To wait"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Tell a short personal story with a turning point and a reflection.",
+      "model_answer": "I was walking home when the message arrived. I had never been so nervous. It was the turning point of my year. Looking back, I realize that it taught me to take risks, and that is why the story still resonates with me.",
+      "useful_phrases": [
+       "I was ...ing when...",
+       "I had never...",
+       "The turning point was...",
+       "Looking back, I realize..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Public Speaking and Capstone",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Speech structure",
+     "goal": "I can plan and structure a speech.",
+     "explanation": "An effective speech has a clear structure. An opening hook captures attention, the thesis states the main idea, transitions guide the listener, the climax delivers the strongest point, a call to action tells the audience what to do and the closing leaves an impression. Signposting aloud helps listeners who cannot re-read: Let me turn now to...",
+     "vocabulary": [
+      {
+       "word": "opening hook",
+       "meaning": "attention-grabbing start",
+       "example": "The hook was a question.",
+       "id": "pembuka menarik"
+      },
+      {
+       "word": "thesis",
+       "meaning": "main idea",
+       "example": "State your thesis early.",
+       "id": "tesis"
+      },
+      {
+       "word": "transition",
+       "meaning": "link between points",
+       "example": "A smooth transition.",
+       "id": "transisi"
+      },
+      {
+       "word": "climax",
+       "meaning": "strongest point",
+       "example": "The climax of the speech.",
+       "id": "klimaks"
+      },
+      {
+       "word": "call to action",
+       "meaning": "instruction to the audience",
+       "example": "End with a call to action.",
+       "id": "ajakan bertindak"
+      },
+      {
+       "word": "closing",
+       "meaning": "final part",
+       "example": "A memorable closing.",
+       "id": "penutup"
+      }
+     ],
+     "grammar": {
+      "point": "signposting and rhetorical structure",
+      "rule": "Signposting for speech: Let me begin with...; My central argument is...; Let me turn now to...; This brings me to...; Which is why I urge you to...; To close,... Rhetorical structure: hook → thesis → points → climax → call to action → closing. Triples and contrast for rhythm.",
+      "examples": [
+       "Let me turn now to my second point.",
+       "Which is why I urge you to act today."
+      ],
+      "exercises": [
+       {
+        "q": "Let me ___ now to my second point.",
+        "options": [
+         "turn",
+         "move up",
+         "go in",
+         "change"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "My central ___ is that we must act.",
+        "options": [
+         "arguing",
+         "argument",
+         "argued",
+         "argues"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Which is why I ___ you to act today.",
+        "options": [
+         "urgent",
+         "urged to",
+         "urge",
+         "urging"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Coach",
+        "t": "Begin with a hook: a surprising fact or a question. Then state your thesis: 'My central argument is that we must act now.'"
+       },
+       {
+        "s": "Coach",
+        "t": "Use transitions like 'Let me turn now to...'. Build to a climax, end with a call to action, 'Which is why I urge you to act today', and a closing that echoes your hook."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What should you begin with?",
+        "options": [
+         "A hook",
+         "A summary",
+         "Thanks",
+         "A joke only"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What should the closing do?",
+        "options": [
+         "Introduce new points",
+         "Apologize",
+         "End abruptly",
+         "Echo the hook"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Deliver a two-minute speech with a hook, thesis, transitions, a call to action and a closing.",
+      "model_answer": "What if the next decade is decided by what we do today? My central argument is that we must invest in education. Let me turn now to the evidence. Which is why I urge you to act. In closing, the future begins now.",
+      "useful_phrases": [
+       "What if...?",
+       "My central argument is...",
+       "Let me turn now to...",
+       "Which is why I urge you to..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Voice, pace and presence",
+     "goal": "I can use voice and presence effectively.",
+     "explanation": "Delivery shapes impact as much as content. Pace should vary, pauses create emphasis, and projection and intonation convey meaning. Stress the key word in a sentence to change its focus: I didn't say HE stole it versus I didn't SAY he stole it. Composure under pressure comes from breathing, posture and preparation.",
+     "vocabulary": [
+      {
+       "word": "pace",
+       "meaning": "speed of speaking",
+       "example": "Slow your pace.",
+       "id": "kecepatan"
+      },
+      {
+       "word": "pause",
+       "meaning": "short silence",
+       "example": "Use a pause for effect.",
+       "id": "jeda"
+      },
+      {
+       "word": "emphasis",
+       "meaning": "stress on a word",
+       "example": "Place emphasis on key words.",
+       "id": "penekanan"
+      },
+      {
+       "word": "projection",
+       "meaning": "speaking so all can hear",
+       "example": "Good projection.",
+       "id": "proyeksi suara"
+      },
+      {
+       "word": "intonation",
+       "meaning": "rise and fall of voice",
+       "example": "Rising intonation.",
+       "id": "intonasi"
+      },
+      {
+       "word": "composure",
+       "meaning": "calm control",
+       "example": "He kept his composure.",
+       "id": "ketenangan"
+      }
+     ],
+     "grammar": {
+      "point": "prosody, stress and intonation for effect",
+      "rule": "Stress and intonation for effect: sentence stress changes meaning (I didn't say HE stole it / I didn't SAY he stole it). Falling intonation = certainty; rising = question or doubt. Pause before and after a key point. Slow down for the climax; speed up for energy. Chunks: speak in thought groups.",
+      "examples": [
+       "Stress changes meaning: I didn't SAY he stole it.",
+       "Pause before the key point for emphasis."
+      ],
+      "exercises": [
+       {
+        "q": "Stress can change the ___ of a sentence.",
+        "options": [
+         "meaning",
+         "spelling",
+         "length of",
+         "writer"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Falling intonation usually signals ___.",
+        "options": [
+         "a question",
+         "certainty",
+         "doubt",
+         "surprise"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "A pause before a key point adds ___.",
+        "options": [
+         "emphasis",
+         "errors",
+         "noise",
+         "speed"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Trainer",
+        "t": "Listen: 'I didn't say he stole it.' Now stress different words. 'I didn't SAY he stole it.' The meaning shifts."
+       },
+       {
+        "s": "Trainer",
+        "t": "Use pace and pause for effect: slow down for the climax, pause before the key point, and keep your composure with steady breathing. Good projection and falling intonation signal confidence."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What changes with stress?",
+        "options": [
+         "The grammar",
+         "The length",
+         "The meaning",
+         "The topic"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What signals confidence?",
+        "options": [
+         "Fast speech",
+         "Whispering",
+         "Rising pitch",
+         "Falling intonation"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say a short passage three times with different emphasis and pauses.",
+      "model_answer": "I didn't say he stole it. (pause) I didn't SAY he stole it. (pause) I didn't say HE stole it. The stress changes the meaning, and a pause before the key word adds emphasis.",
+      "useful_phrases": [
+       "Stress the key word",
+       "pause before...",
+       "slow pace for emphasis",
+       "falling intonation"
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Handling questions",
+     "goal": "I can handle tough audience questions.",
+     "explanation": "In question time, listeners test your ideas. Reformulate unclear questions (If I understand correctly, you're asking whether...), use bridging to return to your message (That's an important point, and it connects to...) and clarify before answering. Build rapport with openness, concede valid points and rebut flawed ones politely.",
+     "vocabulary": [
+      {
+       "word": "bridge",
+       "meaning": "to link to a main message",
+       "example": "He bridged back to his theme.",
+       "id": "menjembatani"
+      },
+      {
+       "word": "deflect",
+       "meaning": "to avoid directly",
+       "example": "She deflected the question.",
+       "id": "menghindar"
+      },
+      {
+       "word": "clarify",
+       "meaning": "to make clear",
+       "example": "Let me clarify.",
+       "id": "menjelaskan"
+      },
+      {
+       "word": "rapport",
+       "meaning": "good relationship",
+       "example": "Build rapport.",
+       "id": "hubungan baik"
+      },
+      {
+       "word": "rebuttal",
+       "meaning": "answer to an argument",
+       "example": "A polite rebuttal.",
+       "id": "sanggahan"
+      },
+      {
+       "word": "concede",
+       "meaning": "to admit",
+       "example": "I concede the point.",
+       "id": "mengakui"
+      }
+     ],
+     "grammar": {
+      "point": "reformulation and bridging",
+      "rule": "Reformulation: If I understand you correctly, you're asking...; Let me make sure I've understood... Bridging: That's an important point, and it connects to...; What matters most here is... Conceding and rebutting: You're right that...; However, the evidence suggests... Politely clarifying: Could you say more about...?",
+      "examples": [
+       "If I understand correctly, you're asking whether the plan is affordable.",
+       "You're right that costs matter; however, the long-term benefits are greater."
+      ],
+      "exercises": [
+       {
+        "q": "If I ___ correctly, you're asking about cost.",
+        "options": [
+         "understand",
+         "understood to",
+         "am understand",
+         "understanding"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "That's an important point, and it ___ to my main message.",
+        "options": [
+         "connect",
+         "connects",
+         "connecting",
+         "connected of"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "You're right that costs matter; ___, the benefits are greater.",
+        "options": [
+         "because",
+         "so that",
+         "unless",
+         "however"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Audience",
+        "t": "Isn't your plan unaffordable?"
+       },
+       {
+        "s": "Speaker",
+        "t": "If I understand correctly, you're asking whether the plan is affordable. You're right that costs matter; however, that's an important point, and it connects to long-term savings, which is what matters most here."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the speaker do first?",
+        "options": [
+         "Ignore it",
+         "Argue",
+         "Reformulate the question",
+         "Leave"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What does the speaker do next?",
+        "options": [
+         "Concede and bridge",
+         "Deflect",
+         "Insult",
+         "Change topic"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Answer a challenging question: reformulate, concede a point, rebut and bridge back to your message.",
+      "model_answer": "If I understand correctly, you're asking whether this is realistic. You're right that it's ambitious; however, the evidence suggests it is achievable. That connects to my main point: sustained investment matters most.",
+      "useful_phrases": [
+       "If I understand correctly...",
+       "You're right that...; however...",
+       "That connects to...",
+       "What matters most is..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Capstone presentation",
+     "goal": "I can deliver a polished 5-minute talk on a chosen topic.",
+     "explanation": "The capstone presentation brings together everything you have learned. Synthesis combines evidence from several sources into a clear perspective. A strong presentation uses precise language, hedging, signposting, rhetorical devices, and a closing that considers impact and legacy. Treat it as your opportunity to show command of English at C2 level.",
+     "vocabulary": [
+      {
+       "word": "synthesis",
+       "meaning": "combining ideas into a whole",
+       "example": "A synthesis of research.",
+       "id": "sintesis"
+      },
+      {
+       "word": "impact",
+       "meaning": "strong effect",
+       "example": "The impact was lasting.",
+       "id": "dampak"
+      },
+      {
+       "word": "evidence",
+       "meaning": "facts supporting a claim",
+       "example": "Present clear evidence.",
+       "id": "bukti"
+      },
+      {
+       "word": "perspective",
+       "meaning": "point of view",
+       "example": "A balanced perspective.",
+       "id": "perspektif"
+      },
+      {
+       "word": "conclusion",
+       "meaning": "final judgment",
+       "example": "In conclusion,...",
+       "id": "kesimpulan"
+      },
+      {
+       "word": "legacy",
+       "meaning": "what is left behind",
+       "example": "A lasting legacy.",
+       "id": "warisan"
+      }
+     ],
+     "grammar": {
+      "point": "all C2 structures in extended speech",
+      "rule": "Extended speech at C2: combine hook and thesis; signposting (Let me turn to...); complex noun phrases; concession (Although..., it remains...); cleft sentences (What matters is...); hedging (appears to, is likely to); counterfactuals (Had we..., we would have...); and a rhetorical closing with a triple and contrast.",
+      "examples": [
+       "What matters is not how much we know, but what we do with it.",
+       "Had we acted earlier, the impact would have been greater."
+      ],
+      "exercises": [
+       {
+        "q": "___ matters is not what we know, but what we do.",
+        "options": [
+         "What",
+         "That",
+         "It",
+         "Which"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ we acted earlier, the impact would have been greater.",
+        "options": [
+         "Have",
+         "If had",
+         "Were",
+         "Had"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Although progress is slow, it ___ the case that it is real.",
+        "options": [
+         "remain",
+         "remaining",
+         "remains",
+         "is remaining"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Presenter",
+        "t": "What if one idea could change how we learn? My central argument is that language mastery is not an endpoint but a lifelong practice."
+       },
+       {
+        "s": "Presenter",
+        "t": "Let me turn to the evidence. Although progress is slow, it remains the case that it is real. What matters is not how much we know, but what we do with it. In closing, the legacy of learning is the impact we leave on others."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the central argument?",
+        "options": [
+         "Mastery is a lifelong practice",
+         "Mastery is fast",
+         "English is easy",
+         "Learning ends"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does the presenter say matters?",
+        "options": [
+         "How much we know",
+         "What we do with knowledge",
+         "How fast we learn",
+         "Where we live"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Deliver a final three-minute presentation on a topic you care about, using C2 structures.",
+      "model_answer": "What if one idea could change how we learn? My central argument is that mastery is a lifelong practice. Let me turn to the evidence. Although progress can be slow, it remains real. What matters is not how much we know, but what we do with it. In closing, our legacy is the impact we leave on others.",
+      "useful_phrases": [
+       "What if...?",
+       "My central argument is...",
+       "Although..., it remains...",
+       "In closing,..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

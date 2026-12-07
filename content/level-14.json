@@ -1,0 +1,1564 @@
+{
+ "level": 14,
+ "cefr": "C2",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Nuance and Register",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Formal and informal register",
+     "goal": "I can shift register accurately.",
+     "explanation": "Register is the level of formality in language. Colloquial speech uses idioms, contractions and phrasal verbs, whereas formal writing prefers precise Latinate vocabulary and full structures. A skilled speaker shifts register to match audience and purpose without changing the message. Understatement and euphemism also depend on register.",
+     "vocabulary": [
+      {
+       "word": "colloquial",
+       "meaning": "used in informal speech",
+       "example": "It is a colloquial expression.",
+       "id": "sehari-hari"
+      },
+      {
+       "word": "formal",
+       "meaning": "serious and official in style",
+       "example": "Use formal language in reports.",
+       "id": "formal"
+      },
+      {
+       "word": "idiom",
+       "meaning": "fixed expression with a non-literal meaning",
+       "example": "Kick the bucket is an idiom.",
+       "id": "idiom"
+      },
+      {
+       "word": "understatement",
+       "meaning": "saying less than is true",
+       "example": "Not bad is an understatement.",
+       "id": "pernyataan yang diperhalus"
+      },
+      {
+       "word": "euphemism",
+       "meaning": "mild word for something unpleasant",
+       "example": "Passed away is a euphemism.",
+       "id": "eufemisme"
+      },
+      {
+       "word": "connotation",
+       "meaning": "feeling a word suggests",
+       "example": "The word cheap has a negative connotation.",
+       "id": "konotasi"
+      }
+     ],
+     "grammar": {
+      "point": "register markers and pragmatic variation",
+      "rule": "Informal → formal: get → obtain; find out → ascertain; ask for → request; look into → investigate; We need to talk about this → This matter requires discussion. Formal register avoids contractions and prefers the passive and nominal style.",
+      "examples": [
+       "Informal: We need to sort this out. Formal: This matter requires resolution.",
+       "Informal: Can you get back to me? Formal: I would be grateful for your reply."
+      ],
+      "exercises": [
+       {
+        "q": "Which is the most formal? Please ___ the documents.",
+        "options": [
+         "hand in",
+         "submit",
+         "give over",
+         "chuck in"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The formal version of 'look into' is ___.",
+        "options": [
+         "check up",
+         "peek at",
+         "investigate",
+         "dig"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Which has a negative connotation?",
+        "options": [
+         "cheap",
+         "affordable",
+         "economical",
+         "inexpensive"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Anna",
+        "t": "Same message, three registers. Casual: 'Hey, can you send that over ASAP?'"
+       },
+       {
+        "s": "Anna",
+        "t": "Neutral: 'Could you send it as soon as possible?' Formal: 'I would be grateful if you could forward it at your earliest convenience.' The meaning is the same, but the register changes the relationship."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How many registers does Anna give?",
+        "options": [
+         "Three",
+         "Two",
+         "Four",
+         "One"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does register change?",
+        "options": [
+         "The meaning",
+         "The topic",
+         "The speed",
+         "The relationship and tone"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say one message in an informal and a formal register.",
+      "model_answer": "Informal: Can you send me the report soon? Formal: I would be grateful if you could forward the report at your earliest convenience. The meaning is the same; only the register differs.",
+      "useful_phrases": [
+       "I would be grateful if...",
+       "at your earliest convenience",
+       "The register is...",
+       "Informally,... Formally,..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Subtle meaning",
+     "goal": "I can understand implication and tone.",
+     "explanation": "Meaning often goes beyond words. Implicature is what a speaker suggests without saying directly: Well, it wasn't the best meal might mean it was terrible. Irony says the opposite of what is meant, and sarcasm is irony with a sharp edge. Listeners infer meaning from tone, context and what is left unsaid.",
+     "vocabulary": [
+      {
+       "word": "imply",
+       "meaning": "to suggest indirectly",
+       "example": "She implied he was late.",
+       "id": "menyiratkan"
+      },
+      {
+       "word": "infer",
+       "meaning": "to conclude from evidence",
+       "example": "I infer that you disagree.",
+       "id": "menyimpulkan"
+      },
+      {
+       "word": "sarcasm",
+       "meaning": "irony used to mock",
+       "example": "His sarcasm was obvious.",
+       "id": "sarkasme"
+      },
+      {
+       "word": "subtext",
+       "meaning": "hidden meaning",
+       "example": "The subtext was clear.",
+       "id": "makna tersirat"
+      },
+      {
+       "word": "nuance",
+       "meaning": "fine difference in meaning",
+       "example": "She noticed the nuance.",
+       "id": "nuansa"
+      },
+      {
+       "word": "undertone",
+       "meaning": "hidden feeling",
+       "example": "There was an undertone of anger.",
+       "id": "nada tersirat"
+      }
+     ],
+     "grammar": {
+      "point": "implicature, irony, understatement",
+      "rule": "Indirect meaning: Not the best (= bad), I wouldn't say no (= yes), That's one way of looking at it (= I disagree). Irony: Oh, brilliant, it's raining. Imply (speaker) vs infer (listener). Understatement: a bit of a problem = a serious problem.",
+      "examples": [
+       "'It's not exactly cheap' implies it is expensive.",
+       "From her silence I inferred that she was unhappy."
+      ],
+      "exercises": [
+       {
+        "q": "The speaker ___ that the plan was weak, without saying so.",
+        "options": [
+         "inferred",
+         "inferring",
+         "implied",
+         "imply"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "From his tone I ___ that he was angry.",
+        "options": [
+         "implied",
+         "implying",
+         "infer",
+         "inferred"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "'It's a bit of a problem' is probably an ___.",
+        "options": [
+         "exaggeration",
+         "understatement",
+         "order",
+         "question"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Mark",
+        "t": "So, how was the presentation?"
+       },
+       {
+        "s": "Lena",
+        "t": "Well, it was certainly... long. And the slides were, let's say, ambitious."
+       },
+       {
+        "s": "Mark",
+        "t": "I think I'll take that as a polite way of saying it didn't go well."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does Lena's tone imply?",
+        "options": [
+         "The presentation went badly",
+         "It went very well",
+         "It was short",
+         "She loved it"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How does Mark respond?",
+        "options": [
+         "He infers a polite criticism",
+         "He argues",
+         "He agrees it was great",
+         "He laughs"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain what a speaker really means by an indirect comment such as 'That's one way of looking at it'.",
+      "model_answer": "When someone says 'That's one way of looking at it', they usually imply disagreement without being rude. The subtext is that they do not share the view. We infer this from the tone and the lack of agreement.",
+      "useful_phrases": [
+       "implies...",
+       "The subtext is...",
+       "We can infer that...",
+       "In other words..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Collocation and style",
+     "goal": "I can use natural collocations and phrasing.",
+     "explanation": "Natural English depends on collocation: words that habitually go together. We make a decision, not do one; heavy rain, not strong rain; a vested interest. Precision means choosing the exact word, and concision means saying it in fewer words: due to the fact that → because. Good diction is idiomatic and clear.",
+     "vocabulary": [
+      {
+       "word": "collocation",
+       "meaning": "words that often go together",
+       "example": "Make a decision is a collocation.",
+       "id": "kolokasi"
+      },
+      {
+       "word": "fixed phrase",
+       "meaning": "expression that does not change",
+       "example": "By and large is a fixed phrase.",
+       "id": "frasa tetap"
+      },
+      {
+       "word": "precise",
+       "meaning": "exact",
+       "example": "Be precise in reports.",
+       "id": "tepat"
+      },
+      {
+       "word": "concise",
+       "meaning": "brief but clear",
+       "example": "A concise summary.",
+       "id": "ringkas"
+      },
+      {
+       "word": "diction",
+       "meaning": "choice of words",
+       "example": "Her diction is elegant.",
+       "id": "pilihan kata"
+      },
+      {
+       "word": "idiomatic",
+       "meaning": "natural to native speakers",
+       "example": "That is not idiomatic English.",
+       "id": "idiomatis"
+      }
+     ],
+     "grammar": {
+      "point": "collocation and word choice in context",
+      "rule": "Common collocations: make a decision/mistake/effort; do homework/damage/research; heavy rain/traffic/smoker; bitterly disappointed; deeply concerned; raise concerns; reach a consensus. Concision: in the event that → if; at this point in time → now; a large number of → many.",
+      "examples": [
+       "We reached a consensus after heavy debate.",
+       "In the event that it rains → If it rains."
+      ],
+      "exercises": [
+       {
+        "q": "We need to ___ a decision today.",
+        "options": [
+         "do",
+         "make",
+         "take up",
+         "build"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "There was ___ traffic on the motorway.",
+        "options": [
+         "strong",
+         "big",
+         "tall",
+         "heavy"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "The concise version of 'at this point in time' is ___.",
+        "options": [
+         "now",
+         "at present moment",
+         "presently currently",
+         "this time point"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Editor",
+        "t": "Look at this sentence: 'Due to the fact that there was heavy rain, the meeting was cancelled.' It is correct but wordy."
+       },
+       {
+        "s": "Editor",
+        "t": "Try: 'Because of heavy rain, the meeting was cancelled.' Notice 'heavy rain', not 'strong rain': that collocation is idiomatic, and concision improves clarity."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is wrong with the original sentence?",
+        "options": [
+         "It is ungrammatical",
+         "It is too short",
+         "It is wordy",
+         "It is rude"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Which collocation is correct?",
+        "options": [
+         "Heavy rain",
+         "Strong rain",
+         "Big rain",
+         "Tall rain"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Rewrite three wordy sentences more precisely and say them aloud.",
+      "model_answer": "Instead of 'in the event that it rains', I would say 'if it rains'. Instead of 'a large number of people', I would say 'many people'. And we make a decision, rather than do one.",
+      "useful_phrases": [
+       "Instead of..., I would say...",
+       "The collocation is...",
+       "more concise",
+       "more precise"
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Diplomatic communication",
+     "goal": "I can communicate sensitively on difficult topics.",
+     "explanation": "Diplomatic language softens difficult messages. Use hedging (it might be worth reconsidering), distancing (I was wondering whether...), the past tense for politeness (I was hoping you could...) and indirect disagreement (I see your point, though I'd tend to disagree). Candor is valuable, but discretion and tact protect relationships.",
+     "vocabulary": [
+      {
+       "word": "tactful",
+       "meaning": "careful not to offend",
+       "example": "A tactful reply.",
+       "id": "bijaksana"
+      },
+      {
+       "word": "circumspect",
+       "meaning": "careful and cautious",
+       "example": "He was circumspect in his remarks.",
+       "id": "hati-hati"
+      },
+      {
+       "word": "delicate",
+       "meaning": "needing care",
+       "example": "A delicate matter.",
+       "id": "sensitif"
+      },
+      {
+       "word": "gracious",
+       "meaning": "polite and generous",
+       "example": "A gracious refusal.",
+       "id": "santun"
+      },
+      {
+       "word": "candor",
+       "meaning": "honesty",
+       "example": "I appreciate your candor.",
+       "id": "keterusterangan"
+      },
+      {
+       "word": "discretion",
+       "meaning": "careful judgment about what to say",
+       "example": "Please use discretion.",
+       "id": "kebijaksanaan"
+      }
+     ],
+     "grammar": {
+      "point": "softening, distancing and indirectness",
+      "rule": "Softening: I was wondering if you could...; It might be worth...; I'm afraid that...; With respect,... Distancing with past tense/modals: I was hoping..., Would it be possible...? Indirect disagreement: I see your point, though I'd tend to take a different view. Avoid direct 'You are wrong'.",
+      "examples": [
+       "I was wondering whether we might revisit the timeline.",
+       "I see your point, though I'd tend to take a different view."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ wondering if you could review this.",
+        "options": [
+         "was",
+         "am being",
+         "have been to",
+         "would"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "It ___ be worth reconsidering the budget.",
+        "options": [
+         "does",
+         "is",
+         "might",
+         "has"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "I see your point, ___ I'd tend to disagree.",
+        "options": [
+         "because",
+         "so",
+         "or",
+         "though"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Director",
+        "t": "Thank you for your candor. I was wondering whether we might revisit the timeline, as it may be a little ambitious."
+       },
+       {
+        "s": "Minister",
+        "t": "I see your point, though I'd tend to take a different view. Perhaps we could discuss it with discretion, as it is a delicate matter."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the director suggest?",
+        "options": [
+         "Revisit the timeline",
+         "Cancel the project",
+         "Hire more staff",
+         "Raise the budget"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How does the minister describe the topic?",
+        "options": [
+         "A simple issue",
+         "A delicate matter",
+         "Urgent",
+         "Boring"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Deliver a sensitive message diplomatically (for example, a delay or a refusal).",
+      "model_answer": "I was wondering whether we might revisit the deadline. I'm afraid we may not be able to deliver on time. I appreciate your patience, and I'd like to propose a revised schedule, if that would be acceptable.",
+      "useful_phrases": [
+       "I was wondering whether...",
+       "I'm afraid that...",
+       "It might be worth...",
+       "I'd like to propose..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Literature and Language",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Reading literary prose",
+     "goal": "I can analyze literary texts.",
+     "explanation": "Literary prose uses stylistic devices: inversion places an element first for effect (Never had she felt so alone), and ellipsis omits words the reader can supply. A narrator shapes the reader's view, and recurring motifs and symbolism add layers of meaning. Imagery and tone create atmosphere, and ambiguity invites interpretation.",
+     "vocabulary": [
+      {
+       "word": "narrator",
+       "meaning": "voice that tells a story",
+       "example": "The narrator is unreliable.",
+       "id": "narator"
+      },
+      {
+       "word": "motif",
+       "meaning": "recurring element",
+       "example": "Water is a motif in the novel.",
+       "id": "motif"
+      },
+      {
+       "word": "symbolism",
+       "meaning": "use of symbols to suggest ideas",
+       "example": "Symbolism enriches the text.",
+       "id": "simbolisme"
+      },
+      {
+       "word": "ambiguity",
+       "meaning": "having more than one meaning",
+       "example": "The ending is full of ambiguity.",
+       "id": "ambiguitas"
+      },
+      {
+       "word": "imagery",
+       "meaning": "descriptive language",
+       "example": "Vivid imagery.",
+       "id": "citraan"
+      },
+      {
+       "word": "tone",
+       "meaning": "author's attitude",
+       "example": "The tone is ironic.",
+       "id": "nada"
+      }
+     ],
+     "grammar": {
+      "point": "stylistic inversion and ellipsis",
+      "rule": "Stylistic inversion: Never had she felt so alone; Rarely does one see...; Only then did he realize... Ellipsis: She wanted to leave; he, to stay. Fronting for emphasis: Gone were the days of ... Used for effect, not in everyday speech.",
+      "examples": [
+       "Never had she felt so alone.",
+       "Gone were the days of easy certainty."
+      ],
+      "exercises": [
+       {
+        "q": "Never ___ she felt so alone.",
+        "options": [
+         "has",
+         "did",
+         "had",
+         "was"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Only then ___ he realize his mistake.",
+        "options": [
+         "had",
+         "was",
+         "does",
+         "did"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "___ were the days of certainty.",
+        "options": [
+         "Going",
+         "Gone",
+         "Went",
+         "Go"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Teacher",
+        "t": "In this passage, the narrator says: 'Never had she felt so alone.' The inversion places emphasis on the loneliness."
+       },
+       {
+        "s": "Teacher",
+        "t": "Notice the imagery of the empty house, and how the recurring motif of silence adds ambiguity. Is it peaceful, or oppressive? The tone invites us to decide."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the inversion emphasize?",
+        "options": [
+         "The loneliness",
+         "The house",
+         "The narrator",
+         "The silence"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is ambiguous?",
+        "options": [
+         "Whether the silence is peaceful or oppressive",
+         "The ending",
+         "The title",
+         "The narrator's name"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Comment on a passage of prose you know. Discuss the narrator, a motif and the tone.",
+      "model_answer": "The narrator speaks in a restrained tone. The recurring motif of water suggests change, and the imagery is vivid. The ending is deliberately ambiguous, which invites different readings.",
+      "useful_phrases": [
+       "The narrator...",
+       "The recurring motif of...",
+       "The tone is...",
+       "This invites..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Poetry and rhythm",
+     "goal": "I can discuss poetic devices.",
+     "explanation": "Poetry compresses meaning through figurative language: metaphor (life is a journey), personification (the wind whispered), alliteration (soft summer sun) and irony. Rhythm and stanza structure shape how a poem sounds and feels. When discussing poetry, describe an effect rather than just naming a device: the alliteration creates a soothing rhythm.",
+     "vocabulary": [
+      {
+       "word": "metaphor",
+       "meaning": "describing one thing as another",
+       "example": "Time is a thief is a metaphor.",
+       "id": "metafora"
+      },
+      {
+       "word": "alliteration",
+       "meaning": "repetition of initial sounds",
+       "example": "Alliteration adds rhythm.",
+       "id": "aliterasi"
+      },
+      {
+       "word": "stanza",
+       "meaning": "group of lines in a poem",
+       "example": "The first stanza is short.",
+       "id": "bait"
+      },
+      {
+       "word": "rhythm",
+       "meaning": "pattern of sounds",
+       "example": "The poem has a steady rhythm.",
+       "id": "irama"
+      },
+      {
+       "word": "irony",
+       "meaning": "contrast between expectation and reality",
+       "example": "The irony is bitter.",
+       "id": "ironi"
+      },
+      {
+       "word": "personification",
+       "meaning": "giving human traits to things",
+       "example": "The sea sighed: personification.",
+       "id": "personifikasi"
+      }
+     ],
+     "grammar": {
+      "point": "figurative language",
+      "rule": "Figurative language: metaphor (is), simile (like/as), personification (the wind whispered), hyperbole, irony. Analysing effect: The metaphor suggests...; The alliteration creates...; This evokes a sense of... Use present tense for analysis.",
+      "examples": [
+       "The metaphor suggests that time is a thief.",
+       "The alliteration creates a soothing rhythm."
+      ],
+      "exercises": [
+       {
+        "q": "The metaphor ___ that time is a thief.",
+        "options": [
+         "suggests",
+         "suggested to",
+         "is suggesting from",
+         "suggesting"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The wind whispered is an example of ___.",
+        "options": [
+         "personification",
+         "alliteration",
+         "a stanza",
+         "irony"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The alliteration ___ a soothing rhythm.",
+        "options": [
+         "create",
+         "is creating of",
+         "created in",
+         "creates"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Tutor",
+        "t": "Look at the first stanza. 'The wind whispered through the weary willows.' There is personification and alliteration."
+       },
+       {
+        "s": "Tutor",
+        "t": "The alliteration of the w sound creates a soft, soothing rhythm, and the personification evokes a sense of secrecy. The irony is that the quiet scene hides tension."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Which devices are in the line?",
+        "options": [
+         "A simile and a rhyme",
+         "Hyperbole",
+         "Personification and alliteration",
+         "A pun"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What does the alliteration create?",
+        "options": [
+         "Anger",
+         "A soothing rhythm",
+         "Speed",
+         "Silence"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Analyse a few lines of a poem (any poem you know, described in your own words). Name a device and its effect.",
+      "model_answer": "The poem uses personification, as the wind whispers, which evokes a sense of secrecy. The alliteration creates a gentle rhythm, and the final stanza ends with irony.",
+      "useful_phrases": [
+       "The metaphor suggests...",
+       "The alliteration creates...",
+       "This evokes...",
+       "The stanza..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Language change",
+     "goal": "I can discuss how language evolves.",
+     "explanation": "Language is always changing. Etymology traces a word's origin, and new words appear through word formation: compounding, blending (brunch), affixation and borrowing from other languages. Slang and neologisms reflect culture, while standardization tries to fix a variety as the norm. Dialects differ in vocabulary, grammar and accent.",
+     "vocabulary": [
+      {
+       "word": "dialect",
+       "meaning": "regional form of a language",
+       "example": "He speaks a northern dialect.",
+       "id": "dialek"
+      },
+      {
+       "word": "slang",
+       "meaning": "very informal words",
+       "example": "Slang changes quickly.",
+       "id": "bahasa gaul"
+      },
+      {
+       "word": "neologism",
+       "meaning": "newly invented word",
+       "example": "Selfie began as a neologism.",
+       "id": "neologisme"
+      },
+      {
+       "word": "borrowing",
+       "meaning": "word taken from another language",
+       "example": "Pizza is a borrowing from Italian.",
+       "id": "kata serapan"
+      },
+      {
+       "word": "standardization",
+       "meaning": "making uniform",
+       "example": "Standardization began with printing.",
+       "id": "standardisasi"
+      },
+      {
+       "word": "etymology",
+       "meaning": "origin of a word",
+       "example": "Etymology reveals history.",
+       "id": "etimologi"
+      }
+     ],
+     "grammar": {
+      "point": "etymology and word formation",
+      "rule": "Word formation: compounding (blackboard), blending (brunch = breakfast + lunch), affixation (un-, -ness), conversion (to google), clipping (gym), acronyms (laser). Describing change: has evolved/shifted, originally meant..., has come to mean...",
+      "examples": [
+       "The word 'brunch' is a blend of 'breakfast' and 'lunch'.",
+       "The word 'nice' originally meant 'foolish' but has come to mean 'pleasant'."
+      ],
+      "exercises": [
+       {
+        "q": "'Brunch' is a ___ of breakfast and lunch.",
+        "options": [
+         "clip",
+         "blend",
+         "prefix",
+         "borrowing"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The word has ___ to mean something quite different.",
+        "options": [
+         "came",
+         "coming",
+         "gone",
+         "come"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "'Pizza' is a ___ from Italian.",
+        "options": [
+         "borrowing",
+         "blend",
+         "dialect",
+         "clipping"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lecturer",
+        "t": "Let's consider how words are formed. 'Brunch' is a blend, 'gym' is a clipping, and 'pizza' is a borrowing from Italian."
+       },
+       {
+        "s": "Lecturer",
+        "t": "Meaning shifts too. 'Nice' originally meant 'foolish' but has come to mean 'pleasant'. Etymology reveals these hidden histories, and slang and neologisms show how culture shapes language."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What did 'nice' originally mean?",
+        "options": [
+         "Kind",
+         "Late",
+         "Foolish",
+         "Quick"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What kind of word is 'gym'?",
+        "options": [
+         "A clipping",
+         "A blend",
+         "A borrowing",
+         "A compound"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe how a word or expression has changed in meaning or formation.",
+      "model_answer": "The word 'selfie' began as a neologism and has now entered standard dictionaries. It is formed by adding a suffix to 'self'. Language changes as culture changes, and slang often becomes standard over time.",
+      "useful_phrases": [
+       "originally meant...",
+       "has come to mean...",
+       "is formed by...",
+       "is a blend/borrowing of..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Translation and meaning",
+     "goal": "I can discuss translation and meaning.",
+     "explanation": "Translation is more than replacing words. Literal translation often loses nuance, so translators seek equivalents that preserve meaning, tone and effect. Some words are untranslatable in one word, such as the Indonesian 'gotong royong', and must be paraphrased. Good translation balances fidelity to the source with natural expression in the target language.",
+     "vocabulary": [
+      {
+       "word": "literal",
+       "meaning": "word for word",
+       "example": "A literal translation sounds odd.",
+       "id": "harfiah"
+      },
+      {
+       "word": "equivalent",
+       "meaning": "word or phrase with the same meaning",
+       "example": "Find an equivalent in English.",
+       "id": "padanan"
+      },
+      {
+       "word": "untranslatable",
+       "meaning": "impossible to translate exactly",
+       "example": "Some words are untranslatable.",
+       "id": "tak dapat diterjemahkan"
+      },
+      {
+       "word": "fidelity",
+       "meaning": "closeness to the original",
+       "example": "Fidelity to the source text.",
+       "id": "kesetiaan"
+      },
+      {
+       "word": "localize",
+       "meaning": "to adapt for a place",
+       "example": "We localize the product.",
+       "id": "melokalkan"
+      },
+      {
+       "word": "paraphrase",
+       "meaning": "to say in other words",
+       "example": "I will paraphrase the idea.",
+       "id": "memparafrasekan"
+      }
+     ],
+     "grammar": {
+      "point": "equivalence and paraphrase",
+      "rule": "Equivalence and paraphrase: X can be rendered as...; The closest equivalent is...; There is no exact equivalent, but it means roughly...; Literally, it means..., but in context it conveys... Reformulation: in other words, that is to say, put differently.",
+      "examples": [
+       "Literally, it means 'cooperation', but in context it conveys a sense of community.",
+       "There is no exact equivalent in English, but it means roughly 'mutual help'."
+      ],
+      "exercises": [
+       {
+        "q": "Literally, it ___ 'mutual help'.",
+        "options": [
+         "mean",
+         "means",
+         "meant to",
+         "meaning"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "There is no exact ___ in English.",
+        "options": [
+         "equal",
+         "equate",
+         "equivalent",
+         "equation"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "That is to say, ___ other words, it is untranslatable.",
+        "options": [
+         "by",
+         "with",
+         "at",
+         "in"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Translator",
+        "t": "There is a word in my language that has no exact equivalent in English. Literally, it means 'mutual help'."
+       },
+       {
+        "s": "Translator",
+        "t": "But in context it conveys a whole community spirit. In other words, a literal translation loses nuance, so I paraphrase, balancing fidelity to the source with natural English."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What problem does the translator describe?",
+        "options": [
+         "No exact equivalent exists",
+         "The word is too long",
+         "The word is rude",
+         "The word is old"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does she do instead?",
+        "options": [
+         "Paraphrase",
+         "Skip the word",
+         "Invent a word",
+         "Translate literally"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain a word from your language that is hard to translate into English.",
+      "model_answer": "There is no exact equivalent in English for 'gotong royong'. Literally, it means mutual cooperation, but in context it conveys community spirit and shared effort. In other words, I would paraphrase it rather than translate it literally.",
+      "useful_phrases": [
+       "There is no exact equivalent...",
+       "Literally, it means...",
+       "In context it conveys...",
+       "In other words..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Media Analysis",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Bias and framing",
+     "goal": "I can analyze bias and framing in media.",
+     "explanation": "News reports are never fully neutral. Framing chooses which aspects of a story to highlight, slant favors one side, and omission leaves out facts. Loaded language carries emotion: a 'regime' versus a 'government'. Critical readers evaluate stance with expressions like The article appears to favor... and ask whose agenda a story serves.",
+     "vocabulary": [
+      {
+       "word": "framing",
+       "meaning": "way a story is presented",
+       "example": "Framing shapes opinion.",
+       "id": "pembingkaian"
+      },
+      {
+       "word": "slant",
+       "meaning": "bias in a direction",
+       "example": "The report has a political slant.",
+       "id": "kemiringan"
+      },
+      {
+       "word": "omission",
+       "meaning": "leaving something out",
+       "example": "The omission was misleading.",
+       "id": "penghilangan"
+      },
+      {
+       "word": "loaded language",
+       "meaning": "words with strong emotion",
+       "example": "Loaded language influences readers.",
+       "id": "bahasa bermuatan"
+      },
+      {
+       "word": "agenda",
+       "meaning": "hidden aim",
+       "example": "Everyone has an agenda.",
+       "id": "agenda"
+      },
+      {
+       "word": "selective",
+       "meaning": "choosing only some facts",
+       "example": "Selective reporting.",
+       "id": "selektif"
+      }
+     ],
+     "grammar": {
+      "point": "evaluative language and stance",
+      "rule": "Evaluative language and stance: The article appears to favor...; The report is skewed towards...; It conveniently omits...; The use of 'X' rather than 'Y' suggests... Hedging: arguably, seemingly, to some extent. Avoid absolute claims without evidence.",
+      "examples": [
+       "The article appears to favor the government's view.",
+       "The use of 'regime' rather than 'government' suggests disapproval."
+      ],
+      "exercises": [
+       {
+        "q": "The article ___ to favor the government.",
+        "options": [
+         "looks",
+         "sees",
+         "thinks",
+         "appears"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "The report conveniently ___ the key statistics.",
+        "options": [
+         "omit",
+         "omits",
+         "omitting",
+         "omitted to"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The use of the word 'regime' ___ disapproval.",
+        "options": [
+         "suggests",
+         "suggest",
+         "suggesting",
+         "to suggest"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Analyst",
+        "t": "Compare the two headlines. One says 'Government cuts spending'; the other says 'Regime slashes budgets'. The framing differs."
+       },
+       {
+        "s": "Analyst",
+        "t": "The second article appears to favor the opposition, and it conveniently omits the economic context. The loaded language suggests an agenda, though to some extent all reporting is selective."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Which word is loaded?",
+        "options": [
+         "Government",
+         "Cuts",
+         "Regime",
+         "Spending"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What does the second article omit?",
+        "options": [
+         "The economic context",
+         "The date",
+         "The author",
+         "The photo"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Evaluate the bias or framing in a news story you know.",
+      "model_answer": "The article appears to favor one side. The use of emotive words like 'slashes' suggests disapproval, and it conveniently omits the economic context. To some extent all reporting is selective, but this one seems to have an agenda.",
+      "useful_phrases": [
+       "The article appears to favor...",
+       "conveniently omits...",
+       "The use of ... suggests...",
+       "To some extent..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Advertising and persuasion",
+     "goal": "I can analyze persuasive techniques.",
+     "explanation": "Advertising uses persuasive language to appeal to a target audience. Slogans are short and memorable, endorsements borrow credibility from famous people, and emotive language makes claims feel personal. Claims often use hedges: helps reduce, up to 50% off, may improve. Branding links a product to identity and values.",
+     "vocabulary": [
+      {
+       "word": "slogan",
+       "meaning": "short memorable phrase",
+       "example": "The slogan is catchy.",
+       "id": "slogan"
+      },
+      {
+       "word": "target audience",
+       "meaning": "group aimed at",
+       "example": "The target audience is young adults.",
+       "id": "target audiens"
+      },
+      {
+       "word": "endorsement",
+       "meaning": "public support by a famous person",
+       "example": "The endorsement boosted sales.",
+       "id": "dukungan"
+      },
+      {
+       "word": "emotive",
+       "meaning": "causing strong feelings",
+       "example": "Emotive language.",
+       "id": "emosional"
+      },
+      {
+       "word": "claim",
+       "meaning": "statement that something is true",
+       "example": "The claim is unproven.",
+       "id": "klaim"
+      },
+      {
+       "word": "branding",
+       "meaning": "creating an identity for a product",
+       "example": "Branding builds loyalty.",
+       "id": "branding"
+      }
+     ],
+     "grammar": {
+      "point": "persuasive language structures",
+      "rule": "Persuasive structures: imperatives (Discover...), superlatives (the best), comparatives without a comparison (Cleaner than ever), rhetorical questions, direct address (you). Hedged claims: helps to, up to, as much as, may. Critical response: The claim relies on..., It is unclear whether...",
+      "examples": [
+       "The claim 'cleaner than ever' provides no comparison.",
+       "'Helps reduce wrinkles' is a hedged claim."
+      ],
+      "exercises": [
+       {
+        "q": "'Cleaner than ever' gives no real ___.",
+        "options": [
+         "competition",
+         "company",
+         "comparison",
+         "comment"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "'Up to 50% off' is a ___ claim.",
+        "options": [
+         "absolute",
+         "hedged",
+         "false",
+         "direct"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The advert targets a young ___.",
+        "options": [
+         "audience",
+         "audition",
+         "author",
+         "adviser"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Marketer",
+        "t": "Our slogan has to be short and memorable. And the target audience is people between 20 and 30."
+       },
+       {
+        "s": "Marketer",
+        "t": "We'll use an endorsement from a famous athlete and emotive language. Careful with claims: 'helps reduce' is safer than 'eliminates', and 'up to 50% off' is a hedged claim."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Who is the target audience?",
+        "options": [
+         "Children",
+         "Retirees",
+         "Teachers",
+         "People aged 20 to 30"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Why 'helps reduce'?",
+        "options": [
+         "It is a safer claim",
+         "It is cheaper",
+         "It is shorter",
+         "It is more emotional"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Analyse an advertisement: the slogan, audience and techniques.",
+      "model_answer": "The slogan is short and memorable. The advert targets young adults and uses an endorsement from a well-known athlete. Its claims are hedged, such as 'helps reduce', and emotive language makes the product feel personal.",
+      "useful_phrases": [
+       "The slogan is...",
+       "The target audience is...",
+       "It relies on...",
+       "The claim is hedged."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Documentary and film",
+     "goal": "I can analyze film and documentary.",
+     "explanation": "Analysing documentaries and films needs evaluative language. Narrative structure organizes events, cinematography uses camera angles and light, montage joins shots to create meaning, and pacing controls tension. A documentary may claim objectivity, but choices of perspective always shape what we see.",
+     "vocabulary": [
+      {
+       "word": "narrative",
+       "meaning": "story structure",
+       "example": "The narrative is non-linear.",
+       "id": "narasi"
+      },
+      {
+       "word": "cinematography",
+       "meaning": "art of filming",
+       "example": "The cinematography is stunning.",
+       "id": "sinematografi"
+      },
+      {
+       "word": "montage",
+       "meaning": "combination of shots",
+       "example": "A montage shows time passing.",
+       "id": "montase"
+      },
+      {
+       "word": "pacing",
+       "meaning": "speed of a story",
+       "example": "The pacing is slow.",
+       "id": "tempo"
+      },
+      {
+       "word": "perspective",
+       "meaning": "point of view",
+       "example": "A fresh perspective.",
+       "id": "sudut pandang"
+      },
+      {
+       "word": "objectivity",
+       "meaning": "fairness without bias",
+       "example": "Objectivity is hard in film.",
+       "id": "objektivitas"
+      }
+     ],
+     "grammar": {
+      "point": "analytical and evaluative discourse",
+      "rule": "Evaluative discourse: The film succeeds in...; It is at its strongest when...; What sets it apart is...; Despite its slow pacing,... Participle phrases: Shot in black and white, the film... Concession: Admittedly..., it nonetheless...",
+      "examples": [
+       "Shot in black and white, the film creates a haunting mood.",
+       "Despite its slow pacing, the documentary succeeds in conveying emotion."
+      ],
+      "exercises": [
+       {
+        "q": "___ in black and white, the film feels timeless.",
+        "options": [
+         "Shooting",
+         "Shot",
+         "Shoot",
+         "Being shot"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Despite its slow ___, the film is powerful.",
+        "options": [
+         "pace of",
+         "paced",
+         "pacing",
+         "pacer"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What ___ it apart is its honesty.",
+        "options": [
+         "sets",
+         "set",
+         "setting",
+         "has set"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Critic",
+        "t": "The documentary succeeds in conveying emotion. Shot in black and white, it creates a haunting mood."
+       },
+       {
+        "s": "Critic",
+        "t": "Admittedly, the pacing is slow, but a montage of archive footage is at its strongest when it lets silence speak. Its claim to objectivity is questionable, though; perspective is always chosen."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the critic praise?",
+        "options": [
+         "Its length",
+         "Its price",
+         "Its actors",
+         "Its emotional effect"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What does the critic question?",
+        "options": [
+         "Its objectivity",
+         "Its sound",
+         "Its title",
+         "Its ending"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Review a film or documentary. Evaluate cinematography, pacing and perspective.",
+      "model_answer": "The film succeeds in creating a haunting mood. Shot in muted colors, its cinematography is striking. Despite its slow pacing, it holds attention, though its perspective is clearly selective.",
+      "useful_phrases": [
+       "The film succeeds in...",
+       "Despite its...",
+       "What sets it apart is...",
+       "Admittedly..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Information in the digital age",
+     "goal": "I can discuss misinformation and trust.",
+     "explanation": "In the digital age, information spreads faster than verification. Misinformation is false information shared without intent to deceive, and disinformation is deliberately false. Deepfakes can fabricate video. Media literacy means checking credibility and fact-checking sources, and speculating cautiously: This may be a deepfake; it appears to have been edited.",
+     "vocabulary": [
+      {
+       "word": "misinformation",
+       "meaning": "false information shared unknowingly",
+       "example": "Misinformation spread online.",
+       "id": "misinformasi"
+      },
+      {
+       "word": "disinformation",
+       "meaning": "deliberately false information",
+       "example": "Disinformation campaigns.",
+       "id": "disinformasi"
+      },
+      {
+       "word": "fact-check",
+       "meaning": "to verify facts",
+       "example": "Always fact-check claims.",
+       "id": "periksa fakta"
+      },
+      {
+       "word": "credibility",
+       "meaning": "trustworthiness",
+       "example": "The source lacks credibility.",
+       "id": "kredibilitas"
+      },
+      {
+       "word": "deepfake",
+       "meaning": "fake video made with AI",
+       "example": "The deepfake fooled many.",
+       "id": "deepfake"
+      },
+      {
+       "word": "literacy",
+       "meaning": "ability to understand and evaluate",
+       "example": "Media literacy is vital.",
+       "id": "literasi"
+      }
+     ],
+     "grammar": {
+      "point": "speculation and caution in formal discourse",
+      "rule": "Speculation and caution in formal discourse: It may well be that...; This could be...; It appears to have been...; There is little evidence to suggest...; It would be unwise to assume... Passive hedges: is thought to have been, is believed to be.",
+      "examples": [
+       "The video appears to have been edited.",
+       "It would be unwise to assume that the claim is true."
+      ],
+      "exercises": [
+       {
+        "q": "The video appears ___ been edited.",
+        "options": [
+         "to have",
+         "have",
+         "to be",
+         "having"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "It would be ___ to assume it is true.",
+        "options": [
+         "wisely",
+         "wisdom",
+         "unwise",
+         "unwisely"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "There is little evidence ___ suggest it is real.",
+        "options": [
+         "for",
+         "to",
+         "of",
+         "with"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Teacher",
+        "t": "A video is spreading online. It appears to have been edited, and there is little evidence to suggest it is real."
+       },
+       {
+        "s": "Teacher",
+        "t": "It would be unwise to share it before fact-checking. Check the credibility of the source: misinformation spreads when we don't, and disinformation is designed to deceive, so media literacy matters."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the teacher advise?",
+        "options": [
+         "Fact-check before sharing",
+         "Share it quickly",
+         "Delete the video",
+         "Ignore it"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is disinformation?",
+        "options": [
+         "Accidental error",
+         "A news story",
+         "An ad",
+         "Deliberately false information"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Advise someone how to evaluate a suspicious online story.",
+      "model_answer": "This story appears to have been exaggerated, and there is little evidence to support it. It would be unwise to share it. I would fact-check the claim, check the credibility of the source, and look for other reports.",
+      "useful_phrases": [
+       "It appears to have been...",
+       "There is little evidence...",
+       "It would be unwise to...",
+       "I would fact-check..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
