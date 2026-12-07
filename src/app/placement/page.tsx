@@ -15,6 +15,8 @@ interface Question {
   prompt?: string;
   passage?: string;
   script?: string;
+  dialogue?: { s: string; t: string }[];
+  audio?: string;
   options?: string[];
   plays?: number;
   min_seconds?: number;
@@ -229,30 +231,103 @@ export default function PlacementPage() {
   );
 }
 
+// Preferred natural-sounding English voices, best first (macOS, iOS, Chrome, Edge, Android).
+const VOICE_HINTS = [
+  /natural|neural|premium|enhanced/i,
+  /samantha|daniel|karen|moira|serena|oliver|google (us|uk) english|aria|jenny|guy|libby|ryan/i,
+];
+
+function pickVoices(): SpeechSynthesisVoice[] {
+  const all = window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith("en"));
+  const score = (v: SpeechSynthesisVoice) => VOICE_HINTS.reduce((n, re, i) => n + (re.test(v.name) ? 10 - i * 3 : 0), 0) + (v.localService ? 0 : 1);
+  return [...all].sort((x, y) => score(y) - score(x));
+}
+
 function ListeningPlayer({ question, used, onPlay }: { question: Question; used: number; onPlay: () => void }) {
   const { t } = useT();
   const max = question.plays ?? 2;
   const left = Math.max(0, max - used);
+  const [playing, setPlaying] = useState(false);
+  const [voicesReady, setVoicesReady] = useState(false);
+  const cancelled = useRef(false);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
   const supported = typeof window !== "undefined" && "speechSynthesis" in window;
 
+  useEffect(() => {
+    if (!supported) return;
+    const load = () => setVoicesReady(window.speechSynthesis.getVoices().length > 0);
+    load();
+    window.speechSynthesis.addEventListener("voiceschanged", load);
+    return () => {
+      cancelled.current = true;
+      window.speechSynthesis.removeEventListener("voiceschanged", load);
+      window.speechSynthesis.cancel();
+      audioRef.current?.pause();
+    };
+  }, [supported]);
+
   function play() {
-    if (!supported || left <= 0 || !question.script) return;
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(question.script);
-    u.lang = "en-US";
-    u.rate = question.band === "A1" || question.band === "A2" ? 0.85 : 0.95;
-    window.speechSynthesis.speak(u);
+    if (left <= 0 || playing) return;
     onPlay();
+    setPlaying(true);
+    cancelled.current = false;
+
+    // A recorded audio file always wins when one exists for this question.
+    if (question.audio) {
+      const el = new Audio(question.audio);
+      audioRef.current = el;
+      el.onended = () => setPlaying(false);
+      el.onerror = () => setPlaying(false);
+      void el.play().catch(() => setPlaying(false));
+      return;
+    }
+    if (!supported) return setPlaying(false);
+
+    const lines = question.dialogue ?? [{ s: "Speaker", t: question.script ?? "" }];
+    const speakers = [...new Set(lines.map((l) => l.s))];
+    const voices = pickVoices();
+    const slow = question.band === "A1" || question.band === "A2";
+    window.speechSynthesis.cancel();
+
+    let i = 0;
+    const next = () => {
+      if (cancelled.current || i >= lines.length) return setPlaying(false);
+      const line = lines[i++];
+      const idx = speakers.indexOf(line.s);
+      const u = new SpeechSynthesisUtterance(line.t);
+      u.lang = "en-US";
+      // Different voice and pitch for each speaker so a conversation sounds like one.
+      const v = voices[idx % Math.max(voices.length, 1)];
+      if (v) u.voice = v;
+      u.pitch = speakers.length > 1 ? (idx === 0 ? 1.1 : 0.85) : 1;
+      u.rate = slow ? 0.85 : 0.97;
+      u.onend = () => setTimeout(next, 450);
+      u.onerror = () => setPlaying(false);
+      window.speechSynthesis.speak(u);
+    };
+    next();
   }
+
+  const speakerCount = question.dialogue ? new Set(question.dialogue.map((l) => l.s)).size : 1;
 
   return (
     <div className="audio-box">
-      {supported ? (
+      {supported || question.audio ? (
         <>
-          <button className="btn secondary" onClick={play} disabled={left <= 0}>
-            {t("placement.play")}
-          </button>{" "}
-          <span className="muted">{t("placement.playsLeft", { n: left })}</span>
+          <div className="audio-row">
+            <button className="btn secondary" onClick={play} disabled={left <= 0 || playing || (!question.audio && !voicesReady)}>
+              {playing ? t("placement.playing") : t("placement.play")}
+            </button>
+            <div className={`wave ${playing ? "on" : ""}`} aria-hidden="true">
+              {Array.from({ length: 14 }, (_, i) => (
+                <span key={i} style={{ animationDelay: `${(i % 7) * 0.09}s` }} />
+              ))}
+            </div>
+            <span className="muted">{t("placement.playsLeft", { n: left })}</span>
+          </div>
+          <p className="hint" style={{ margin: "8px 0 0" }}>
+            {speakerCount > 1 ? t("placement.listenConversation") : t("placement.listenOnce")}
+          </p>
         </>
       ) : (
         <>

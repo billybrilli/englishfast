@@ -33,7 +33,7 @@ function LoginInner() {
     try {
       if (mode === "signup") {
         const r = await post("/api/auth/signup", { name, email, password });
-        if (!r.ok) return setError(r.json?.error === "short_password" ? t("login.error.short") : t("login.error.generic"));
+        if (!r.ok) return setError(r.json?.error === "short_password" ? t("login.error.short") : t("login.error.generic") + (r.json?.message ? ` (${r.json.message})` : ""));
         router.push(next);
         router.refresh();
         return;

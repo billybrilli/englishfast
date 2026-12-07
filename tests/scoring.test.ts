@@ -64,6 +64,33 @@ test("answering only A1 and A2 correctly gives a low level", () => {
   assert.ok(r.overall < 40);
 });
 
+test("random guessing cannot reach a high level", () => {
+  // Always picking option 0 (about a quarter right) must not produce a high level.
+  const a: Record<string, number> = {};
+  for (const q of questions) if (q.type === "mcq") a[q.id] = 0;
+  const r = scorePlacement(questions, a, {});
+  assert.ok(r.level <= 5, `level was ${r.level}`);
+});
+
+test("answer positions are balanced in every set", () => {
+  for (const n of [1, 2, 3]) {
+    const d = JSON.parse(readFileSync(new URL(`../placement/set-${n}.json`, import.meta.url), "utf8"));
+    const c = [0, 0, 0, 0];
+    for (const q of d.questions) if (q.type === "mcq") c[q.answer]++;
+    assert.ok(Math.max(...c) - Math.min(...c) <= 2, `set ${n}: ${c}`);
+  }
+});
+
+test("a perfect A1 to B1 run is capped below C1 even if later answers are lucky guesses", () => {
+  const a: Record<string, number> = {};
+  for (const q of questions) {
+    if (q.type !== "mcq") continue;
+    a[q.id] = ["A1", "A2", "B1"].includes(q.band) ? q.answer : (q.answer + 1) % 4;
+  }
+  const r = scorePlacement(questions, a, {});
+  assert.ok(r.level <= 7, `level was ${r.level}`);
+});
+
 test("wrong answers and dont know score zero", () => {
   const a: Record<string, number | null> = {};
   for (const q of questions) if (q.type === "mcq") a[q.id] = (q.answer + 1) % 4;

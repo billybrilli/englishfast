@@ -44,3 +44,6 @@ Material first, build next. The curriculum map and the placement bank are comple
 4. `npm install`, then `npm test` (scoring logic), then `npm run dev` and open http://localhost:3000.
 
 Status: login (email + password), 30-question fixed placement test (3 rotating sets), result with per-skill scores + CEFR + numeric level, and a dashboard that lists the units of the learner's level. Listening currently uses browser text-to-speech until recorded audio exists.
+
+### Better listening audio
+By default listening uses the browser's text-to-speech with two different voices per conversation. For natural neural voices, run once with your Azure key: `AZURE_SPEECH_KEY=... AZURE_SPEECH_REGION=... node scripts/generate-listening-audio.mjs`. It writes mp3 files to `public/audio/placement/` and the player uses them automatically.

@@ -14,6 +14,9 @@ export const BAND_WEIGHT: Record<Band, number> = {
   C2: 3.5,
 };
 
+export const BANDS: Band[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
+export const BAND_TOP_LEVEL: Record<Band, number> = { A1: 2, A2: 4, B1: 7, B2: 10, C1: 13, C2: 16 };
+
 export const SKILL_WEIGHT: Record<ScoredSkill, number> = {
   grammar: 0.3,
   vocab_reading: 0.25,
@@ -120,6 +123,8 @@ export function scorePlacement(
     speaking: { got: 0, max: 0, correct: 0, total: 0 },
   };
   let speakingAnswered = 0;
+  const bandStats = {} as Record<Band, { correct: number; total: number }>;
+  for (const b of BANDS) bandStats[b] = { correct: 0, total: 0 };
 
   for (const q of questions) {
     const s = scoredSkill(q.skill);
@@ -132,9 +137,19 @@ export function scorePlacement(
         speakingAnswered += 1;
         points[s].got += w * (Math.max(0, Math.min(100, v)) / 100);
       }
-    } else if (isCorrect(q, answers[q.id])) {
-      points[s].got += w;
-      points[s].correct += 1;
+    } else {
+      const given = answers[q.id];
+      const answered = given !== null && given !== undefined && given !== "";
+      if (isCorrect(q, given)) {
+        points[s].got += w;
+        points[s].correct += 1;
+        bandStats[q.band].correct += 1;
+      } else if (answered && q.type === "mcq") {
+        // Guess correction for 4 options: a wrong answer costs a third of the band weight.
+        // "I don't know" costs nothing, so honest answers are never worse than guessing.
+        points[s].got -= w / 3;
+      }
+      bandStats[q.band].total += 1;
     }
   }
 
@@ -143,7 +158,7 @@ export function scorePlacement(
   (Object.keys(points) as ScoredSkill[]).forEach((k) => {
     const p = points[k];
     const assessed = k !== "speaking" || speakingAssessed;
-    const score = assessed && p.max > 0 ? round1((p.got / p.max) * 100) : null;
+    const score = assessed && p.max > 0 ? round1(Math.max(0, (p.got / p.max) * 100)) : null;
     skills[k] = {
       score,
       level: score === null ? null : levelFromScore(score),
@@ -161,7 +176,15 @@ export function scorePlacement(
     weighted += SKILL_WEIGHT[k] * sc;
   });
   const overall = weightSum > 0 ? round1(weighted / weightSum) : 0;
-  const level = levelFromScore(overall);
+  // Evidence cap: a band only counts as reached when at least 60% of its listening/grammar/
+  // vocabulary/reading questions are right. The level can never be above the top of the highest band reached.
+  let reached: Band | null = null;
+  for (const b of BANDS) {
+    const st = bandStats[b];
+    if (st.total > 0 && st.correct / st.total >= 0.6) reached = b;
+  }
+  const cap = reached ? BAND_TOP_LEVEL[reached] : 1;
+  const level = Math.min(levelFromScore(overall), cap);
 
   let weakest: ScoredSkill | null = null;
   (Object.keys(skills) as ScoredSkill[]).forEach((k) => {

@@ -13,7 +13,9 @@ export async function POST(req: Request) {
 
   const supabase = await createClient();
   const { data, error } = await supabase.auth.signUp({ email, password, options: { data: { display_name: name } } });
+  if (error) console.error("[signup]", error.status, error.code, error.message);
   if (error) return NextResponse.json({ error: "signup_failed", message: error.message }, { status: 400 });
+  if (!error && (!data.user || !data.session)) console.error("[signup] no session returned: is Confirm email still on?");
   if (!data.user || !data.session) return NextResponse.json({ error: "no_session" }, { status: 400 });
 
   // "Confirm email" is off in Supabase, so sign-up already returns a session: sign the user straight in.

@@ -385,3 +385,30 @@ button:focus-visible,
     grid-template-columns: repeat(4, 1fr);
   }
 }
+
+.audio-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.wave {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 28px;
+}
+.wave span {
+  width: 3px;
+  height: 6px;
+  border-radius: 2px;
+  background: var(--line);
+}
+.wave.on span {
+  background: var(--brand);
+  animation: wave 0.9s ease-in-out infinite;
+}
+@keyframes wave {
+  0%, 100% { height: 6px; }
+  50% { height: 24px; }
+}

@@ -13,6 +13,8 @@ export interface BankQuestion extends ScorableQuestion {
   prompt?: string;
   passage?: string;
   script?: string;
+  dialogue?: { s: string; t: string }[];
+  audio?: string;
   options?: string[];
   answer?: number | string;
   plays?: number;

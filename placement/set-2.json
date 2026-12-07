@@ -1,32 +1,493 @@
-{"set":2,"notes":"Same structure as set 1: grammar 9, vocabulary 5, reading 3, listening 8, speaking 5. 5 per CEFR band. answer = index of correct option (0-3).","questions":[
-{"id":"S2-01","band":"A1","skill":"grammar","type":"mcq","q":"My brother ___ two children.","options":["have","has","haves","is have"],"answer":1},
-{"id":"S2-02","band":"A1","skill":"grammar","type":"mcq","q":"There ___ a book on the table.","options":["is","are","am","be"],"answer":0},
-{"id":"S2-03","band":"A1","skill":"vocabulary","type":"mcq","q":"Which word is a fruit?","options":["carrot","apple","bread","rice"],"answer":1},
-{"id":"S2-04","band":"A1","skill":"listening","type":"mcq","script":"My name is Ken. I get up at seven and I go to school by bus.","q":"How does Ken go to school?","options":["By car","By bus","By bike","On foot"],"answer":1,"plays":2},
-{"id":"S2-05","band":"A1","skill":"listening","type":"mcq","script":"It's Tuesday today. The party is on Saturday.","q":"When is the party?","options":["Tuesday","Friday","Saturday","Sunday"],"answer":2,"plays":2},
-{"id":"S2-06","band":"A2","skill":"grammar","type":"mcq","q":"He is taller ___ his sister.","options":["that","than","as","then"],"answer":1},
-{"id":"S2-07","band":"A2","skill":"vocabulary","type":"mcq","q":"You use an ___ when it rains.","options":["umbrella","ticket","oven","mirror"],"answer":0},
-{"id":"S2-08","band":"A2","skill":"reading","type":"mcq","passage":"Lina is learning to swim. She goes to the pool every Wednesday after work. The lessons are expensive, but she loves them because the teacher is very kind.","q":"Why does Lina love the lessons?","options":["They are cheap","The teacher is kind","The pool is near","She swims fast"],"answer":1},
-{"id":"S2-09","band":"A2","skill":"listening","type":"mcq","script":"Could I have a table for two, please? We'd like something near the window.","q":"What does the customer want?","options":["A table for four","A table near the window","To pay the bill","A takeaway"],"answer":1,"plays":2},
-{"id":"S2-10","band":"A2","skill":"speaking","type":"open","prompt":"Tell me about your best friend. What is he or she like?","min_seconds":20},
-{"id":"S2-11","band":"B1","skill":"grammar","type":"mcq","q":"I ___ for two hours when she finally arrived.","options":["waited","have waited","had been waiting","was wait"],"answer":2},
-{"id":"S2-12","band":"B1","skill":"grammar","type":"mcq","q":"You ___ smoke in the hospital. It's against the rules.","options":["mustn't","don't have to","needn't","shouldn't to"],"answer":0},
-{"id":"S2-13","band":"B1","skill":"vocabulary","type":"mcq","q":"The meeting was ___ because the manager was ill.","options":["cancelled","collected","covered","called"],"answer":0},
-{"id":"S2-14","band":"B1","skill":"listening","type":"mcq","script":"The museum is closed on Mondays, but it's open until eight on Thursday evenings.","q":"When is the museum open late?","options":["Monday","Thursday","Saturday","Sunday"],"answer":1,"plays":2},
-{"id":"S2-15","band":"B1","skill":"speaking","type":"open","prompt":"Describe a place you would like to visit and explain why.","min_seconds":30},
-{"id":"S2-16","band":"B2","skill":"grammar","type":"mcq","q":"By next year, she ___ here for ten years.","options":["will work","will have worked","has worked","would work"],"answer":1},
-{"id":"S2-17","band":"B2","skill":"vocabulary","type":"mcq","q":"The new law will ___ all companies to report their emissions.","options":["oblige","obtain","occupy","oppose"],"answer":0},
-{"id":"S2-18","band":"B2","skill":"reading","type":"mcq","passage":"Critics of the policy say it benefits only large firms. Supporters counter that smaller businesses will gain as costs fall across the supply chain.","q":"What do supporters claim?","options":["Large firms will lose","Smaller businesses will benefit","Costs will rise","The policy will end"],"answer":1},
-{"id":"S2-19","band":"B2","skill":"listening","type":"mcq","script":"I would have called you earlier, but my phone died and I couldn't find a charger.","q":"Why didn't the speaker call earlier?","options":["They forgot the number","Their phone battery died","They were in a meeting","They were asleep"],"answer":1,"plays":2},
-{"id":"S2-20","band":"B2","skill":"speaking","type":"open","prompt":"Should university education be free for everyone? Explain your view.","min_seconds":40},
-{"id":"S2-21","band":"C1","skill":"grammar","type":"mcq","q":"Not only ___ late, but he also forgot the documents.","options":["he arrived","did he arrive","he did arrive","arrived he"],"answer":1},
-{"id":"S2-22","band":"C1","skill":"grammar","type":"mcq","q":"The proposal, ___ I strongly oppose, is due for a vote.","options":["that","which","what","whom"],"answer":1},
-{"id":"S2-23","band":"C1","skill":"reading","type":"mcq","passage":"Economists warn that rapid growth, however welcome, can mask structural weaknesses; short-term gains may conceal long-term fragility.","q":"What is the writer's warning?","options":["Growth is always harmful","Short-term gains may hide long-term weakness","Economists are wrong","Growth cannot be measured"],"answer":1},
-{"id":"S2-24","band":"C1","skill":"listening","type":"mcq","script":"I wouldn't go so far as to call the plan a failure, but it has clearly fallen short of expectations.","q":"What is the speaker's view?","options":["It was a success","It was a total failure","It was disappointing but not a complete failure","It has not started"],"answer":2,"plays":2},
-{"id":"S2-25","band":"C1","skill":"speaking","type":"open","prompt":"To what extent should technology companies be held responsible for the content users post? Discuss.","min_seconds":45},
-{"id":"S2-26","band":"C2","skill":"grammar","type":"mcq","q":"Were it not for her intervention, the deal ___ collapsed.","options":["would have","will have","had","would"],"answer":0},
-{"id":"S2-27","band":"C2","skill":"vocabulary","type":"mcq","q":"The politician's reply was so ___ that nobody could tell what he meant.","options":["equivocal","equal","equable","eager"],"answer":0},
-{"id":"S2-28","band":"C2","skill":"listening","type":"mcq","script":"He's not exactly the most punctual person; I've lost count of how many meetings he's missed.","q":"What does the speaker imply?","options":["He is always on time","He is often late or absent","He leads the meetings","He is new"],"answer":1,"plays":2},
-{"id":"S2-29","band":"C2","skill":"listening","type":"mcq","script":"Her reputation precedes her; few in the industry would dare to underestimate her.","q":"What is suggested about her?","options":["She is unknown","She is respected and formidable","She is untrained","She is retiring"],"answer":1,"plays":2},
-{"id":"S2-30","band":"C2","skill":"speaking","type":"open","prompt":"Is it possible to be truly objective? Present a nuanced view.","min_seconds":60}
-]}
+{
+ "set": 2,
+ "notes": "Same structure as set 1: grammar 9, vocabulary 5, reading 3, listening 8, speaking 5. 5 per CEFR band. answer = index of correct option (0-3).",
+ "questions": [
+  {
+   "id": "S2-01",
+   "band": "A1",
+   "skill": "grammar",
+   "type": "mcq",
+   "q": "My brother ___ two children.",
+   "options": [
+    "have",
+    "has",
+    "haves",
+    "is have"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "S2-02",
+   "band": "A1",
+   "skill": "grammar",
+   "type": "mcq",
+   "q": "There ___ a book on the table.",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "be"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "S2-03",
+   "band": "A1",
+   "skill": "vocabulary",
+   "type": "mcq",
+   "q": "Which word is a fruit?",
+   "options": [
+    "carrot",
+    "apple",
+    "bread",
+    "rice"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "S2-04",
+   "band": "A1",
+   "skill": "listening",
+   "type": "mcq",
+   "script": "My name is Ken. I get up at seven and I go to school by bus.",
+   "q": "How does Ken go to school?",
+   "options": [
+    "By car",
+    "By bus",
+    "By bike",
+    "On foot"
+   ],
+   "answer": 1,
+   "plays": 2
+  },
+  {
+   "id": "S2-05",
+   "band": "A1",
+   "skill": "listening",
+   "type": "mcq",
+   "script": "It's Tuesday today. The party is on Saturday.",
+   "q": "When is the party?",
+   "options": [
+    "Tuesday",
+    "Saturday",
+    "Friday",
+    "Sunday"
+   ],
+   "answer": 1,
+   "plays": 2
+  },
+  {
+   "id": "S2-06",
+   "band": "A2",
+   "skill": "grammar",
+   "type": "mcq",
+   "q": "He is taller ___ his sister.",
+   "options": [
+    "than",
+    "that",
+    "as",
+    "then"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "S2-07",
+   "band": "A2",
+   "skill": "vocabulary",
+   "type": "mcq",
+   "q": "You use an ___ when it rains.",
+   "options": [
+    "umbrella",
+    "ticket",
+    "oven",
+    "mirror"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "S2-08",
+   "band": "A2",
+   "skill": "reading",
+   "type": "mcq",
+   "passage": "Lina is learning to swim. She goes to the pool every Wednesday after work. The lessons are expensive, but she loves them because the teacher is very kind.",
+   "q": "Why does Lina love the lessons?",
+   "options": [
+    "They are cheap",
+    "The pool is near",
+    "The teacher is kind",
+    "She swims fast"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "S2-09",
+   "band": "A2",
+   "skill": "listening",
+   "type": "mcq",
+   "script": "Could I have a table for two, please? We'd like something near the window.",
+   "q": "What does the customer want?",
+   "options": [
+    "A table for four",
+    "To pay the bill",
+    "A table near the window",
+    "A takeaway"
+   ],
+   "answer": 2,
+   "plays": 2
+  },
+  {
+   "id": "S2-10",
+   "band": "A2",
+   "skill": "speaking",
+   "type": "open",
+   "prompt": "Tell me about your best friend. What is he or she like?",
+   "min_seconds": 20
+  },
+  {
+   "id": "S2-11",
+   "band": "B1",
+   "skill": "grammar",
+   "type": "mcq",
+   "q": "You ___ wear a seat belt. It's the law.",
+   "options": [
+    "might",
+    "would",
+    "must",
+    "can"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "S2-12",
+   "band": "B1",
+   "skill": "grammar",
+   "type": "mcq",
+   "q": "I'm not used to ___ up so early.",
+   "options": [
+    "get",
+    "got",
+    "be getting",
+    "getting"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "S2-13",
+   "band": "B1",
+   "skill": "vocabulary",
+   "type": "mcq",
+   "q": "Tickets are ___ online, so there is no need to queue.",
+   "options": [
+    "available",
+    "reachable",
+    "suitable",
+    "possible"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "S2-14",
+   "band": "B1",
+   "skill": "listening",
+   "type": "mcq",
+   "plays": 2,
+   "dialogue": [
+    {
+     "s": "Lia",
+     "t": "How was the hotel?"
+    },
+    {
+     "s": "Raf",
+     "t": "The room was lovely, but it was right next to a building site, so the noise started at seven."
+    },
+    {
+     "s": "Lia",
+     "t": "Would you stay there again?"
+    },
+    {
+     "s": "Raf",
+     "t": "Probably not, unless they gave us a quieter room."
+    }
+   ],
+   "script": "How was the hotel? The room was lovely, but it was right next to a building site, so the noise started at seven. Would you stay there again? Probably not, unless they gave us a quieter room.",
+   "q": "What was wrong with the hotel?",
+   "options": [
+    "The room was dirty.",
+    "The staff were rude.",
+    "It was noisy.",
+    "It was too expensive."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "S2-15",
+   "band": "B1",
+   "skill": "speaking",
+   "type": "open",
+   "prompt": "Describe a place you would like to visit and explain why.",
+   "min_seconds": 30
+  },
+  {
+   "id": "S2-16",
+   "band": "B2",
+   "skill": "grammar",
+   "type": "mcq",
+   "q": "By the time we arrived, the film ___.",
+   "options": [
+    "already started",
+    "has already started",
+    "had already started",
+    "was already starting"
+   ],
+   "answer": 2
+  },
+  {
+   "id": "S2-17",
+   "band": "B2",
+   "skill": "vocabulary",
+   "type": "mcq",
+   "q": "The two companies decided to ___ their resources to develop the product faster.",
+   "options": [
+    "pour",
+    "pile",
+    "poll",
+    "pool"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "S2-18",
+   "band": "B2",
+   "skill": "reading",
+   "type": "mcq",
+   "passage": "When the café introduced a 'pay what you like' lunch menu, the owner expected to lose money. Instead, average payments were slightly higher than the old fixed prices, though a few customers left nothing at all.",
+   "q": "What happened after the new menu was introduced?",
+   "options": [
+    "The café lost money as expected.",
+    "Everyone paid less than the old price.",
+    "The café earned more per meal on average.",
+    "Hardly anyone used the menu."
+   ],
+   "answer": 2
+  },
+  {
+   "id": "S2-19",
+   "band": "B2",
+   "skill": "listening",
+   "type": "mcq",
+   "plays": 2,
+   "dialogue": [
+    {
+     "s": "Jo",
+     "t": "Shall we take the 9:15 or wait for the 10:05?"
+    },
+    {
+     "s": "Max",
+     "t": "The 9:15's direct but it's always packed. The 10:05 stops twice, yet there are usually seats."
+    },
+    {
+     "s": "Jo",
+     "t": "I'd rather sit, to be honest. I've got work to finish."
+    },
+    {
+     "s": "Max",
+     "t": "Then the later one it is."
+    }
+   ],
+   "script": "Shall we take the 9:15 or wait for the 10:05? The 9:15's direct but it's always packed. The 10:05 stops twice, yet there are usually seats. I'd rather sit, to be honest. I've got work to finish. Then the later one it is.",
+   "q": "Why do they choose the 10:05 train?",
+   "options": [
+    "It is a direct train.",
+    "It is the quicker train.",
+    "The 9:15 has been cancelled.",
+    "They want a seat so they can work."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "S2-20",
+   "band": "B2",
+   "skill": "speaking",
+   "type": "open",
+   "prompt": "Should university education be free for everyone? Explain your view.",
+   "min_seconds": 40
+  },
+  {
+   "id": "S2-21",
+   "band": "C1",
+   "skill": "grammar",
+   "type": "mcq",
+   "q": "Hardly ___ the office when the alarm went off.",
+   "options": [
+    "she had left",
+    "she left",
+    "did she leave",
+    "had she left"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "S2-22",
+   "band": "C1",
+   "skill": "grammar",
+   "type": "mcq",
+   "q": "It's high time the government ___ something about housing costs.",
+   "options": [
+    "did",
+    "does",
+    "will do",
+    "has done"
+   ],
+   "answer": 0
+  },
+  {
+   "id": "S2-23",
+   "band": "C1",
+   "skill": "reading",
+   "type": "mcq",
+   "passage": "The novel's apparent simplicity is deceptive. Its short sentences and plain vocabulary create an impression of transparency, yet the narrator withholds so much that readers must assemble the story from fragments, and are never certain they have done so correctly.",
+   "q": "What does the writer suggest about the novel?",
+   "options": [
+    "Its plain style hides a demanding, uncertain reading.",
+    "It is too simple to be taken seriously.",
+    "Its narrator explains everything clearly.",
+    "Readers all agree on its meaning."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "S2-24",
+   "band": "C1",
+   "skill": "listening",
+   "type": "mcq",
+   "plays": 2,
+   "dialogue": [
+    {
+     "s": "Ian",
+     "t": "The client's asking for a discount."
+    },
+    {
+     "s": "Zoe",
+     "t": "After the delays? I suppose we can't pretend they've no case."
+    },
+    {
+     "s": "Ian",
+     "t": "So we agree?"
+    },
+    {
+     "s": "Zoe",
+     "t": "Not yet. I'll offer ten per cent, no more, and only if they sign this month."
+    }
+   ],
+   "script": "The client's asking for a discount. After the delays? I suppose we can't pretend they've no case. So we agree? Not yet. I'll offer ten per cent, no more, and only if they sign this month.",
+   "q": "What will Zoe do?",
+   "options": [
+    "Offer a limited discount with a condition.",
+    "Refuse any discount.",
+    "Give a discount without conditions.",
+    "Blame the client for the delays."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "S2-25",
+   "band": "C1",
+   "skill": "speaking",
+   "type": "open",
+   "prompt": "To what extent should technology companies be held responsible for the content users post? Discuss.",
+   "min_seconds": 45
+  },
+  {
+   "id": "S2-26",
+   "band": "C2",
+   "skill": "grammar",
+   "type": "mcq",
+   "q": "Seldom ___ such a thorough investigation.",
+   "options": [
+    "we have seen",
+    "did we saw",
+    "we saw",
+    "have we seen"
+   ],
+   "answer": 3
+  },
+  {
+   "id": "S2-27",
+   "band": "C2",
+   "skill": "vocabulary",
+   "type": "mcq",
+   "q": "His ___ remarks about her work left her furious.",
+   "options": [
+    "desperate",
+    "disparaging",
+    "disparate",
+    "dispirited"
+   ],
+   "answer": 1
+  },
+  {
+   "id": "S2-28",
+   "band": "C2",
+   "skill": "listening",
+   "type": "mcq",
+   "plays": 2,
+   "dialogue": [
+    {
+     "s": "Nina",
+     "t": "How did the negotiations go?"
+    },
+    {
+     "s": "Omar",
+     "t": "Let's just say both sides came away claiming victory."
+    },
+    {
+     "s": "Nina",
+     "t": "Which usually means?"
+    },
+    {
+     "s": "Omar",
+     "t": "That nobody got what they wanted, and nobody's willing to admit it."
+    }
+   ],
+   "script": "How did the negotiations go? Let's just say both sides came away claiming victory. Which usually means? That nobody got what they wanted, and nobody's willing to admit it.",
+   "q": "What does Omar imply?",
+   "options": [
+    "One side clearly won.",
+    "The talks were cancelled.",
+    "Both sides were delighted.",
+    "Neither side was really satisfied."
+   ],
+   "answer": 3
+  },
+  {
+   "id": "S2-29",
+   "band": "C2",
+   "skill": "listening",
+   "type": "mcq",
+   "plays": 2,
+   "dialogue": [
+    {
+     "s": "Speaker",
+     "t": "I wouldn't dismiss the proposal outright. It's flawed, certainly, but then so were most ideas that eventually changed how we work, and I'd rather refine a rough idea than reject it for being unfinished."
+    }
+   ],
+   "script": "I wouldn't dismiss the proposal outright. It's flawed, certainly, but then so were most ideas that eventually changed how we work, and I'd rather refine a rough idea than reject it for being unfinished.",
+   "q": "What is the speaker's attitude?",
+   "options": [
+    "Cautiously supportive despite its flaws.",
+    "Dismissive of the whole idea.",
+    "Enthusiastic with no reservations.",
+    "Indifferent to the outcome."
+   ],
+   "answer": 0
+  },
+  {
+   "id": "S2-30",
+   "band": "C2",
+   "skill": "speaking",
+   "type": "open",
+   "prompt": "Is it possible to be truly objective? Present a nuanced view.",
+   "min_seconds": 60
+  }
+ ]
+}
