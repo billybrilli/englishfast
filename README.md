@@ -39,8 +39,8 @@ Material first, build next. The curriculum map and the placement bank are comple
 ## Running the app (login + placement test)
 
 1. Create a Supabase project. In the SQL editor run `supabase/migrations/0001_init.sql`.
-2. In Supabase Auth settings, enable Email sign-in and make the email template include the 6-digit `{{ .Token }}` (the app uses an email OTP code on new devices).
+2. In Supabase Authentication → Sign In / Providers → Email: enable Email and turn **Confirm email off** (login is email + password only, no code).
 3. Copy `.env.example` to `.env.local` and fill in: Supabase URL, anon key, service-role key, `AUTH_COOKIE_SECRET` (random, 16+ chars), and optionally `AZURE_SPEECH_KEY` / `AZURE_SPEECH_REGION` (without them speaking is recorded but not scored, and the result says so).
 4. `npm install`, then `npm test` (scoring logic), then `npm run dev` and open http://localhost:3000.
 
-Status: login (password + OTP on new device, trusted devices), 30-question fixed placement test (3 rotating sets), result with per-skill scores + CEFR + numeric level, and a dashboard that lists the units of the learner's level. Listening currently uses browser text-to-speech until recorded audio exists.
+Status: login (email + password), 30-question fixed placement test (3 rotating sets), result with per-skill scores + CEFR + numeric level, and a dashboard that lists the units of the learner's level. Listening currently uses browser text-to-speech until recorded audio exists.

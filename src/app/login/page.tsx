@@ -4,8 +4,6 @@ import { Suspense, useState, type FormEvent } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useT } from "@/lib/i18n";
 
-type Step = "form" | "otp";
-
 function LoginInner() {
   const { t } = useT();
   const router = useRouter();
@@ -13,12 +11,9 @@ function LoginInner() {
   const next = params.get("next") && params.get("next")!.startsWith("/") ? params.get("next")! : "/dashboard";
 
   const [mode, setMode] = useState<"signin" | "signup">("signin");
-  const [step, setStep] = useState<Step>("form");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [code, setCode] = useState("");
-  const [trust, setTrust] = useState(true);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [info, setInfo] = useState<string | null>(null);
@@ -38,94 +33,18 @@ function LoginInner() {
     try {
       if (mode === "signup") {
         const r = await post("/api/auth/signup", { name, email, password });
-        if (!r.ok) setError(r.json?.error === "short_password" ? t("login.error.short") : t("login.error.generic"));
-        else {
-          setInfo(t("login.checkEmail"));
-          setMode("signin");
-          setPassword("");
-        }
+        if (!r.ok) return setError(r.json?.error === "short_password" ? t("login.error.short") : t("login.error.generic"));
+        router.push(next);
+        router.refresh();
         return;
       }
       const r = await post("/api/auth/login", { email, password });
       if (!r.ok) return setError(r.status === 401 ? t("login.error.invalid") : t("login.error.generic"));
-      if (r.json.status === "otp_required") {
-        setStep("otp");
-        return;
-      }
       router.push(next);
       router.refresh();
     } finally {
       setBusy(false);
     }
-  }
-
-  async function submitOtp(e: FormEvent) {
-    e.preventDefault();
-    setError(null);
-    setInfo(null);
-    setBusy(true);
-    try {
-      const r = await post("/api/auth/otp", { email, token: code, trust });
-      if (!r.ok) return setError(t("login.error.otp"));
-      router.push(next);
-      router.refresh();
-    } finally {
-      setBusy(false);
-    }
-  }
-
-  async function resend() {
-    setError(null);
-    setInfo(null);
-    const r = await post("/api/auth/otp/resend", {});
-    if (r.ok) setInfo(t("login.resent"));
-    else setError(t("login.error.generic"));
-  }
-
-  function backToForm() {
-    setStep("form");
-    setCode("");
-    setPassword("");
-    setError(null);
-    setInfo(null);
-  }
-
-  if (step === "otp") {
-    return (
-      <div className="card">
-        <h1>{t("login.otpTitle")}</h1>
-        <p className="muted">{t("login.otpText", { email })}</p>
-        <form onSubmit={submitOtp}>
-          <label htmlFor="otp">{t("login.otpLabel")}</label>
-          <input
-            id="otp"
-            className="otp-input"
-            type="text"
-            inputMode="numeric"
-            autoComplete="one-time-code"
-            maxLength={8}
-            value={code}
-            onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))}
-            required
-            autoFocus
-          />
-          <label className="check">
-            <input type="checkbox" checked={trust} onChange={(e) => setTrust(e.target.checked)} />
-            <span>{t("login.trust")}</span>
-          </label>
-          {error && <div className="error" role="alert">{error}</div>}
-          {info && <div className="success" role="status">{info}</div>}
-          <button className="btn block" disabled={busy || code.length < 6}>
-            {busy ? t("login.working") : t("login.otpSubmit")}
-          </button>
-        </form>
-        <p className="center">
-          <button className="link-button" type="button" onClick={resend}>{t("login.resend")}</button>
-          {" · "}
-          <button className="link-button" type="button" onClick={backToForm}>{t("login.back")}</button>
-        </p>
-      </div>
-    );
   }
 
   return (

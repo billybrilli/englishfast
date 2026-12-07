@@ -8,7 +8,5 @@ export async function POST() {
   await supabase.auth.signOut();
   const store = await cookies();
   store.delete(MFA_COOKIE);
-  store.delete("ef_pending");
-  // The trusted-device cookie stays, so this device skips the code next time.
   return NextResponse.json({ status: "ok" });
 }

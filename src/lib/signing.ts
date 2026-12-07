@@ -51,7 +51,7 @@ export function randomToken(bytes = 32): string {
   return b64url(a.buffer);
 }
 
-// "Verified" cookie: proves this browser passed the device check (trusted device or email OTP) for this user.
+// Signed-in cookie: set after a successful email + password sign-in; the middleware requires it with the Supabase session.
 export const MFA_COOKIE = "ef_mfa";
 export const DEVICE_COOKIE = "ef_device";
 export const MFA_MAX_AGE = 60 * 60 * 24 * 30; // 30 days

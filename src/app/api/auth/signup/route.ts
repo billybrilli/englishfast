@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
+import { cookies } from "next/headers";
 import { createClient } from "@/lib/supabase/server";
+import { MFA_COOKIE, MFA_MAX_AGE, makeMfaCookie } from "@/lib/signing";
 
 export async function POST(req: Request) {
   const body = await req.json().catch(() => null);
@@ -10,10 +12,18 @@ export async function POST(req: Request) {
   if (password.length < 8) return NextResponse.json({ error: "short_password" }, { status: 400 });
 
   const supabase = await createClient();
-  const { error } = await supabase.auth.signUp({ email, password, options: { data: { display_name: name } } });
+  const { data, error } = await supabase.auth.signUp({ email, password, options: { data: { display_name: name } } });
   if (error) return NextResponse.json({ error: "signup_failed", message: error.message }, { status: 400 });
+  if (!data.user || !data.session) return NextResponse.json({ error: "no_session" }, { status: 400 });
 
-  // Never keep a session from sign-up: the first sign-in on this device goes through the email code step.
-  await supabase.auth.signOut();
-  return NextResponse.json({ status: "created" });
+  // "Confirm email" is off in Supabase, so sign-up already returns a session: sign the user straight in.
+  const store = await cookies();
+  store.set(MFA_COOKIE, await makeMfaCookie(data.user.id), {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === "production",
+    sameSite: "lax",
+    path: "/",
+    maxAge: MFA_MAX_AGE,
+  });
+  return NextResponse.json({ status: "signed_in" });
 }

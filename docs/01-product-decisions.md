@@ -89,3 +89,7 @@ Next.js + Supabase (see `06-tech-and-data-model.md`).
 - Score-to-level mapping.
 - Platform language for explanations per level.
 - Business and ops (admin panel, group dashboards, analytics): later.
+
+
+## Update 2026-12-07: login simplified
+OTP / trusted-device step removed for now: login is email + password only (Supabase 'Confirm email' off). Reason: Supabase's default email sender cannot send 6-digit codes without custom SMTP. Can be re-added later with custom SMTP (the trusted_devices table is kept in the migration).
