@@ -1,0 +1,1640 @@
+{
+ "level": 5,
+ "cefr": "B1",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Work and Careers",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Describing your career so far",
+     "goal": "I can summarize my work experience.",
+     "explanation": "When you describe your career so far, link the past with the present. Use the present perfect with for and since: I've worked here for six years, I've been a manager since 2021. Say what you are responsible for and what you have achieved. Keep it clear and in order.",
+     "vocabulary": [
+      {
+       "word": "experience",
+       "meaning": "knowledge and skills from doing a job",
+       "example": "She has five years of experience.",
+       "id": "pengalaman"
+      },
+      {
+       "word": "responsible for",
+       "meaning": "in charge of something",
+       "example": "I'm responsible for the budget.",
+       "id": "bertanggung jawab atas"
+      },
+      {
+       "word": "promoted",
+       "meaning": "moved to a higher position",
+       "example": "He was promoted last year.",
+       "id": "dipromosikan"
+      },
+      {
+       "word": "resign",
+       "meaning": "to leave a job officially",
+       "example": "She decided to resign.",
+       "id": "mengundurkan diri"
+      },
+      {
+       "word": "colleague",
+       "meaning": "someone you work with",
+       "example": "My colleagues are helpful.",
+       "id": "rekan kerja"
+      },
+      {
+       "word": "achievement",
+       "meaning": "something you succeeded in doing",
+       "example": "Her biggest achievement was the new app.",
+       "id": "pencapaian"
+      }
+     ],
+     "grammar": {
+      "point": "present perfect with for and since",
+      "rule": "Present perfect + for (period) / since (start point) for situations that continue until now: I've worked here for six years. I've been a manager since 2021. Use the past simple for finished actions: I joined in 2018.",
+      "examples": [
+       "I've worked at this company for six years.",
+       "I joined in 2018 and became a manager in 2021."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ in this company since 2019.",
+        "options": [
+         "worked",
+         "work",
+         "am working",
+         "have worked"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "She has been a manager ___ three years.",
+        "options": [
+         "for",
+         "since",
+         "during",
+         "from"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I ___ the company in 2018.",
+        "options": [
+         "have joined",
+         "join",
+         "joined",
+         "am joining"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Interviewer",
+        "t": "Can you tell me about your career so far?"
+       },
+       {
+        "s": "Nadia",
+        "t": "Of course. I joined a small marketing agency in 2018 as an assistant. I was promoted to team leader two years later."
+       },
+       {
+        "s": "Interviewer",
+        "t": "What are you responsible for now?"
+       },
+       {
+        "s": "Nadia",
+        "t": "I've managed a team of six since 2021. My biggest achievement is a campaign that doubled our website visitors."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When was Nadia promoted to team leader?",
+        "options": [
+         "Two years after she joined",
+         "In 2021",
+         "In 2018",
+         "Last year"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is her biggest achievement?",
+        "options": [
+         "Joining the agency",
+         "A campaign that doubled website visitors",
+         "Becoming an assistant",
+         "Managing six clients"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Summarize your work or study history in one minute. Use for and since.",
+      "model_answer": "I started studying engineering in 2019. I've studied English since last year. I've worked part-time at a software company for eight months. I'm responsible for testing the app.",
+      "useful_phrases": [
+       "I've worked/studied for...",
+       "Since ..., I've been...",
+       "I'm responsible for...",
+       "My biggest achievement is..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Writing and talking about a CV",
+     "goal": "I can explain the parts of my CV.",
+     "explanation": "A CV lists your qualifications, skills and work history. When you talk about it, use the past simple for finished jobs (I worked there in 2020) and the present perfect for experience that is still relevant (I've managed several projects). A short objective at the top tells employers what you want.",
+     "vocabulary": [
+      {
+       "word": "CV",
+       "meaning": "document about your education and jobs",
+       "example": "Please send your CV.",
+       "id": "daftar riwayat hidup"
+      },
+      {
+       "word": "qualification",
+       "meaning": "exam or course you have passed",
+       "example": "She has a degree as a qualification.",
+       "id": "kualifikasi"
+      },
+      {
+       "word": "reference",
+       "meaning": "person who can say good things about you",
+       "example": "My manager is my reference.",
+       "id": "referensi"
+      },
+      {
+       "word": "skill",
+       "meaning": "ability you have learned",
+       "example": "Communication is a key skill.",
+       "id": "keterampilan"
+      },
+      {
+       "word": "objective",
+       "meaning": "what you want to achieve",
+       "example": "My objective is to become a designer.",
+       "id": "tujuan"
+      },
+      {
+       "word": "gap year",
+       "meaning": "a year off between school and university",
+       "example": "He took a gap year to travel.",
+       "id": "tahun jeda"
+      }
+     ],
+     "grammar": {
+      "point": "present perfect vs past simple",
+      "rule": "Present perfect for experience without a time: I've managed three projects. Past simple for completed past time: I managed a project in 2022.",
+      "examples": [
+       "I've led several projects and I worked in Singapore in 2021.",
+       "She has taken a gap year."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ in Singapore in 2021.",
+        "options": [
+         "have worked",
+         "work",
+         "worked",
+         "was working"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "I ___ managed three projects.",
+        "options": [
+         "did",
+         "was",
+         "am",
+         "have"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "She ___ a degree in 2020. (finished)",
+        "options": [
+         "has got",
+         "got",
+         "gets",
+         "is getting"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Adviser",
+        "t": "Your CV looks good, Rio. Tell me about this gap year."
+       },
+       {
+        "s": "Rio",
+        "t": "I traveled in 2020 and worked on a farm. It helped me learn teamwork."
+       },
+       {
+        "s": "Adviser",
+        "t": "And your skills?"
+       },
+       {
+        "s": "Rio",
+        "t": "I've used design software for five years. I also speak three languages."
+       },
+       {
+        "s": "Adviser",
+        "t": "Great. Add a clear objective at the top, and two references."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What did Rio do in his gap year?",
+        "options": [
+         "Traveled and worked on a farm",
+         "Studied design",
+         "Worked in an office",
+         "Stayed at home"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does the adviser suggest adding?",
+        "options": [
+         "An objective and two references",
+         "More photos",
+         "A longer introduction",
+         "A hobby list"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain your CV to an interviewer: education, work and skills.",
+      "model_answer": "I studied business at university and graduated in 2022. After that I worked as an intern at a bank. I've developed good communication skills and I speak English and Japanese. My objective is to join a global company.",
+      "useful_phrases": [
+       "I studied...",
+       "I worked as...",
+       "I've developed...",
+       "My objective is..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Job interview questions",
+     "goal": "I can answer common interview questions with examples.",
+     "explanation": "In an interview you will be asked about strengths, weaknesses and challenges. Use the STAR structure: Situation, Task, Action, Result. Use the past simple to tell the story and the present perfect to link to now: I've learned a lot from that experience.",
+     "vocabulary": [
+      {
+       "word": "strength",
+       "meaning": "something you are good at",
+       "example": "My strength is organization.",
+       "id": "kelebihan"
+      },
+      {
+       "word": "weakness",
+       "meaning": "something you are not good at",
+       "example": "My weakness is public speaking.",
+       "id": "kelemahan"
+      },
+      {
+       "word": "challenge",
+       "meaning": "a difficult task",
+       "example": "The biggest challenge was the deadline.",
+       "id": "tantangan"
+      },
+      {
+       "word": "teamwork",
+       "meaning": "working well with others",
+       "example": "Teamwork is very important.",
+       "id": "kerja sama tim"
+      },
+      {
+       "word": "motivated",
+       "meaning": "wanting to work hard",
+       "example": "I'm very motivated.",
+       "id": "termotivasi"
+      },
+      {
+       "word": "deadline",
+       "meaning": "last time to finish something",
+       "example": "We missed the deadline.",
+       "id": "tenggat waktu"
+      }
+     ],
+     "grammar": {
+      "point": "past simple and present perfect in answers; STAR structure",
+      "rule": "STAR: Situation and Task in the past simple (We had a tight deadline), Action (I organized the team), Result (We finished on time). Use the present perfect to link: I've learned to plan carefully.",
+      "examples": [
+       "We had a tight deadline, so I organized the team.",
+       "I've learned to plan carefully since then."
+      ],
+      "exercises": [
+       {
+        "q": "We ___ a tight deadline, so I organized the team.",
+        "options": [
+         "had",
+         "have",
+         "has",
+         "were having"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I ___ to plan better since that project.",
+        "options": [
+         "learned",
+         "have learned",
+         "learn",
+         "am learning"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The result: we ___ on time.",
+        "options": [
+         "finished",
+         "have finished",
+         "finish",
+         "were finishing"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Interviewer",
+        "t": "Tell me about a challenge you solved."
+       },
+       {
+        "s": "Candidate",
+        "t": "Last year our team had a very tight deadline for a client. I was responsible for the schedule."
+       },
+       {
+        "s": "Interviewer",
+        "t": "What did you do?"
+       },
+       {
+        "s": "Candidate",
+        "t": "I split the work into small tasks and organized daily meetings. We finished two days early, and I've used the same method ever since."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What was the challenge?",
+        "options": [
+         "A broken computer",
+         "A difficult colleague",
+         "A small budget",
+         "A tight client deadline"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What was the result?",
+        "options": [
+         "They missed the deadline",
+         "The client left",
+         "They finished two days early",
+         "The team got smaller"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Answer: 'Tell me about a challenge you solved.' Use the STAR structure.",
+      "model_answer": "Last term I had to finish a group project in one week. I organized the tasks and set daily goals. We completed it on time and got a high mark. Since then I've planned my work carefully.",
+      "useful_phrases": [
+       "The situation was...",
+       "My task was...",
+       "So I...",
+       "As a result..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Workplace conversations",
+     "goal": "I can talk with colleagues about tasks and progress.",
+     "explanation": "To talk about work that started in the past and is still going on, use the present perfect continuous: I've been working on this report all week. It focuses on the activity. Use it to give updates and say why something is behind schedule.",
+     "vocabulary": [
+      {
+       "word": "progress",
+       "meaning": "movement toward a goal",
+       "example": "We are making good progress.",
+       "id": "kemajuan"
+      },
+      {
+       "word": "behind schedule",
+       "meaning": "later than planned",
+       "example": "The project is behind schedule.",
+       "id": "terlambat dari jadwal"
+      },
+      {
+       "word": "update",
+       "meaning": "latest information",
+       "example": "Here is a quick update.",
+       "id": "pembaruan"
+      },
+      {
+       "word": "handle",
+       "meaning": "to deal with",
+       "example": "I can handle that task.",
+       "id": "menangani"
+      },
+      {
+       "word": "task",
+       "meaning": "a piece of work",
+       "example": "The next task is testing.",
+       "id": "tugas"
+      },
+      {
+       "word": "workload",
+       "meaning": "amount of work to do",
+       "example": "My workload is heavy.",
+       "id": "beban kerja"
+      }
+     ],
+     "grammar": {
+      "point": "present perfect continuous for ongoing work",
+      "rule": "Present perfect continuous: have/has + been + verb-ing. It shows an action in progress up to now: I've been working on it all week. Use for duration: for two hours, all day, since Monday.",
+      "examples": [
+       "I've been working on the report since Monday.",
+       "They have been waiting for two hours."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ on this report all week.",
+        "options": [
+         "have been working",
+         "worked",
+         "am work",
+         "was working"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "She ___ for the client since 9.",
+        "options": [
+         "waits",
+         "waited",
+         "has been waiting",
+         "is wait"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "How long ___ you been studying?",
+        "options": [
+         "did",
+         "are",
+         "do",
+         "have"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Manager",
+        "t": "Can I get a quick update on the project?"
+       },
+       {
+        "s": "Staff",
+        "t": "We've been testing the app all week, but we're a little behind schedule."
+       },
+       {
+        "s": "Manager",
+        "t": "Why is that?"
+       },
+       {
+        "s": "Staff",
+        "t": "Two colleagues have been handling another urgent task, so our workload is heavy. We'll finish by Friday."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What has the team been doing all week?",
+        "options": [
+         "Testing the app",
+         "Writing the report",
+         "Meeting the client",
+         "Designing the logo"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Why are they behind schedule?",
+        "options": [
+         "The app broke",
+         "Two colleagues are on another urgent task",
+         "The client changed plans",
+         "They were on holiday"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give a progress update to a manager about a project you are working on.",
+      "model_answer": "I've been working on the new website for two weeks. We've finished the design and we've been testing the main pages since Monday. We're slightly behind schedule because the workload is heavy, but I think we will finish by Friday.",
+      "useful_phrases": [
+       "I've been working on...",
+       "We're making progress...",
+       "We're behind schedule because...",
+       "I expect to finish by..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Communication Online",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Writing emails",
+     "goal": "I can write clear everyday emails.",
+     "explanation": "Emails use different registers. A formal email to a manager starts with Dear Mr Lee and ends with Best regards. An informal email to a friend can start with Hi and end with Cheers. Use polite phrases like I would be grateful if you could... and always check the subject line.",
+     "vocabulary": [
+      {
+       "word": "regards",
+       "meaning": "polite ending of an email",
+       "example": "Best regards, Anna",
+       "id": "salam hormat"
+      },
+      {
+       "word": "attach",
+       "meaning": "to add a file to an email",
+       "example": "I've attached the report.",
+       "id": "melampirkan"
+      },
+      {
+       "word": "reply",
+       "meaning": "to answer",
+       "example": "Please reply by Friday.",
+       "id": "membalas"
+      },
+      {
+       "word": "subject",
+       "meaning": "the title of an email",
+       "example": "Write a clear subject.",
+       "id": "subjek"
+      },
+      {
+       "word": "forward",
+       "meaning": "to send a received email to another person",
+       "example": "Can you forward this email?",
+       "id": "meneruskan"
+      },
+      {
+       "word": "as soon as possible",
+       "meaning": "very quickly",
+       "example": "Please reply as soon as possible.",
+       "id": "secepat mungkin"
+      }
+     ],
+     "grammar": {
+      "point": "formal and informal register",
+      "rule": "Formal: Dear Mr Lee, I would be grateful if you could..., Best regards. Informal: Hi Sam, Can you..., Cheers. Use I'm writing to... to start formal emails.",
+      "examples": [
+       "I'm writing to ask about the schedule.",
+       "Hi Sam, can you send me the file?"
+      ],
+      "exercises": [
+       {
+        "q": "___ Ms Park, I'm writing to ask about the job.",
+        "options": [
+         "Hi",
+         "Dear",
+         "Hey",
+         "Yo"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "I would be ___ if you could reply soon.",
+        "options": [
+         "grateful",
+         "gratefully",
+         "grateness",
+         "thankful to"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ regards, Anna",
+        "options": [
+         "Hello",
+         "Dear",
+         "Hi",
+         "Best"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Reader",
+        "t": "Email one: Dear Mr Lee, I'm writing to ask when the report will be ready. I would be grateful if you could reply as soon as possible. Best regards, Anna."
+       },
+       {
+        "s": "Reader",
+        "t": "Email two: Hi Sam, can you send me the photos from Saturday? I've attached the map. Cheers, Tom."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does Anna want to know?",
+        "options": [
+         "If Mr Lee is free",
+         "Where the meeting is",
+         "When the report will be ready",
+         "What time it is"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Who is the second email written to?",
+        "options": [
+         "A friend, Sam",
+         "A manager",
+         "A customer",
+         "A teacher"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain what an email says in your own words. Choose the email from the lesson.",
+      "model_answer": "Anna wrote a formal email to Mr Lee. She asks when the report will be ready and she would like an answer as soon as possible. The tone is polite and formal because she ends with Best regards.",
+      "useful_phrases": [
+       "The writer says...",
+       "She/He asks...",
+       "The tone is formal/informal.",
+       "She/He wants..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Online meetings",
+     "goal": "I can take part in a video call.",
+     "explanation": "In online meetings, the passive voice often explains processes: The agenda is sent before the meeting. The minutes are shared afterwards. Use it to describe how things are done without naming who does them. Useful phrases: Can everyone hear me? Please mute your microphone.",
+     "vocabulary": [
+      {
+       "word": "mute",
+       "meaning": "to turn the sound off",
+       "example": "Please mute your microphone.",
+       "id": "membisukan"
+      },
+      {
+       "word": "share screen",
+       "meaning": "to show your screen to others",
+       "example": "Can you share your screen?",
+       "id": "berbagi layar"
+      },
+      {
+       "word": "agenda",
+       "meaning": "list of things to discuss",
+       "example": "Here is the agenda.",
+       "id": "agenda"
+      },
+      {
+       "word": "connection",
+       "meaning": "link to the internet",
+       "example": "My connection is slow.",
+       "id": "koneksi"
+      },
+      {
+       "word": "minutes",
+       "meaning": "written record of a meeting",
+       "example": "The minutes are sent after the meeting.",
+       "id": "notulen"
+      },
+      {
+       "word": "follow up",
+       "meaning": "to do something after a meeting",
+       "example": "I will follow up by email.",
+       "id": "menindaklanjuti"
+      }
+     ],
+     "grammar": {
+      "point": "present passive for processes",
+      "rule": "Present passive: am/is/are + past participle. The agenda is sent before the meeting. The minutes are shared afterwards. by + agent is optional.",
+      "examples": [
+       "The agenda is sent on Monday.",
+       "Questions are answered at the end."
+      ],
+      "exercises": [
+       {
+        "q": "The agenda ___ sent before the meeting.",
+        "options": [
+         "is",
+         "are",
+         "has",
+         "does"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The minutes ___ shared after the call.",
+        "options": [
+         "is",
+         "do",
+         "have",
+         "are"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Questions ___ answered at the end.",
+        "options": [
+         "is",
+         "does",
+         "are",
+         "were"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Good morning, everyone. Can you all hear me? Please mute your microphones."
+       },
+       {
+        "s": "Host",
+        "t": "The agenda was sent yesterday. First, we'll check progress; then, Liam will share his screen."
+       },
+       {
+        "s": "Host",
+        "t": "Questions are answered at the end, and the minutes are sent by email afterwards."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the host ask first?",
+        "options": [
+         "To share a screen",
+         "To mute microphones",
+         "To open the agenda",
+         "To leave the call"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "When are questions answered?",
+        "options": [
+         "At the end",
+         "At the beginning",
+         "Never",
+         "After the minutes"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Open and close an online meeting. Use polite phrases and the passive.",
+      "model_answer": "Good morning, everyone. Can you all hear me? The agenda was sent yesterday. Questions are answered at the end. ... Thank you all for joining. The minutes will be sent by email. I'll follow up on the action points.",
+      "useful_phrases": [
+       "Can everyone hear me?",
+       "The agenda is...",
+       "Questions are answered...",
+       "Thank you for joining."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Social media habits",
+     "goal": "I can discuss how people use social media.",
+     "explanation": "A gerund (verb + -ing) can be the subject of a sentence: Scrolling takes a lot of time. Use used to + base verb to talk about past habits that have stopped: I used to post every day. Discuss social media and screen time.",
+     "vocabulary": [
+      {
+       "word": "post",
+       "meaning": "to put on a website",
+       "example": "I post photos every week.",
+       "id": "mengunggah"
+      },
+      {
+       "word": "follow",
+       "meaning": "to see someone's updates",
+       "example": "I follow many travelers.",
+       "id": "mengikuti"
+      },
+      {
+       "word": "followers",
+       "meaning": "people who follow you",
+       "example": "She has 10,000 followers.",
+       "id": "pengikut"
+      },
+      {
+       "word": "scroll",
+       "meaning": "to move up or down a page",
+       "example": "I scroll for an hour.",
+       "id": "menggulir"
+      },
+      {
+       "word": "privacy",
+       "meaning": "being private",
+       "example": "Privacy is important.",
+       "id": "privasi"
+      },
+      {
+       "word": "notification",
+       "meaning": "an alert on a phone",
+       "example": "I turned off notifications.",
+       "id": "notifikasi"
+      }
+     ],
+     "grammar": {
+      "point": "gerunds as subjects; used to + base verb",
+      "rule": "Gerund as subject: Scrolling takes time. used to + base verb = past habit, no longer true: I used to post every day, but now I don't.",
+      "examples": [
+       "Scrolling through photos takes a lot of time.",
+       "I used to check my phone every hour."
+      ],
+      "exercises": [
+       {
+        "q": "___ for hours is bad for your eyes.",
+        "options": [
+         "Scrolling",
+         "Scroll",
+         "To scrolling",
+         "Scrolled"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I ___ post every day, but not now.",
+        "options": [
+         "use to",
+         "used to",
+         "am used to",
+         "was use to"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "She didn't ___ have a smartphone.",
+        "options": [
+         "use to",
+         "used to",
+         "using to",
+         "uses to"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Pia",
+        "t": "I used to spend three hours a day on social media."
+       },
+       {
+        "s": "Alan",
+        "t": "Really? Scrolling takes so much time!"
+       },
+       {
+        "s": "Pia",
+        "t": "I know. Now I turn off notifications. Protecting my privacy and sleep is more important."
+       },
+       {
+        "s": "Alan",
+        "t": "I follow only a few people these days."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What did Pia use to do?",
+        "options": [
+         "Post videos",
+         "Study",
+         "Spend hours on social media",
+         "Work late"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What does Pia do now?",
+        "options": [
+         "Posts more",
+         "Follows more people",
+         "Deletes her phone",
+         "Turns off notifications"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give your opinion about social media and screen time. Use a gerund and used to.",
+      "model_answer": "Using social media can be fun, but spending too much time online is a problem. I used to scroll for two hours every night. Now I check my phone only twice a day.",
+      "useful_phrases": [
+       "... is/are ...",
+       "I used to...",
+       "Nowadays I...",
+       "In my opinion..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Netiquette",
+     "goal": "I can give advice about online behavior.",
+     "explanation": "Netiquette means good manners online. To give advice use should, shouldn't and had better (which is stronger): You had better not share private photos. Respect others, avoid spam and block scammers. Talk about what is appropriate online.",
+     "vocabulary": [
+      {
+       "word": "respect",
+       "meaning": "to treat with consideration",
+       "example": "Respect other people's opinions.",
+       "id": "menghormati"
+      },
+      {
+       "word": "spam",
+       "meaning": "unwanted messages",
+       "example": "Delete spam emails.",
+       "id": "spam"
+      },
+      {
+       "word": "scam",
+       "meaning": "a trick to get money",
+       "example": "This message is a scam.",
+       "id": "penipuan"
+      },
+      {
+       "word": "block",
+       "meaning": "to stop someone contacting you",
+       "example": "I blocked that number.",
+       "id": "memblokir"
+      },
+      {
+       "word": "report",
+       "meaning": "to tell a website about a problem",
+       "example": "Report abusive posts.",
+       "id": "melaporkan"
+      },
+      {
+       "word": "appropriate",
+       "meaning": "suitable",
+       "example": "This comment isn't appropriate.",
+       "id": "pantas"
+      }
+     ],
+     "grammar": {
+      "point": "should/shouldn't; had better",
+      "rule": "should / shouldn't for advice. had better (not) + base verb for strong advice with a warning: You had better not click that link.",
+      "examples": [
+       "You should respect other people's opinions.",
+       "You'd better not share your password."
+      ],
+      "exercises": [
+       {
+        "q": "You ___ share your password. It isn't safe.",
+        "options": [
+         "should",
+         "had better",
+         "shouldn't",
+         "ought"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "You ___ better block that number.",
+        "options": [
+         "had",
+         "have",
+         "would",
+         "do"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "You had better not ___ that link.",
+        "options": [
+         "clicking",
+         "click",
+         "to click",
+         "clicked"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Today's topic is online manners. First, you should respect others' opinions."
+       },
+       {
+        "s": "Host",
+        "t": "You shouldn't write messages in capital letters because it looks like shouting."
+       },
+       {
+        "s": "Host",
+        "t": "And if you get a strange message asking for money, you had better block and report it."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does writing in capital letters look like?",
+        "options": [
+         "Shouting",
+         "Whispering",
+         "Laughing",
+         "Singing"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What should you do with a strange message about money?",
+        "options": [
+         "Reply",
+         "Forward it",
+         "Click the link",
+         "Block and report it"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give three rules for polite online behavior.",
+      "model_answer": "First, you should respect other people's opinions. Second, you shouldn't share private photos. Third, you had better block and report scammers.",
+      "useful_phrases": [
+       "You should...",
+       "You shouldn't...",
+       "You'd better not...",
+       "It isn't appropriate to..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Travel Troubles",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Delays and cancellations",
+     "goal": "I can deal with a travel delay.",
+     "explanation": "When a flight is delayed or cancelled, tell the staff what happened and ask for a solution. Use the past simple for what happened (my flight was cancelled) and the present perfect for the current situation (I have missed my connection). Ask politely about rebooking and compensation.",
+     "vocabulary": [
+      {
+       "word": "cancelled",
+       "meaning": "not happening",
+       "example": "My flight was cancelled.",
+       "id": "dibatalkan"
+      },
+      {
+       "word": "delayed",
+       "meaning": "happening later than planned",
+       "example": "The train is delayed.",
+       "id": "tertunda"
+      },
+      {
+       "word": "rebook",
+       "meaning": "to book again",
+       "example": "Could you rebook me?",
+       "id": "memesan ulang"
+      },
+      {
+       "word": "compensation",
+       "meaning": "money for a problem",
+       "example": "Am I entitled to compensation?",
+       "id": "kompensasi"
+      },
+      {
+       "word": "connection",
+       "meaning": "a second flight you need to catch",
+       "example": "I missed my connection.",
+       "id": "penerbangan sambungan"
+      },
+      {
+       "word": "missed",
+       "meaning": "failed to catch",
+       "example": "I have missed my flight.",
+       "id": "ketinggalan"
+      }
+     ],
+     "grammar": {
+      "point": "past simple vs present perfect",
+      "rule": "Past simple for finished events: My flight was cancelled this morning. Present perfect for results now: I have missed my connection, so I need a new ticket.",
+      "examples": [
+       "My flight was cancelled at 8 am.",
+       "I've missed my connection, so could you rebook me?"
+      ],
+      "exercises": [
+       {
+        "q": "My flight ___ cancelled this morning.",
+        "options": [
+         "was",
+         "has been",
+         "is",
+         "were"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I ___ my connection, so I need help.",
+        "options": [
+         "missed",
+         "miss",
+         "have missed",
+         "was missing"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Could you ___ me on the next flight?",
+        "options": [
+         "rebooking",
+         "rebook",
+         "rebooked",
+         "rebooks"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Traveler",
+        "t": "Hello, my flight to Singapore was cancelled and I've missed my connection in Jakarta."
+       },
+       {
+        "s": "Staff",
+        "t": "I'm sorry about that. I can rebook you on the 6 pm flight."
+       },
+       {
+        "s": "Traveler",
+        "t": "Am I entitled to compensation?"
+       },
+       {
+        "s": "Staff",
+        "t": "Yes, you'll get a meal voucher and 20 percent of the ticket price."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What can the staff do?",
+        "options": [
+         "Rebook him on the 6 pm flight",
+         "Refund the ticket",
+         "Give a hotel",
+         "Cancel the trip"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What compensation does he get?",
+        "options": [
+         "Free tickets",
+         "Nothing",
+         "A hotel stay",
+         "A meal voucher and 20 percent back"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain a travel problem to airline staff and ask for a solution.",
+      "model_answer": "Excuse me, my flight was cancelled this morning and I've missed my connection. Could you rebook me on the next flight? Am I entitled to any compensation?",
+      "useful_phrases": [
+       "My flight was cancelled/delayed.",
+       "I've missed...",
+       "Could you rebook me...?",
+       "Am I entitled to...?"
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Lost and stolen",
+     "goal": "I can report a lost item.",
+     "explanation": "When something is lost or stolen, report it clearly. Use the past simple with time expressions (I lost my bag at 5 pm yesterday) and the passive in the past (My wallet was stolen). Give a description: size, color, contents, and your contact details.",
+     "vocabulary": [
+      {
+       "word": "lost",
+       "meaning": "not able to be found",
+       "example": "I lost my bag.",
+       "id": "hilang"
+      },
+      {
+       "word": "stolen",
+       "meaning": "taken by a thief",
+       "example": "My phone was stolen.",
+       "id": "dicuri"
+      },
+      {
+       "word": "wallet",
+       "meaning": "small case for money and cards",
+       "example": "My wallet was in my bag.",
+       "id": "dompet"
+      },
+      {
+       "word": "report",
+       "meaning": "to tell officially",
+       "example": "I want to report a theft.",
+       "id": "melaporkan"
+      },
+      {
+       "word": "description",
+       "meaning": "words that say what something looks like",
+       "example": "Can you give a description?",
+       "id": "deskripsi"
+      },
+      {
+       "word": "contact",
+       "meaning": "to get in touch with",
+       "example": "How can we contact you?",
+       "id": "menghubungi"
+      }
+     ],
+     "grammar": {
+      "point": "past simple with time expressions; passive past",
+      "rule": "Past simple with finished time: I lost my bag yesterday at 5 pm. Past passive: was/were + past participle: My wallet was stolen on the train.",
+      "examples": [
+       "I lost my bag at the station at 5 pm.",
+       "My phone was stolen on the bus."
+      ],
+      "exercises": [
+       {
+        "q": "My wallet ___ stolen yesterday.",
+        "options": [
+         "was",
+         "were",
+         "has",
+         "is"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I ___ my bag at 5 pm.",
+        "options": [
+         "lost",
+         "have lost",
+         "lose",
+         "was losing"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Two bags ___ found at the station.",
+        "options": [
+         "was",
+         "are",
+         "were",
+         "has"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Officer",
+        "t": "Can you describe the bag?"
+       },
+       {
+        "s": "Tourist",
+        "t": "It's a black backpack with a red zip. I lost it at the station yesterday around 5 pm."
+       },
+       {
+        "s": "Officer",
+        "t": "What was inside?"
+       },
+       {
+        "s": "Tourist",
+        "t": "My passport, a laptop and a wallet. My number is 0812 3456."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does the bag look like?",
+        "options": [
+         "A small brown case",
+         "A blue suitcase",
+         "A white handbag",
+         "A black backpack with a red zip"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "When did he lose it?",
+        "options": [
+         "This morning",
+         "Yesterday around 5 pm",
+         "Last week",
+         "Last night"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Report a lost bag. Give a description, the time and place, and your contact details.",
+      "model_answer": "I'd like to report a lost bag. I lost it at the bus station yesterday around 5 pm. It's a black backpack with a red zip. Inside there is a laptop and a passport. You can contact me on 0812 3456.",
+      "useful_phrases": [
+       "I'd like to report...",
+       "I lost it at... around...",
+       "It's a ... with...",
+       "You can contact me on..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Complaining politely",
+     "goal": "I can make a polite complaint.",
+     "explanation": "To complain politely, use phrases such as I'd like to complain about... and Could you tell me what you can do about this? Indirect questions are more polite than direct ones: Could you tell me when the room will be ready? State the problem, say how you feel, and ask for action.",
+     "vocabulary": [
+      {
+       "word": "disappointed",
+       "meaning": "sad because things were not as expected",
+       "example": "I'm disappointed with the room.",
+       "id": "kecewa"
+      },
+      {
+       "word": "unacceptable",
+       "meaning": "not good enough",
+       "example": "This noise is unacceptable.",
+       "id": "tidak dapat diterima"
+      },
+      {
+       "word": "manager",
+       "meaning": "person in charge",
+       "example": "I'd like to speak to the manager.",
+       "id": "manajer"
+      },
+      {
+       "word": "refund",
+       "meaning": "money returned",
+       "example": "I'd like a refund.",
+       "id": "pengembalian uang"
+      },
+      {
+       "word": "inconvenience",
+       "meaning": "trouble or annoyance",
+       "example": "Sorry for the inconvenience.",
+       "id": "ketidaknyamanan"
+      },
+      {
+       "word": "apologize",
+       "meaning": "to say sorry",
+       "example": "We apologize for the delay.",
+       "id": "meminta maaf"
+      }
+     ],
+     "grammar": {
+      "point": "I'd like to complain about...; indirect questions",
+      "rule": "Indirect questions are polite: Could you tell me what time breakfast is? (not: What time is breakfast?). Word order stays like a statement: Do you know where the manager is?",
+      "examples": [
+       "Could you tell me when the room will be ready?",
+       "Do you know if there's another room?"
+      ],
+      "exercises": [
+       {
+        "q": "Could you tell me where ___?",
+        "options": [
+         "the manager is",
+         "is the manager",
+         "the manager does",
+         "does the manager"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Do you know ___ the room is ready?",
+        "options": [
+         "what",
+         "if",
+         "that",
+         "does"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "I'd like to ___ about the noise.",
+        "options": [
+         "complaint",
+         "complaining",
+         "complained",
+         "complain"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Guest",
+        "t": "Excuse me, I'd like to complain about my room. The air conditioning doesn't work and it's very noisy."
+       },
+       {
+        "s": "Receptionist",
+        "t": "I'm very sorry for the inconvenience. Could I move you to a different room?"
+       },
+       {
+        "s": "Guest",
+        "t": "Yes, please. Could you tell me if there's one on a higher floor?"
+       },
+       {
+        "s": "Receptionist",
+        "t": "Yes, room 612. We apologize and we'll give you a free breakfast."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is wrong with the room?",
+        "options": [
+         "It's too small",
+         "It's dirty",
+         "The air conditioning doesn't work and it's noisy",
+         "The bed is broken"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What does the hotel offer?",
+        "options": [
+         "Another room and free breakfast",
+         "A refund",
+         "A free night",
+         "Nothing"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Complain about a hotel room politely. Use at least one indirect question.",
+      "model_answer": "Excuse me, I'd like to complain about my room. The shower doesn't work. Could you tell me if there is another room available? I'm disappointed because I booked this room for a special occasion.",
+      "useful_phrases": [
+       "I'd like to complain about...",
+       "Could you tell me...?",
+       "I'm disappointed because...",
+       "Could you please...?"
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Travel stories",
+     "goal": "I can tell a story about a trip that went wrong.",
+     "explanation": "When you tell a travel story, use the past simple for the main events and the past continuous for the background: I was walking to the station when I realized my passport was missing. Words like unfortunately, luckily and in the end help show how the story develops.",
+     "vocabulary": [
+      {
+       "word": "unfortunately",
+       "meaning": "sadly",
+       "example": "Unfortunately, we missed the bus.",
+       "id": "sayangnya"
+      },
+      {
+       "word": "in the end",
+       "meaning": "finally",
+       "example": "In the end, we found a taxi.",
+       "id": "pada akhirnya"
+      },
+      {
+       "word": "luckily",
+       "meaning": "by good luck",
+       "example": "Luckily, a stranger helped us.",
+       "id": "untungnya"
+      },
+      {
+       "word": "mistake",
+       "meaning": "error",
+       "example": "It was a big mistake.",
+       "id": "kesalahan"
+      },
+      {
+       "word": "adventure",
+       "meaning": "exciting experience",
+       "example": "It was quite an adventure.",
+       "id": "petualangan"
+      },
+      {
+       "word": "memory",
+       "meaning": "something you remember",
+       "example": "It's a funny memory now.",
+       "id": "kenangan"
+      }
+     ],
+     "grammar": {
+      "point": "narrative tenses intro: past simple and past continuous",
+      "rule": "Past continuous for background, past simple for events: We were waiting at the station when the train broke down. Use while for two long actions.",
+      "examples": [
+       "We were waiting when the train broke down.",
+       "While we were walking, it started to rain."
+      ],
+      "exercises": [
+       {
+        "q": "We ___ for the bus when it started to rain.",
+        "options": [
+         "were waiting",
+         "waited",
+         "are waiting",
+         "wait"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "While I ___ photos, my bag fell.",
+        "options": [
+         "took",
+         "take",
+         "was taking",
+         "am taking"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "___, a stranger helped us.",
+        "options": [
+         "Ever",
+         "Luckily",
+         "Yet",
+         "Since"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Today's guest is Dani, who has a funny travel story."
+       },
+       {
+        "s": "Dani",
+        "t": "I was traveling in Thailand when I realized I'd left my passport at the hotel. The train was leaving in ten minutes."
+       },
+       {
+        "s": "Dani",
+        "t": "Luckily, a taxi driver drove me back. In the end I caught the train, and it's now my favorite memory."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What mistake did Dani make?",
+        "options": [
+         "He left his passport at the hotel",
+         "He missed his train",
+         "He lost his bag",
+         "He took the wrong train"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "How did it end?",
+        "options": [
+         "He missed the train",
+         "He cancelled the trip",
+         "He lost his money",
+         "He caught the train"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Tell the story of a trip that went wrong. Use past simple and past continuous.",
+      "model_answer": "Last year I was traveling to Bali when my flight was delayed for six hours. While I was waiting, I met a friendly couple. Luckily, they invited me to dinner. In the end it was a great memory.",
+      "useful_phrases": [
+       "I was ...ing when...",
+       "Unfortunately...",
+       "Luckily...",
+       "In the end..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

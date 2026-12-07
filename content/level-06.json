@@ -1,0 +1,1644 @@
+{
+ "level": 6,
+ "cefr": "B1",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Health and Lifestyle",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Talking about health problems",
+     "goal": "I can describe symptoms and ask for advice.",
+     "explanation": "When you visit a doctor, describe your symptoms clearly and use conditionals for general truths and likely results. The zero conditional (if + present, present) states facts: If I eat peanuts, I get a rash. The first conditional (if + present, will) predicts results: If the pain continues, I will come back.",
+     "vocabulary": [
+      {
+       "word": "symptom",
+       "meaning": "sign of an illness",
+       "example": "A fever is a common symptom.",
+       "id": "gejala"
+      },
+      {
+       "word": "prescription",
+       "meaning": "doctor's paper for medicine",
+       "example": "The doctor wrote a prescription.",
+       "id": "resep"
+      },
+      {
+       "word": "appointment",
+       "meaning": "planned meeting time",
+       "example": "I have an appointment at four.",
+       "id": "janji temu"
+      },
+      {
+       "word": "recover",
+       "meaning": "to get well again",
+       "example": "You will recover soon.",
+       "id": "pulih"
+      },
+      {
+       "word": "allergy",
+       "meaning": "bad reaction to something",
+       "example": "I have an allergy to nuts.",
+       "id": "alergi"
+      },
+      {
+       "word": "treatment",
+       "meaning": "medical care",
+       "example": "The treatment takes a week.",
+       "id": "pengobatan"
+      }
+     ],
+     "grammar": {
+      "point": "zero and first conditional",
+      "rule": "Zero conditional: if + present simple, present simple (facts): If I eat nuts, I get a rash. First conditional: if + present simple, will + base verb (likely future): If the pain continues, I'll call you.",
+      "examples": [
+       "If I eat nuts, I get a rash.",
+       "If the fever doesn't go down, I'll take another test."
+      ],
+      "exercises": [
+       {
+        "q": "If I ___ nuts, I get a rash.",
+        "options": [
+         "eat",
+         "will eat",
+         "ate",
+         "eating"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "If the pain continues, I ___ you.",
+        "options": [
+         "will call",
+         "call",
+         "called",
+         "would call"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "If you ___ more water, you'll recover faster.",
+        "options": [
+         "will drink",
+         "drank",
+         "drinking",
+         "drink"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Doctor",
+        "t": "What are your symptoms?"
+       },
+       {
+        "s": "Patient",
+        "t": "I've had a cough and a sore throat for three days, and I have a slight fever."
+       },
+       {
+        "s": "Doctor",
+        "t": "Do you have any allergies?"
+       },
+       {
+        "s": "Patient",
+        "t": "Yes, I'm allergic to penicillin."
+       },
+       {
+        "s": "Doctor",
+        "t": "Then I'll prescribe a different medicine. If the fever continues after three days, come back."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the patient allergic to?",
+        "options": [
+         "Nuts",
+         "Penicillin",
+         "Dust",
+         "Cats"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "When should he come back?",
+        "options": [
+         "Tomorrow",
+         "Next month",
+         "If the fever continues after three days",
+         "Immediately"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain your symptoms to a doctor. Use one zero conditional and one first conditional.",
+      "model_answer": "I've had a headache and a fever for two days. If I take painkillers, the headache gets better for a while. If it doesn't improve tomorrow, I'll come back.",
+      "useful_phrases": [
+       "I've had ... for...",
+       "If I..., I...",
+       "If it doesn't improve, I'll...",
+       "I'm allergic to..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Fitness and routines",
+     "goal": "I can compare exercise habits.",
+     "explanation": "To compare fitness routines, use comparatives and superlatives: She is stronger than me. He is the fittest in the group. Use as...as to show equality: I'm as fast as my brother. Talk about stamina, workouts and injuries.",
+     "vocabulary": [
+      {
+       "word": "workout",
+       "meaning": "a session of exercise",
+       "example": "I do a short workout every day.",
+       "id": "latihan"
+      },
+      {
+       "word": "stamina",
+       "meaning": "ability to keep going",
+       "example": "Swimming builds stamina.",
+       "id": "daya tahan"
+      },
+      {
+       "word": "gym",
+       "meaning": "place with exercise equipment",
+       "example": "I go to the gym three times a week.",
+       "id": "pusat kebugaran"
+      },
+      {
+       "word": "stretch",
+       "meaning": "to extend your muscles",
+       "example": "Stretch before running.",
+       "id": "meregangkan"
+      },
+      {
+       "word": "injury",
+       "meaning": "damage to the body",
+       "example": "He has a knee injury.",
+       "id": "cedera"
+      },
+      {
+       "word": "routine",
+       "meaning": "usual way of doing things",
+       "example": "My routine is simple.",
+       "id": "rutinitas"
+      }
+     ],
+     "grammar": {
+      "point": "comparatives and superlatives; as...as",
+      "rule": "Comparative: stronger than, more active than. Superlative: the strongest, the most active. as + adjective + as: I'm as fast as him. not as ... as shows difference.",
+      "examples": [
+       "She is stronger than me, but I am as fast as she is.",
+       "He is the fittest person in our team."
+      ],
+      "exercises": [
+       {
+        "q": "She is ___ than me.",
+        "options": [
+         "strong",
+         "strongest",
+         "more strong",
+         "stronger"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "He is the ___ in the team.",
+        "options": [
+         "fittest",
+         "fitter",
+         "fit",
+         "more fit"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I'm not ___ fast as you.",
+        "options": [
+         "so as",
+         "than",
+         "as",
+         "more"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ana",
+        "t": "My new routine is tougher than the old one. I go to the gym four times a week."
+       },
+       {
+        "s": "Ben",
+        "t": "Mine is not as hard. I just run for thirty minutes."
+       },
+       {
+        "s": "Ana",
+        "t": "But running builds the best stamina. It's the cheapest, too."
+       },
+       {
+        "s": "Ben",
+        "t": "True, but I had a knee injury, so I have to stretch carefully."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How often does Ana go to the gym?",
+        "options": [
+         "Twice a week",
+         "Four times a week",
+         "Every day",
+         "Once a month"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Why does Ben stretch carefully?",
+        "options": [
+         "He had a knee injury",
+         "He is too old",
+         "He is too fast",
+         "He is too tired"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe your exercise routine and compare it with a friend's.",
+      "model_answer": "I go jogging three times a week. My friend's routine is harder than mine because she goes to the gym every day. I'm not as strong as her, but I'm as fast as she is.",
+      "useful_phrases": [
+       "... is ...er than...",
+       "as ... as...",
+       "the most/-est...",
+       "I stretch..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Food and diet",
+     "goal": "I can discuss healthy eating.",
+     "explanation": "A balanced diet includes protein, vegetables and some carbohydrates. Use quantifiers (a little, a few, much, many, plenty of) with food nouns, and the first conditional to give advice: If you eat less processed food, you will feel better. Talk about portions, snacks and calories.",
+     "vocabulary": [
+      {
+       "word": "balanced diet",
+       "meaning": "eating the right types and amounts of food",
+       "example": "A balanced diet keeps you healthy.",
+       "id": "pola makan seimbang"
+      },
+      {
+       "word": "protein",
+       "meaning": "nutrient in meat and beans",
+       "example": "Eggs are full of protein.",
+       "id": "protein"
+      },
+      {
+       "word": "portion",
+       "meaning": "amount for one person",
+       "example": "Smaller portions help.",
+       "id": "porsi"
+      },
+      {
+       "word": "processed",
+       "meaning": "made in a factory",
+       "example": "Avoid processed food.",
+       "id": "olahan"
+      },
+      {
+       "word": "calories",
+       "meaning": "units of energy in food",
+       "example": "This snack has 200 calories.",
+       "id": "kalori"
+      },
+      {
+       "word": "snack",
+       "meaning": "small meal",
+       "example": "I eat a fruit snack.",
+       "id": "camilan"
+      }
+     ],
+     "grammar": {
+      "point": "quantifiers; first conditional for advice",
+      "rule": "Countable: a few, many, several. Uncountable: a little, much. Both: plenty of, a lot of. Advice with first conditional: If you eat less sugar, you'll feel more energetic.",
+      "examples": [
+       "Eat plenty of vegetables and a little sugar.",
+       "If you eat fewer snacks, you will lose weight."
+      ],
+      "exercises": [
+       {
+        "q": "Eat ___ of vegetables every day.",
+        "options": [
+         "plenty",
+         "many",
+         "much",
+         "few"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "There are only ___ calories in an apple.",
+        "options": [
+         "a little",
+         "much",
+         "less",
+         "a few"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "If you ___ less sugar, you'll feel better.",
+        "options": [
+         "will eat",
+         "ate",
+         "eat",
+         "eating"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Nutritionist",
+        "t": "Here are three tips for a balanced diet. First, eat plenty of vegetables and enough protein."
+       },
+       {
+        "s": "Nutritionist",
+        "t": "Second, avoid too much processed food. It often has a lot of sugar and many calories."
+       },
+       {
+        "s": "Nutritionist",
+        "t": "Third, if you eat smaller portions and healthy snacks, you will have more energy."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does processed food often contain?",
+        "options": [
+         "Lots of protein",
+         "A lot of sugar and calories",
+         "Many vitamins",
+         "No salt"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What will smaller portions give you?",
+        "options": [
+         "More energy",
+         "Less sleep",
+         "More hunger",
+         "Higher cost"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give advice for a healthy diet using quantifiers and the first conditional.",
+      "model_answer": "You should eat plenty of vegetables and a little sugar. If you avoid processed food, you will feel better. Also, if you eat smaller portions, you'll have more energy.",
+      "useful_phrases": [
+       "You should eat plenty of...",
+       "a little / a few...",
+       "If you..., you'll...",
+       "Avoid too much..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Stress and sleep",
+     "goal": "I can give advice about stress.",
+     "explanation": "When someone cannot sleep or feels stressed, we give friendly advice using should, ought to and If I were you...: If I were you, I would go to bed earlier. Use stress, anxiety and burnout to describe the problem and balance and relax to talk about solutions.",
+     "vocabulary": [
+      {
+       "word": "stress",
+       "meaning": "worry and pressure",
+       "example": "Work stress affects sleep.",
+       "id": "stres"
+      },
+      {
+       "word": "anxiety",
+       "meaning": "strong worry",
+       "example": "He suffers from anxiety.",
+       "id": "kecemasan"
+      },
+      {
+       "word": "burnout",
+       "meaning": "extreme tiredness from overwork",
+       "example": "She had burnout last year.",
+       "id": "kelelahan kerja"
+      },
+      {
+       "word": "relax",
+       "meaning": "to rest and feel calm",
+       "example": "Try to relax before bed.",
+       "id": "bersantai"
+      },
+      {
+       "word": "insomnia",
+       "meaning": "not being able to sleep",
+       "example": "She has insomnia.",
+       "id": "insomnia"
+      },
+      {
+       "word": "balance",
+       "meaning": "right mix of things",
+       "example": "Find a work-life balance.",
+       "id": "keseimbangan"
+      }
+     ],
+     "grammar": {
+      "point": "should/ought to; if I were you",
+      "rule": "should / ought to + base verb for advice. If I were you, I would/I'd + base verb: If I were you, I'd stop drinking coffee at night.",
+      "examples": [
+       "You should relax before bed.",
+       "If I were you, I'd turn off my phone."
+      ],
+      "exercises": [
+       {
+        "q": "You ___ go to bed earlier.",
+        "options": [
+         "are",
+         "must to",
+         "do",
+         "should"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "If I ___ you, I'd see a doctor.",
+        "options": [
+         "was",
+         "were",
+         "am",
+         "be"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "If I were you, I ___ stop drinking coffee at night.",
+        "options": [
+         "will",
+         "am",
+         "would",
+         "do"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Our next caller is Ira. She can't sleep. Ira, what's the problem?"
+       },
+       {
+        "s": "Ira",
+        "t": "I think it's work stress. I check my emails until midnight and then I can't relax."
+       },
+       {
+        "s": "Host",
+        "t": "If I were you, I'd turn off my phone after nine. You should also find a better balance."
+       },
+       {
+        "s": "Ira",
+        "t": "Thank you. I'll try, and I'll go for a walk in the evening."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is Ira's problem?",
+        "options": [
+         "Work stress keeps her awake",
+         "She is ill",
+         "She is noisy",
+         "She is bored"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does the host advise?",
+        "options": [
+         "Turn off the phone after nine",
+         "Drink more coffee",
+         "Work later",
+         "Stay in bed"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give advice to someone who cannot sleep. Use should and If I were you.",
+      "model_answer": "You should go to bed at the same time every night. If I were you, I'd stop using my phone one hour before bed. You ought to relax, for example by reading a book.",
+      "useful_phrases": [
+       "You should...",
+       "If I were you, I'd...",
+       "You ought to...",
+       "It helps to..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Education and Learning",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "School memories",
+     "goal": "I can talk about school in the past.",
+     "explanation": "To talk about past habits that no longer happen, use used to or would: When I was a child, I used to walk to school. We would play outside after class. Use used to for states too (I used to be shy), but would only for repeated actions.",
+     "vocabulary": [
+      {
+       "word": "subject",
+       "meaning": "a topic studied at school",
+       "example": "My favorite subject was history.",
+       "id": "mata pelajaran"
+      },
+      {
+       "word": "homework",
+       "meaning": "school work done at home",
+       "example": "We had a lot of homework.",
+       "id": "pekerjaan rumah"
+      },
+      {
+       "word": "exam",
+       "meaning": "test",
+       "example": "I was nervous before every exam.",
+       "id": "ujian"
+      },
+      {
+       "word": "uniform",
+       "meaning": "special clothes for school",
+       "example": "We wore a blue uniform.",
+       "id": "seragam"
+      },
+      {
+       "word": "strict",
+       "meaning": "firm about rules",
+       "example": "Our teacher was very strict.",
+       "id": "tegas"
+      },
+      {
+       "word": "classmate",
+       "meaning": "person in your class",
+       "example": "My classmates were friendly.",
+       "id": "teman sekelas"
+      }
+     ],
+     "grammar": {
+      "point": "used to and would for past habits",
+      "rule": "used to + base verb: past habits and states (stopped now). would + base verb: repeated past actions only: We would play after school. Not for states: I used to be shy (not: I would be shy).",
+      "examples": [
+       "I used to walk to school with my classmates.",
+       "We would play football after class."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ walk to school every day.",
+        "options": [
+         "used to",
+         "use to",
+         "am used to",
+         "would to"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "We ___ play outside after class.",
+        "options": [
+         "used",
+         "are",
+         "did",
+         "would"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "She ___ be shy. (state)",
+        "options": [
+         "would",
+         "used to",
+         "is used to",
+         "use to"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Maya",
+        "t": "When I was at school, we used to wear a blue uniform and our teacher was very strict."
+       },
+       {
+        "s": "Joni",
+        "t": "We would play football every afternoon, even in the rain."
+       },
+       {
+        "s": "Maya",
+        "t": "I used to hate exams, but I loved history."
+       },
+       {
+        "s": "Joni",
+        "t": "My classmates and I would study together before every test."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What did Maya hate?",
+        "options": [
+         "History",
+         "Uniforms",
+         "Exams",
+         "Football"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What would Joni do every afternoon?",
+        "options": [
+         "Play football",
+         "Study",
+         "Watch TV",
+         "Go shopping"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe your school days using used to and would.",
+      "model_answer": "When I was a child, I used to walk to school with my friends. We would play on the way home. I used to be afraid of exams, but my favorite subject was English.",
+      "useful_phrases": [
+       "I used to...",
+       "We would...",
+       "My favorite subject was...",
+       "Our teacher was..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Ways of learning",
+     "goal": "I can compare learning methods.",
+     "explanation": "Some verbs are followed by a gerund (verb + -ing) and others by an infinitive (to + verb). Enjoy, avoid and finish take -ing: I enjoy studying. Decide, want and hope take to: I decided to take a course. Talk about the ways you study.",
+     "vocabulary": [
+      {
+       "word": "memorize",
+       "meaning": "to learn by heart",
+       "example": "I memorize new words.",
+       "id": "menghafal"
+      },
+      {
+       "word": "revise",
+       "meaning": "to review before an exam",
+       "example": "I revise every weekend.",
+       "id": "mengulang"
+      },
+      {
+       "word": "course",
+       "meaning": "series of lessons",
+       "example": "I'm taking an English course.",
+       "id": "kursus"
+      },
+      {
+       "word": "lecture",
+       "meaning": "a talk at a university",
+       "example": "The lecture was interesting.",
+       "id": "kuliah"
+      },
+      {
+       "word": "online",
+       "meaning": "on the internet",
+       "example": "I study online.",
+       "id": "daring"
+      },
+      {
+       "word": "tutor",
+       "meaning": "private teacher",
+       "example": "My tutor helps me with grammar.",
+       "id": "tutor"
+      }
+     ],
+     "grammar": {
+      "point": "gerunds and infinitives after common verbs",
+      "rule": "+ gerund: enjoy, avoid, finish, keep, mind. + infinitive: decide, want, hope, plan, need. Both with different meaning: stop doing / stop to do.",
+      "examples": [
+       "I enjoy studying online.",
+       "I decided to take a course."
+      ],
+      "exercises": [
+       {
+        "q": "I enjoy ___ English.",
+        "options": [
+         "to study",
+         "studying",
+         "study",
+         "studied"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "She decided ___ a course.",
+        "options": [
+         "to take",
+         "taking",
+         "take",
+         "took"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "He avoids ___ late for class.",
+        "options": [
+         "to be",
+         "be",
+         "being",
+         "been"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Interviewer",
+        "t": "How do you study best, Rani?"
+       },
+       {
+        "s": "Rani",
+        "t": "I enjoy watching video lectures online. I also try to memorize ten new words every day."
+       },
+       {
+        "s": "Interviewer",
+        "t": "Do you have a tutor?"
+       },
+       {
+        "s": "Rani",
+        "t": "Yes, I decided to hire one last month, and I plan to revise with her every weekend."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How does Rani enjoy studying?",
+        "options": [
+         "Watching video lectures online",
+         "Reading books",
+         "Attending classes",
+         "Making notes only"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does she plan to do every weekend?",
+        "options": [
+         "Rest",
+         "Travel",
+         "Memorize ten words",
+         "Revise with her tutor"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain how you learn best. Use two verbs with -ing and two with to.",
+      "model_answer": "I enjoy studying with videos and I avoid memorizing long lists. I decided to practice speaking every day. I plan to join an English course next month.",
+      "useful_phrases": [
+       "I enjoy -ing...",
+       "I avoid -ing...",
+       "I decided to...",
+       "I plan to..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Choosing a course",
+     "goal": "I can ask for information about a course.",
+     "explanation": "Indirect questions are polite ways of asking for information. They have statement word order: Could you tell me when the application closes? Do you know how much the tuition is? Use them when you phone a university or office.",
+     "vocabulary": [
+      {
+       "word": "degree",
+       "meaning": "qualification from a university",
+       "example": "She's studying for a degree.",
+       "id": "gelar"
+      },
+      {
+       "word": "tuition",
+       "meaning": "money paid for teaching",
+       "example": "The tuition is expensive.",
+       "id": "biaya kuliah"
+      },
+      {
+       "word": "deadline",
+       "meaning": "last day to apply",
+       "example": "What is the deadline?",
+       "id": "batas waktu"
+      },
+      {
+       "word": "apply",
+       "meaning": "to ask formally to join",
+       "example": "I'd like to apply for the course.",
+       "id": "mendaftar"
+      },
+      {
+       "word": "certificate",
+       "meaning": "official paper showing you passed",
+       "example": "You get a certificate.",
+       "id": "sertifikat"
+      },
+      {
+       "word": "requirements",
+       "meaning": "things you must have or do",
+       "example": "What are the entry requirements?",
+       "id": "persyaratan"
+      }
+     ],
+     "grammar": {
+      "point": "indirect questions",
+      "rule": "Indirect question: Could you tell me + wh-word + subject + verb (statement order). Could you tell me when the application closes? Yes/no: Do you know if/whether...?",
+      "examples": [
+       "Could you tell me when the course starts?",
+       "Do you know if I need a certificate?"
+      ],
+      "exercises": [
+       {
+        "q": "Could you tell me ___ the deadline is?",
+        "options": [
+         "when is",
+         "when",
+         "when does",
+         "what do"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Do you know ___ I need a certificate?",
+        "options": [
+         "if",
+         "do",
+         "that",
+         "what"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Can you tell me how much ___?",
+        "options": [
+         "the tuition is",
+         "is the tuition",
+         "does the tuition",
+         "the tuition does"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Student",
+        "t": "Hello, could you tell me what the entry requirements are for the business degree?"
+       },
+       {
+        "s": "Staff",
+        "t": "You need a high school certificate and an English test result."
+       },
+       {
+        "s": "Student",
+        "t": "Do you know when the application deadline is?"
+       },
+       {
+        "s": "Staff",
+        "t": "It closes on March 31. The tuition is 15 million per semester."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does he need to apply?",
+        "options": [
+         "A degree only",
+         "A recommendation",
+         "A high school certificate and English test",
+         "A job"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "When is the deadline?",
+        "options": [
+         "March 13",
+         "April 31",
+         "May 1",
+         "March 31"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Phone a university and ask about entry requirements. Use at least three indirect questions.",
+      "model_answer": "Hello, could you tell me what the requirements are for the engineering course? Do you know when the deadline is? Could you tell me how much the tuition is?",
+      "useful_phrases": [
+       "Could you tell me...?",
+       "Do you know if/when...?",
+       "I'd like to apply for...",
+       "Thank you for your help."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Lifelong learning",
+     "goal": "I can discuss skills for the future.",
+     "explanation": "To talk about the future we use several forms. Will is for predictions and sudden decisions, going to for plans, and the present continuous for fixed arrangements: I'm meeting my tutor on Friday. Talk about the skills you want to learn and why.",
+     "vocabulary": [
+      {
+       "word": "skill",
+       "meaning": "something you can do well",
+       "example": "Communication is a key skill.",
+       "id": "keterampilan"
+      },
+      {
+       "word": "upskill",
+       "meaning": "to learn new skills",
+       "example": "Many people upskill online.",
+       "id": "meningkatkan keterampilan"
+      },
+      {
+       "word": "career",
+       "meaning": "working life",
+       "example": "She wants a career in design.",
+       "id": "karier"
+      },
+      {
+       "word": "adapt",
+       "meaning": "to change to fit",
+       "example": "We must adapt to new technology.",
+       "id": "beradaptasi"
+      },
+      {
+       "word": "creative",
+       "meaning": "using imagination",
+       "example": "He has a creative mind.",
+       "id": "kreatif"
+      },
+      {
+       "word": "curiosity",
+       "meaning": "wish to learn",
+       "example": "Curiosity helps us learn.",
+       "id": "rasa ingin tahu"
+      }
+     ],
+     "grammar": {
+      "point": "future forms: will, going to, present continuous",
+      "rule": "will: predictions and sudden decisions. going to: plans and intentions. present continuous: fixed arrangements: I'm meeting my tutor on Friday.",
+      "examples": [
+       "I'm going to learn coding. I'm meeting my tutor on Friday.",
+       "I think AI will change many jobs."
+      ],
+      "exercises": [
+       {
+        "q": "I ___ meeting my tutor on Friday.",
+        "options": [
+         "will",
+         "going",
+         "am",
+         "do"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "I'm ___ to learn coding this year.",
+        "options": [
+         "will",
+         "am",
+         "do",
+         "going"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "I think technology ___ change many jobs.",
+        "options": [
+         "will",
+         "is going",
+         "does",
+         "am"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Today's talk is about learning new skills. Many people are choosing to upskill online."
+       },
+       {
+        "s": "Host",
+        "t": "In the future, technology will change many jobs, so we need to adapt."
+       },
+       {
+        "s": "Host",
+        "t": "I'm taking a design course next month, and I'm going to learn a new skill every year."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What do many people do to adapt?",
+        "options": [
+         "Upskill online",
+         "Change countries",
+         "Stop working",
+         "Retire"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is the speaker doing next month?",
+        "options": [
+         "Starting a job",
+         "Taking a design course",
+         "Traveling",
+         "Resting"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain a skill you want to learn. Use will, going to and the present continuous.",
+      "model_answer": "I'm going to learn coding this year because it's useful for my career. I'm starting an online course next week. I think it will be challenging, but I'll practice every day.",
+      "useful_phrases": [
+       "I'm going to learn...",
+       "I'm starting... next...",
+       "I think it will...",
+       "It will help me..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Relationships",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Friends and family",
+     "goal": "I can describe relationships.",
+     "explanation": "Relative clauses give more information about a person or thing. Use who for people (my friend who lives in Bali), which for things (a book which changed my life) and that for either. They help you describe the people who matter to you.",
+     "vocabulary": [
+      {
+       "word": "trust",
+       "meaning": "firm belief in someone",
+       "example": "I trust my best friend.",
+       "id": "kepercayaan"
+      },
+      {
+       "word": "support",
+       "meaning": "help and encouragement",
+       "example": "My family supports me.",
+       "id": "dukungan"
+      },
+      {
+       "word": "argue",
+       "meaning": "to disagree angrily",
+       "example": "We rarely argue.",
+       "id": "bertengkar"
+      },
+      {
+       "word": "get along",
+       "meaning": "to have a good relationship",
+       "example": "We get along well.",
+       "id": "akur"
+      },
+      {
+       "word": "close",
+       "meaning": "having a strong bond",
+       "example": "We are very close.",
+       "id": "dekat"
+      },
+      {
+       "word": "rely on",
+       "meaning": "to depend on",
+       "example": "I can rely on her.",
+       "id": "mengandalkan"
+      }
+     ],
+     "grammar": {
+      "point": "relative clauses with who, which, that",
+      "rule": "who = people, which = things, that = both. The woman who lives next door is my friend. The book that I read was great. In defining clauses, no commas.",
+      "examples": [
+       "My friend, who lives in Bali, supports me.",
+       "The person who helped me is my cousin."
+      ],
+      "exercises": [
+       {
+        "q": "The person ___ helped me is my cousin.",
+        "options": [
+         "which",
+         "who",
+         "whose",
+         "what"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "The book ___ I read was great.",
+        "options": [
+         "that",
+         "who",
+         "whose",
+         "where"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "A friend is someone ___ you can rely on.",
+        "options": [
+         "which",
+         "what",
+         "who",
+         "whose"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Lina",
+        "t": "My best friend is a woman who I met at university. We get along very well."
+       },
+       {
+        "s": "Rudi",
+        "t": "What do you like about her?"
+       },
+       {
+        "s": "Lina",
+        "t": "She's someone who always supports me, and I can rely on her. We've never argued about anything important."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Where did Lina meet her friend?",
+        "options": [
+         "At university",
+         "At work",
+         "At a party",
+         "On holiday"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What does Lina like about her friend?",
+        "options": [
+         "She is rich",
+         "She is funny",
+         "She is tall",
+         "She always supports her"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe someone who is important to you. Use who, which or that.",
+      "model_answer": "My best friend is someone who I can always rely on. She is a person who listens carefully. She also gave me a book that changed my life.",
+      "useful_phrases": [
+       "... is someone who...",
+       "... is a person that...",
+       "a thing which...",
+       "I can rely on..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Reporting what people said",
+     "goal": "I can report simple statements.",
+     "explanation": "To report what people said, move the verb one step back in time: He said, 'I am tired' becomes He said that he was tired. Common reporting verbs are say, tell, explain, mention, admit and promise. Remember that tell needs an object: She told me that...",
+     "vocabulary": [
+      {
+       "word": "told",
+       "meaning": "reported with an object",
+       "example": "She told me she was late.",
+       "id": "memberi tahu"
+      },
+      {
+       "word": "said",
+       "meaning": "reported without an object",
+       "example": "He said he was busy.",
+       "id": "berkata"
+      },
+      {
+       "word": "explained",
+       "meaning": "gave reasons",
+       "example": "He explained the problem.",
+       "id": "menjelaskan"
+      },
+      {
+       "word": "mentioned",
+       "meaning": "said briefly",
+       "example": "She mentioned a new job.",
+       "id": "menyebutkan"
+      },
+      {
+       "word": "admitted",
+       "meaning": "said something was true",
+       "example": "He admitted his mistake.",
+       "id": "mengakui"
+      },
+      {
+       "word": "promised",
+       "meaning": "said you will definitely do",
+       "example": "She promised to call.",
+       "id": "berjanji"
+      }
+     ],
+     "grammar": {
+      "point": "reported speech: statements",
+      "rule": "Reported statements: present → past, past → past perfect, will → would, can → could. She said, 'I'm tired' → She said she was tired. tell + object: He told me that...",
+      "examples": [
+       "She said she was tired.",
+       "He told me that he would call."
+      ],
+      "exercises": [
+       {
+        "q": "'I'm busy,' he said. → He said he ___ busy.",
+        "options": [
+         "is",
+         "was",
+         "has been",
+         "will be"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "'I will call,' she said. → She said she ___ call.",
+        "options": [
+         "would",
+         "will",
+         "can",
+         "did"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "He ___ me that he was late.",
+        "options": [
+         "said",
+         "tell",
+         "says",
+         "told"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Mia",
+        "t": "I met Sam yesterday. He said he was moving to Surabaya."
+       },
+       {
+        "s": "Ken",
+        "t": "Really? Did he explain why?"
+       },
+       {
+        "s": "Mia",
+        "t": "He told me that he had found a better job. He also mentioned that he would sell his car, and he promised to keep in touch."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Why is Sam moving?",
+        "options": [
+         "He found a better job",
+         "He lost his job",
+         "He is studying",
+         "He is bored"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What did Sam promise?",
+        "options": [
+         "To sell his car",
+         "To call Ken",
+         "To keep in touch",
+         "To visit"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Report a conversation you had with someone yesterday. Use said, told and a promise.",
+      "model_answer": "Yesterday my teacher said I was improving. She told me that I would get a good result. She also promised to give me extra practice.",
+      "useful_phrases": [
+       "He/She said that...",
+       "He/She told me that...",
+       "He/She promised to...",
+       "He/She explained that..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Feelings and reactions",
+     "goal": "I can express and respond to feelings.",
+     "explanation": "React naturally to news. Use strong feeling adjectives like thrilled and relieved for good news, and upset or disappointed for bad news. Reported questions keep statement order: He asked me if I was nervous. She asked where I was going.",
+     "vocabulary": [
+      {
+       "word": "upset",
+       "meaning": "unhappy",
+       "example": "I was upset by the news.",
+       "id": "sedih"
+      },
+      {
+       "word": "thrilled",
+       "meaning": "very happy",
+       "example": "She was thrilled to win.",
+       "id": "sangat senang"
+      },
+      {
+       "word": "disappointed",
+       "meaning": "sad because things didn't happen",
+       "example": "I was disappointed with the result.",
+       "id": "kecewa"
+      },
+      {
+       "word": "nervous",
+       "meaning": "a bit afraid",
+       "example": "I'm nervous about the exam.",
+       "id": "gugup"
+      },
+      {
+       "word": "relieved",
+       "meaning": "glad a problem has gone",
+       "example": "I'm relieved it's over.",
+       "id": "lega"
+      },
+      {
+       "word": "annoyed",
+       "meaning": "a little angry",
+       "example": "He was annoyed by the delay.",
+       "id": "kesal"
+      }
+     ],
+     "grammar": {
+      "point": "reported questions; adjectives for feelings",
+      "rule": "Reported yes/no questions: He asked if/whether I was nervous. Reported wh- questions: She asked where I was going. Use statement word order; no do/does.",
+      "examples": [
+       "He asked me if I was nervous.",
+       "She asked where I was going."
+      ],
+      "exercises": [
+       {
+        "q": "'Are you nervous?' → He asked if I ___ nervous.",
+        "options": [
+         "was",
+         "am",
+         "were",
+         "is"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "'Where are you going?' → She asked where I ___ going.",
+        "options": [
+         "am",
+         "is",
+         "were",
+         "was"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "'Do you like it?' → She asked if I ___ it.",
+        "options": [
+         "like",
+         "liked",
+         "do like",
+         "did like"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Tina",
+        "t": "I have great news. I passed my driving test!"
+       },
+       {
+        "s": "Joe",
+        "t": "That's fantastic! I'm so happy for you. Were you nervous?"
+       },
+       {
+        "s": "Tina",
+        "t": "Very! I was relieved when it was over. But my brother failed, and he is upset."
+       },
+       {
+        "s": "Joe",
+        "t": "Oh no, poor him. He'll pass next time."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How did Tina feel when the test was over?",
+        "options": [
+         "Relieved",
+         "Annoyed",
+         "Upset",
+         "Bored"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Why is her brother upset?",
+        "options": [
+         "He lost his bag",
+         "He missed his bus",
+         "He failed his test",
+         "He is ill"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "React to good news and bad news from a friend. Use feeling adjectives.",
+      "model_answer": "That's great news! I'm thrilled for you. ... Oh no, I'm so sorry. You must be disappointed. If you need anything, I'm here.",
+      "useful_phrases": [
+       "I'm thrilled/relieved.",
+       "I'm so sorry to hear that.",
+       "You must be...",
+       "I'm here if you..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Solving a disagreement",
+     "goal": "I can discuss a disagreement calmly.",
+     "explanation": "When you solve a disagreement, make suggestions with could and might: We could share the chores. We might try a weekly schedule. Explain your point of view, try to understand the other person, and propose a compromise that works for both.",
+     "vocabulary": [
+      {
+       "word": "misunderstanding",
+       "meaning": "wrong idea about what someone meant",
+       "example": "It was just a misunderstanding.",
+       "id": "salah paham"
+      },
+      {
+       "word": "compromise",
+       "meaning": "agreement where both give something up",
+       "example": "Let's find a compromise.",
+       "id": "kompromi"
+      },
+      {
+       "word": "apologize",
+       "meaning": "to say sorry",
+       "example": "I want to apologize.",
+       "id": "meminta maaf"
+      },
+      {
+       "word": "point of view",
+       "meaning": "personal opinion",
+       "example": "From my point of view...",
+       "id": "sudut pandang"
+      },
+      {
+       "word": "resolve",
+       "meaning": "to solve",
+       "example": "We resolved the problem.",
+       "id": "menyelesaikan"
+      },
+      {
+       "word": "tension",
+       "meaning": "uncomfortable feeling between people",
+       "example": "There was tension at home.",
+       "id": "ketegangan"
+      }
+     ],
+     "grammar": {
+      "point": "modals: could, might for suggestions",
+      "rule": "Suggestions with could/might + base verb: We could share the chores. We might try a new schedule. Why don't we...? How about + -ing?",
+      "examples": [
+       "We could share the chores.",
+       "How about making a schedule?"
+      ],
+      "exercises": [
+       {
+        "q": "We ___ share the chores.",
+        "options": [
+         "are",
+         "should to",
+         "do",
+         "could"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "How about ___ a schedule?",
+        "options": [
+         "make",
+         "to make",
+         "making",
+         "made"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "We ___ try a different time.",
+        "options": [
+         "might",
+         "are",
+         "does",
+         "do"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Ari",
+        "t": "I'm upset that you never wash the dishes."
+       },
+       {
+        "s": "Bud",
+        "t": "I'm sorry. From my point of view, I work late and I'm tired. But I understand."
+       },
+       {
+        "s": "Ari",
+        "t": "We could make a schedule. How about you washing dishes on weekends?"
+       },
+       {
+        "s": "Bud",
+        "t": "That sounds fair. We might also share the cooking. Let's try it."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does Ari suggest?",
+        "options": [
+         "Moving out",
+         "Making a schedule",
+         "Hiring a cleaner",
+         "Eating out"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "How does Bud respond?",
+        "options": [
+         "He agrees and suggests sharing cooking",
+         "He refuses",
+         "He gets angry",
+         "He says nothing"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Propose a compromise to solve a disagreement with a flatmate or colleague.",
+      "model_answer": "I understand your point of view. We could share the chores. How about cleaning on different days? We might try it for a month and then see if it works.",
+      "useful_phrases": [
+       "From my point of view...",
+       "We could...",
+       "How about -ing?",
+       "Let's find a compromise."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

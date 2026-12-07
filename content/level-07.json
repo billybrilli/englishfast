@@ -1,0 +1,1624 @@
+{
+ "level": 7,
+ "cefr": "B1",
+ "units": [
+  {
+   "unit": 1,
+   "theme": "Environment",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Environmental problems",
+     "goal": "I can talk about causes and effects of pollution.",
+     "explanation": "When we talk about environmental problems, the passive voice helps us focus on what happens rather than who does it: Plastic is thrown into the sea. Forests were cut down. Use the present passive for ongoing problems and the past passive for what has already happened.",
+     "vocabulary": [
+      {
+       "word": "pollution",
+       "meaning": "dirty or harmful substances",
+       "example": "Air pollution is rising.",
+       "id": "polusi"
+      },
+      {
+       "word": "waste",
+       "meaning": "things thrown away",
+       "example": "We produce too much waste.",
+       "id": "limbah"
+      },
+      {
+       "word": "climate",
+       "meaning": "usual weather of a place",
+       "example": "The climate is changing.",
+       "id": "iklim"
+      },
+      {
+       "word": "emissions",
+       "meaning": "gases sent into the air",
+       "example": "Cars produce emissions.",
+       "id": "emisi"
+      },
+      {
+       "word": "endangered",
+       "meaning": "at risk of disappearing",
+       "example": "The tiger is endangered.",
+       "id": "terancam punah"
+      },
+      {
+       "word": "landfill",
+       "meaning": "place where rubbish is buried",
+       "example": "Most waste goes to landfill.",
+       "id": "tempat pembuangan akhir"
+      }
+     ],
+     "grammar": {
+      "point": "present passive and past passive",
+      "rule": "Present passive: am/is/are + past participle: Plastic is thrown into the sea. Past passive: was/were + past participle: Forests were cut down. Use by + agent only if important.",
+      "examples": [
+       "Millions of tons of plastic are dumped into the sea every year.",
+       "Many forests were cut down in the last century."
+      ],
+      "exercises": [
+       {
+        "q": "Plastic ___ thrown into the sea every day.",
+        "options": [
+         "are",
+         "was",
+         "has",
+         "is"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "Many forests ___ cut down last century.",
+        "options": [
+         "were",
+         "was",
+         "are",
+         "is"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Tigers ___ protected by law now.",
+        "options": [
+         "are",
+         "is",
+         "was",
+         "be"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Reporter",
+        "t": "Every year, millions of tons of plastic are dumped into the sea."
+       },
+       {
+        "s": "Reporter",
+        "t": "Most of it is not recycled; it ends up in landfills or in the ocean. Many sea animals are endangered because they are hurt by this waste."
+       },
+       {
+        "s": "Reporter",
+        "t": "Experts say that stronger laws must be introduced soon."
+       }
+      ],
+      "questions": [
+       {
+        "q": "Where does most plastic end up?",
+        "options": [
+         "In factories",
+         "In landfills or the ocean",
+         "In shops",
+         "In homes"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What do experts want?",
+        "options": [
+         "More plastic",
+         "Fewer scientists",
+         "Stronger laws",
+         "Cheaper bags"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain an environmental problem in your area. Use at least two passive sentences.",
+      "model_answer": "In my city, a lot of rubbish is thrown into the river. The water is polluted and fish are killed. Stronger laws should be introduced and rubbish bins must be provided.",
+      "useful_phrases": [
+       "... is/are thrown/dumped...",
+       "... was/were destroyed...",
+       "This causes...",
+       "Something should be done."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "What would you do?",
+     "goal": "I can talk about unreal situations.",
+     "explanation": "The second conditional talks about unreal or unlikely situations: If I were the mayor, I would ban plastic bags. Use if + past simple, would + base verb. It is also used for advice and for imagining. Use I wish + past simple to talk about things you want to be different.",
+     "vocabulary": [
+      {
+       "word": "if I were",
+       "meaning": "a phrase for imagining",
+       "example": "If I were the mayor...",
+       "id": "jika saya adalah"
+      },
+      {
+       "word": "imagine",
+       "meaning": "to picture in your mind",
+       "example": "Imagine a city without cars.",
+       "id": "membayangkan"
+      },
+      {
+       "word": "wish",
+       "meaning": "to want something different",
+       "example": "I wish I had more time.",
+       "id": "berharap"
+      },
+      {
+       "word": "ban",
+       "meaning": "to forbid officially",
+       "example": "The city banned plastic bags.",
+       "id": "melarang"
+      },
+      {
+       "word": "tax",
+       "meaning": "money paid to the government",
+       "example": "They should tax plastic.",
+       "id": "pajak"
+      },
+      {
+       "word": "renewable",
+       "meaning": "able to be used again, like solar power",
+       "example": "Renewable energy is growing.",
+       "id": "terbarukan"
+      }
+     ],
+     "grammar": {
+      "point": "second conditional",
+      "rule": "Second conditional: if + past simple, would + base verb: If I were the mayor, I would ban plastic bags. Use were for all persons in formal English. I wish + past simple: I wish I had more time.",
+      "examples": [
+       "If I were the mayor, I would ban plastic bags.",
+       "I wish we had more green space."
+      ],
+      "exercises": [
+       {
+        "q": "If I ___ mayor, I'd ban plastic bags.",
+        "options": [
+         "were",
+         "am",
+         "will be",
+         "would be"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "If we had more money, we ___ plant more trees.",
+        "options": [
+         "would",
+         "will",
+         "did",
+         "are"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I wish I ___ more time.",
+        "options": [
+         "have",
+         "would have",
+         "had",
+         "has"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Should we ban plastic bags?"
+       },
+       {
+        "s": "Nina",
+        "t": "If I were the mayor, I would ban them and put a tax on bottles."
+       },
+       {
+        "s": "Dedi",
+        "t": "I disagree. If we banned them, many small shops would lose customers. I'd rather use renewable energy to power more recycling plants."
+       },
+       {
+        "s": "Nina",
+        "t": "That would help too, but I wish people changed their habits first."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What would Nina do as mayor?",
+        "options": [
+         "Build more roads",
+         "Ban plastic bags and tax bottles",
+         "Close shops",
+         "Plant forests"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What would Dedi prefer?",
+        "options": [
+         "Ban shops",
+         "Increase taxes",
+         "Sell plastic",
+         "Use renewable energy for recycling"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Say what you would do if you were the mayor of your city. Use the second conditional.",
+      "model_answer": "If I were the mayor, I would ban plastic bags. I would build more bike lanes and I would plant trees in every street. If we had more green space, people would be happier.",
+      "useful_phrases": [
+       "If I were the mayor, I would...",
+       "If we had..., we would...",
+       "I wish...",
+       "Imagine if..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Everyday green habits",
+     "goal": "I can suggest ways to reduce waste.",
+     "explanation": "Modals express obligation and advice: You have to recycle in many cities. You should reduce waste. You don't have to buy a lot of new things. Talk about everyday habits like recycling, reusing, composting and using public transport.",
+     "vocabulary": [
+      {
+       "word": "recycle",
+       "meaning": "to make new things from used ones",
+       "example": "Please recycle plastic bottles.",
+       "id": "mendaur ulang"
+      },
+      {
+       "word": "reuse",
+       "meaning": "to use again",
+       "example": "I reuse my shopping bag.",
+       "id": "menggunakan kembali"
+      },
+      {
+       "word": "reduce",
+       "meaning": "to make less",
+       "example": "We should reduce waste.",
+       "id": "mengurangi"
+      },
+      {
+       "word": "compost",
+       "meaning": "to turn food waste into soil",
+       "example": "I compost fruit peels.",
+       "id": "mengompos"
+      },
+      {
+       "word": "public transport",
+       "meaning": "buses and trains",
+       "example": "I take public transport.",
+       "id": "transportasi umum"
+      },
+      {
+       "word": "energy",
+       "meaning": "power",
+       "example": "Turn off lights to save energy.",
+       "id": "energi"
+      }
+     ],
+     "grammar": {
+      "point": "modals of obligation and advice; have to/should",
+      "rule": "have to = strong obligation (law or rule). should = advice. don't have to = not necessary. mustn't = forbidden. need to = necessary for you.",
+      "examples": [
+       "You have to sort rubbish in this city.",
+       "You don't have to buy a new bag every time."
+      ],
+      "exercises": [
+       {
+        "q": "You ___ sort your rubbish. It's the law here.",
+        "options": [
+         "should",
+         "have to",
+         "can",
+         "don't have to"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "You ___ buy a new bag every time. (not necessary)",
+        "options": [
+         "don't have to",
+         "mustn't",
+         "have to",
+         "should"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "You ___ reduce plastic. (advice)",
+        "options": [
+         "mustn't",
+         "have to",
+         "should",
+         "don't"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Sara",
+        "t": "This week I'm trying to live a zero-waste life. I take public transport instead of driving."
+       },
+       {
+        "s": "Sara",
+        "t": "I reuse jars and bags, and I compost food waste."
+       },
+       {
+        "s": "Sara",
+        "t": "You don't have to do everything at once, but you should start with small changes."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How does Sara travel?",
+        "options": [
+         "By car",
+         "By motorbike",
+         "On foot only",
+         "By public transport"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What advice does Sara give?",
+        "options": [
+         "Start with small changes",
+         "Do everything at once",
+         "Buy new things",
+         "Stop using energy"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give five tips for a greener lifestyle. Use have to, should and don't have to.",
+      "model_answer": "You should recycle plastic and paper. You should take public transport. You don't have to buy new things when old ones still work. In many cities you have to sort your waste. You should also compost food.",
+      "useful_phrases": [
+       "You should...",
+       "You have to...",
+       "You don't have to...",
+       "It helps to..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Weather and nature",
+     "goal": "I can describe weather events and their impact.",
+     "explanation": "To make predictions about climate and weather, use will, may, might and going to. Use time expressions like by 2050, in the next decade and soon. Words such as flood, drought and heatwave describe extreme weather. Use phrases like It is likely that... to show how sure you are.",
+     "vocabulary": [
+      {
+       "word": "flood",
+       "meaning": "a lot of water covering land",
+       "example": "The flood destroyed many houses.",
+       "id": "banjir"
+      },
+      {
+       "word": "drought",
+       "meaning": "a long period without rain",
+       "example": "The drought lasted for months.",
+       "id": "kekeringan"
+      },
+      {
+       "word": "storm",
+       "meaning": "strong wind and rain",
+       "example": "A storm is coming.",
+       "id": "badai"
+      },
+      {
+       "word": "heatwave",
+       "meaning": "a period of very hot weather",
+       "example": "The heatwave lasted a week.",
+       "id": "gelombang panas"
+      },
+      {
+       "word": "rise",
+       "meaning": "to go up",
+       "example": "Sea levels will rise.",
+       "id": "naik"
+      },
+      {
+       "word": "damage",
+       "meaning": "harm",
+       "example": "The storm caused serious damage.",
+       "id": "kerusakan"
+      }
+     ],
+     "grammar": {
+      "point": "future forms for predictions",
+      "rule": "will / won't: confident predictions. may / might: possibility. is likely to: probable. going to: predictions based on evidence: Look at those clouds, it's going to rain.",
+      "examples": [
+       "Sea levels will rise by 2050.",
+       "Our city is likely to have more floods."
+      ],
+      "exercises": [
+       {
+        "q": "By 2050, sea levels ___ rise.",
+        "options": [
+         "did",
+         "are",
+         "will",
+         "do"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Our city ___ have more floods. (possible)",
+        "options": [
+         "did",
+         "might",
+         "will to",
+         "does"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Look at those clouds! It ___ rain.",
+        "options": [
+         "will to",
+         "does",
+         "might to",
+         "is going to"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Expert",
+        "t": "By 2050, sea levels will rise by about thirty centimeters. Coastal cities are likely to have more floods."
+       },
+       {
+        "s": "Expert",
+        "t": "We may also see longer droughts and more heatwaves, so water might become expensive."
+       },
+       {
+        "s": "Expert",
+        "t": "If nothing changes, storms will cause even more damage."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What will happen to sea levels by 2050?",
+        "options": [
+         "They will rise",
+         "They will fall",
+         "They will not change",
+         "They will disappear"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What might happen to water?",
+        "options": [
+         "It might become expensive",
+         "It will be free",
+         "It will disappear",
+         "It will be cleaner"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Predict how climate may affect your city in the next 30 years.",
+      "model_answer": "By 2050, my city will probably have more floods because sea levels will rise. We might have longer heatwaves too. If we don't act, there is going to be serious damage.",
+      "useful_phrases": [
+       "By ..., ... will...",
+       "... is likely to...",
+       "... might/may...",
+       "If nothing changes..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "theme": "Money Matters",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Everyday banking",
+     "goal": "I can handle simple banking tasks.",
+     "explanation": "At a bank we ask for information with indirect questions and give details with relative clauses: Could you tell me what documents I need? I'd like an account that has no monthly fee. Use words like balance, transfer and interest to talk about everyday banking.",
+     "vocabulary": [
+      {
+       "word": "account",
+       "meaning": "a record of your money at a bank",
+       "example": "I'd like to open an account.",
+       "id": "rekening"
+      },
+      {
+       "word": "transfer",
+       "meaning": "to move money",
+       "example": "I want to transfer money.",
+       "id": "mentransfer"
+      },
+      {
+       "word": "balance",
+       "meaning": "the amount of money in your account",
+       "example": "Please check my balance.",
+       "id": "saldo"
+      },
+      {
+       "word": "interest",
+       "meaning": "money paid for keeping or borrowing money",
+       "example": "The interest rate is low.",
+       "id": "bunga"
+      },
+      {
+       "word": "loan",
+       "meaning": "money borrowed",
+       "example": "I applied for a loan.",
+       "id": "pinjaman"
+      },
+      {
+       "word": "card",
+       "meaning": "plastic payment tool",
+       "example": "I lost my debit card.",
+       "id": "kartu"
+      }
+     ],
+     "grammar": {
+      "point": "relative clauses; indirect questions",
+      "rule": "Relative clauses: an account that has no fee, a card which I can use abroad, a clerk who speaks English. Indirect questions: Could you tell me what documents I need?",
+      "examples": [
+       "I'd like an account that has no monthly fee.",
+       "Could you tell me what documents I need?"
+      ],
+      "exercises": [
+       {
+        "q": "I'd like an account ___ has no monthly fee.",
+        "options": [
+         "who",
+         "that",
+         "where",
+         "what"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Could you tell me ___ I need to bring?",
+        "options": [
+         "what",
+         "what do",
+         "what does",
+         "that"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "The clerk ___ helped me was very kind.",
+        "options": [
+         "who",
+         "which",
+         "where",
+         "whose"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Customer",
+        "t": "Hello, I'd like to open an account that has no monthly fee. Could you tell me what documents I need?"
+       },
+       {
+        "s": "Clerk",
+        "t": "You need an ID card and proof of address. The account which most customers choose has a low interest rate but free transfers."
+       },
+       {
+        "s": "Customer",
+        "t": "Is there a card I can use abroad?"
+       },
+       {
+        "s": "Clerk",
+        "t": "Yes, I'll check the balance requirements for you."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What kind of account does the customer want?",
+        "options": [
+         "One with a loan",
+         "One with a high fee",
+         "One with no monthly fee",
+         "A business account"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What documents are needed?",
+        "options": [
+         "A passport only",
+         "A salary slip",
+         "A phone bill only",
+         "An ID card and proof of address"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Ask a bank about opening an account. Use relative clauses and indirect questions.",
+      "model_answer": "Good morning. I'd like to open an account that has no monthly fee. Could you tell me what documents I need? Do you know if I can get a card that works abroad?",
+      "useful_phrases": [
+       "I'd like an account that...",
+       "Could you tell me what...?",
+       "Do you know if...?",
+       "What is the interest rate?"
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Budgeting",
+     "goal": "I can talk about spending and saving.",
+     "explanation": "A budget helps you plan your money. List your income (money in) and your expenses (money out). Use quantifiers correctly: a little money, a few bills, too much, not enough. We use afford to say whether we have enough money: I can't afford a new phone.",
+     "vocabulary": [
+      {
+       "word": "budget",
+       "meaning": "plan for spending money",
+       "example": "We made a monthly budget.",
+       "id": "anggaran"
+      },
+      {
+       "word": "income",
+       "meaning": "money you receive",
+       "example": "My income is low.",
+       "id": "pendapatan"
+      },
+      {
+       "word": "expenses",
+       "meaning": "money you spend",
+       "example": "Our expenses are high.",
+       "id": "pengeluaran"
+      },
+      {
+       "word": "save",
+       "meaning": "to keep money",
+       "example": "I save 10% of my salary.",
+       "id": "menabung"
+      },
+      {
+       "word": "afford",
+       "meaning": "to have enough money for",
+       "example": "I can't afford a car.",
+       "id": "mampu membeli"
+      },
+      {
+       "word": "bill",
+       "meaning": "a request for payment",
+       "example": "The electricity bill is high.",
+       "id": "tagihan"
+      }
+     ],
+     "grammar": {
+      "point": "countable and uncountable quantifiers; enough/too",
+      "rule": "Countable: few/a few/fewer, many. Uncountable: little/a little/less, much. too + adjective/much/many; enough + noun; adjective + enough: I can't afford it; it's too expensive.",
+      "examples": [
+       "I have too many bills and not enough savings.",
+       "We spend too much money on food."
+      ],
+      "exercises": [
+       {
+        "q": "I have ___ money left this month.",
+        "options": [
+         "a few",
+         "a little",
+         "many",
+         "fewer"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "There are too ___ bills to pay.",
+        "options": [
+         "many",
+         "much",
+         "little",
+         "enough"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "I can't ___ a new phone.",
+        "options": [
+         "spend",
+         "buy to",
+         "pay to",
+         "afford"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Tia",
+        "t": "Let's plan our budget. My income is 6 million and our expenses are almost the same."
+       },
+       {
+        "s": "Dimas",
+        "t": "We spend too much money on food and we have too many subscriptions."
+       },
+       {
+        "s": "Tia",
+        "t": "Then I'll cancel two of them. If we save a little every month, we can afford a holiday next year."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What is the problem with their spending?",
+        "options": [
+         "Too little income",
+         "Too many loans",
+         "Too much on food and subscriptions",
+         "No savings"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "What can they afford next year?",
+        "options": [
+         "A holiday",
+         "A car",
+         "A house",
+         "A loan"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain how you manage your money: income, expenses and savings.",
+      "model_answer": "My income is about five million a month. My expenses are mostly rent, food and bills. I try to save a little every month, and I can't afford expensive things, so I make a budget.",
+      "useful_phrases": [
+       "My income is...",
+       "I spend too much on...",
+       "I save a little...",
+       "I can't afford..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Buying online",
+     "goal": "I can discuss online shopping and safety.",
+     "explanation": "The passive voice describes processes: Your order is packed and then it is sent by courier. Use it to explain how online shopping works and how to stay safe. Words like fraud, secure and refund help you talk about problems and solutions.",
+     "vocabulary": [
+      {
+       "word": "order",
+       "meaning": "a request to buy",
+       "example": "Your order was confirmed.",
+       "id": "pesanan"
+      },
+      {
+       "word": "delivery",
+       "meaning": "bringing goods to someone",
+       "example": "Delivery takes two days.",
+       "id": "pengiriman"
+      },
+      {
+       "word": "payment",
+       "meaning": "giving money",
+       "example": "The payment was successful.",
+       "id": "pembayaran"
+      },
+      {
+       "word": "secure",
+       "meaning": "safe from danger",
+       "example": "Use a secure website.",
+       "id": "aman"
+      },
+      {
+       "word": "fraud",
+       "meaning": "crime of cheating for money",
+       "example": "Online fraud is increasing.",
+       "id": "penipuan"
+      },
+      {
+       "word": "refund",
+       "meaning": "money given back",
+       "example": "A refund was issued.",
+       "id": "pengembalian dana"
+      }
+     ],
+     "grammar": {
+      "point": "passive voice for processes",
+      "rule": "Passive for processes: Your order is packed, then it is sent. Past passive for what happened: My payment was rejected. Use by + agent if needed: The parcel was delivered by a courier.",
+      "examples": [
+       "Your order is packed and then it is delivered.",
+       "My payment was rejected."
+      ],
+      "exercises": [
+       {
+        "q": "Your order ___ packed and sent.",
+        "options": [
+         "are",
+         "is",
+         "has",
+         "does"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "My payment ___ rejected yesterday.",
+        "options": [
+         "was",
+         "were",
+         "is",
+         "has"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Refunds ___ issued within a week.",
+        "options": [
+         "are",
+         "is",
+         "does",
+         "has"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "How does online shopping work? First, your order is confirmed, then your payment is checked."
+       },
+       {
+        "s": "Host",
+        "t": "Next, the parcel is packed and sent by courier. It is usually delivered in two days."
+       },
+       {
+        "s": "Host",
+        "t": "To avoid fraud, only use secure websites. If something goes wrong, a refund is usually issued."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How should you avoid fraud?",
+        "options": [
+         "Pay in cash",
+         "Use public Wi-Fi",
+         "Share your password",
+         "Use secure websites"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "How long is delivery usually?",
+        "options": [
+         "One hour",
+         "One month",
+         "Two days",
+         "Ten days"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain how to shop safely online. Use passive sentences.",
+      "model_answer": "First, check that the website is secure. Your payment is processed and your order is packed. The parcel is delivered by courier. If there is a problem, a refund can be requested.",
+      "useful_phrases": [
+       "First, check...",
+       "... is processed/sent/delivered.",
+       "To avoid fraud...",
+       "A refund can be..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Money and values",
+     "goal": "I can discuss opinions about money.",
+     "explanation": "When we give and defend opinions, we use clear phrases (In my opinion, I believe) and contrast linkers (although, however, whereas). Although money is important, it doesn't guarantee happiness. Talk about wealth, generosity and what people prioritize.",
+     "vocabulary": [
+      {
+       "word": "wealth",
+       "meaning": "a lot of money",
+       "example": "Wealth is not everything.",
+       "id": "kekayaan"
+      },
+      {
+       "word": "generous",
+       "meaning": "happy to give",
+       "example": "She is very generous.",
+       "id": "dermawan"
+      },
+      {
+       "word": "debt",
+       "meaning": "money you owe",
+       "example": "He is in debt.",
+       "id": "utang"
+      },
+      {
+       "word": "invest",
+       "meaning": "to put money into something to earn more",
+       "example": "I invest in education.",
+       "id": "berinvestasi"
+      },
+      {
+       "word": "donate",
+       "meaning": "to give money or things",
+       "example": "I donate every month.",
+       "id": "menyumbang"
+      },
+      {
+       "word": "priority",
+       "meaning": "something more important than others",
+       "example": "My priority is family.",
+       "id": "prioritas"
+      }
+     ],
+     "grammar": {
+      "point": "giving opinions; contrast linkers",
+      "rule": "Opinion: In my opinion..., I believe that... Contrast: although + clause, however, whereas, on the other hand. Although money is important, it doesn't guarantee happiness.",
+      "examples": [
+       "Although wealth is useful, it doesn't guarantee happiness.",
+       "Some people save; however, others spend everything."
+      ],
+      "exercises": [
+       {
+        "q": "___ money is important, it doesn't give happiness.",
+        "options": [
+         "However",
+         "Although",
+         "Because",
+         "Therefore"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Some save money. ___, others spend all of it.",
+        "options": [
+         "Although",
+         "So",
+         "However",
+         "Because"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "In my ___, family is the priority.",
+        "options": [
+         "opinion",
+         "think",
+         "view of",
+         "thought"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Host",
+        "t": "Does money make people happy?"
+       },
+       {
+        "s": "Lara",
+        "t": "In my opinion, not entirely. Although money brings comfort, relationships matter more."
+       },
+       {
+        "s": "Jon",
+        "t": "I disagree. Wealth gives freedom, whereas debt creates stress."
+       },
+       {
+        "s": "Lara",
+        "t": "True, but generous people who donate often feel happier than rich people who don't."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What does Lara think matters more than money?",
+        "options": [
+         "Debt",
+         "Comfort",
+         "Shopping",
+         "Relationships"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What does Jon say debt creates?",
+        "options": [
+         "Stress",
+         "Happiness",
+         "Freedom",
+         "Wealth"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Give and defend an opinion about money and happiness. Use a contrast linker.",
+      "model_answer": "In my opinion, money is important, but it isn't everything. Although wealth gives freedom, generous people are often happier. My priority is having enough money to support my family.",
+      "useful_phrases": [
+       "In my opinion...",
+       "Although..., ...",
+       "However, ...",
+       "My priority is..."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "theme": "Culture and Traditions",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Festivals and customs",
+     "goal": "I can describe a festival.",
+     "explanation": "We use the present passive to describe customs and festivals: Food is shared with neighbors. Colorful costumes are worn. A ceremony is held on the first day. Use time expressions like every year and during the festival. Describe what happens and why it matters.",
+     "vocabulary": [
+      {
+       "word": "festival",
+       "meaning": "a special celebration",
+       "example": "The festival is held every year.",
+       "id": "festival"
+      },
+      {
+       "word": "ceremony",
+       "meaning": "a formal event",
+       "example": "A ceremony is held at the temple.",
+       "id": "upacara"
+      },
+      {
+       "word": "costume",
+       "meaning": "special clothes",
+       "example": "Traditional costumes are worn.",
+       "id": "kostum"
+      },
+      {
+       "word": "parade",
+       "meaning": "a public march",
+       "example": "A parade goes through the town.",
+       "id": "pawai"
+      },
+      {
+       "word": "traditional",
+       "meaning": "old and following custom",
+       "example": "Traditional dances are performed.",
+       "id": "tradisional"
+      },
+      {
+       "word": "custom",
+       "meaning": "something people usually do",
+       "example": "It is a local custom.",
+       "id": "adat"
+      }
+     ],
+     "grammar": {
+      "point": "present passive for customs",
+      "rule": "Present passive for customs: A parade is held every year. Costumes are worn. Food is shared. Add by if important: The dance is performed by children.",
+      "examples": [
+       "A parade is held every year.",
+       "Traditional costumes are worn by everyone."
+      ],
+      "exercises": [
+       {
+        "q": "A parade ___ held every year.",
+        "options": [
+         "are",
+         "is",
+         "was",
+         "has"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Traditional costumes ___ worn.",
+        "options": [
+         "are",
+         "is",
+         "was",
+         "be"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Food ___ shared with neighbors.",
+        "options": [
+         "are",
+         "do",
+         "has",
+         "is"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Guide",
+        "t": "This festival is held every year in April. A big parade is organized through the town."
+       },
+       {
+        "s": "Guide",
+        "t": "Traditional costumes are worn and special dances are performed. A ceremony is held at the temple on the first day."
+       },
+       {
+        "s": "Guide",
+        "t": "Food is shared with neighbors, and gifts are given to children."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When is the festival held?",
+        "options": [
+         "Every April",
+         "Every December",
+         "Every August",
+         "Every March"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What is given to children?",
+        "options": [
+         "Money only",
+         "Costumes",
+         "Gifts",
+         "Flowers"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe a festival in your country. Use present passive sentences.",
+      "model_answer": "In my country, Independence Day is celebrated on August 17. A flag ceremony is held in every town. Traditional games are played and special food is shared. Streets are decorated with flags.",
+      "useful_phrases": [
+       "... is held/celebrated...",
+       "... are worn/served...",
+       "It is a tradition.",
+       "Every year..."
+      ]
+     }
+    },
+    {
+     "n": 2,
+     "title": "Cultural differences",
+     "goal": "I can compare customs in different countries.",
+     "explanation": "To compare cultures use comparatives and contrast linkers: In Japan, people are more punctual than in many countries, whereas in some places a small delay is normal. Although greetings differ, the goal is the same. Talk about greeting, gifts and formal behavior.",
+     "vocabulary": [
+      {
+       "word": "greeting",
+       "meaning": "words or actions to say hello",
+       "example": "A bow is a polite greeting.",
+       "id": "salam"
+      },
+      {
+       "word": "gift",
+       "meaning": "present",
+       "example": "He brought a gift.",
+       "id": "hadiah"
+      },
+      {
+       "word": "punctual",
+       "meaning": "on time",
+       "example": "Be punctual for meetings.",
+       "id": "tepat waktu"
+      },
+      {
+       "word": "formal",
+       "meaning": "serious and correct",
+       "example": "The dress code is formal.",
+       "id": "formal"
+      },
+      {
+       "word": "behavior",
+       "meaning": "way of acting",
+       "example": "Polite behavior is expected.",
+       "id": "perilaku"
+      },
+      {
+       "word": "tradition",
+       "meaning": "custom passed down",
+       "example": "It is a local tradition.",
+       "id": "tradisi"
+      }
+     ],
+     "grammar": {
+      "point": "comparatives and contrast linkers",
+      "rule": "Comparatives for differences: more punctual than, less formal than. Linkers: whereas/while (contrast between two things), although/even though (concession), however, on the other hand.",
+      "examples": [
+       "People in Japan are more punctual than in many countries.",
+       "In Brazil greetings are warm, whereas in Japan they are more formal."
+      ],
+      "exercises": [
+       {
+        "q": "In Japan people are ___ punctual than in many countries.",
+        "options": [
+         "more",
+         "most",
+         "much",
+         "as"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "In Brazil people hug, ___ in Japan they bow.",
+        "options": [
+         "whereas",
+         "because",
+         "so",
+         "unless"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "___ greetings differ, the aim is the same.",
+        "options": [
+         "However",
+         "Therefore",
+         "Whereas to",
+         "Although"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Aki",
+        "t": "In Japan we bow as a greeting, whereas in Brazil people usually hug or kiss on the cheek."
+       },
+       {
+        "s": "Luiz",
+        "t": "True. And time is more flexible in Brazil than in Japan. Although meetings are formal, starting late is common."
+       },
+       {
+        "s": "Aki",
+        "t": "In my country, being punctual is a sign of respect."
+       },
+       {
+        "s": "Luiz",
+        "t": "I'm learning to arrive on time, even though it's not natural for me."
+       }
+      ],
+      "questions": [
+       {
+        "q": "How do people greet in Japan?",
+        "options": [
+         "They hug",
+         "They bow",
+         "They kiss",
+         "They shake hands only"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What is more flexible in Brazil?",
+        "options": [
+         "Money",
+         "Clothes",
+         "Time",
+         "Food"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Explain a cultural difference you noticed between two places. Use a comparison and a linker.",
+      "model_answer": "I noticed that people in my country are more relaxed about time than people in Germany. In my country a meeting may start late, whereas in Germany it usually starts exactly on time. Although both are polite, the expectations are different.",
+      "useful_phrases": [
+       "... is more ... than...",
+       "In ..., whereas in...",
+       "Although...",
+       "I noticed that..."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "title": "Giving advice about local customs",
+     "goal": "I can advise visitors about customs.",
+     "explanation": "When you advise a visitor, use should for advice, must for rules and mustn't for prohibitions: You should bring a small gift. You must remove your shoes. You mustn't point at people. Words like offend and dress code are useful.",
+     "vocabulary": [
+      {
+       "word": "polite",
+       "meaning": "showing good manners",
+       "example": "It is polite to say thank you.",
+       "id": "sopan"
+      },
+      {
+       "word": "impolite",
+       "meaning": "not showing good manners",
+       "example": "It is impolite to interrupt.",
+       "id": "tidak sopan"
+      },
+      {
+       "word": "offend",
+       "meaning": "to upset someone",
+       "example": "Don't offend your host.",
+       "id": "menyinggung"
+      },
+      {
+       "word": "remove shoes",
+       "meaning": "to take off shoes",
+       "example": "You must remove shoes inside.",
+       "id": "melepas sepatu"
+      },
+      {
+       "word": "tip",
+       "meaning": "extra money for good service",
+       "example": "A tip isn't expected.",
+       "id": "tip"
+      },
+      {
+       "word": "dress code",
+       "meaning": "rules about clothes",
+       "example": "The dress code is smart.",
+       "id": "aturan berpakaian"
+      }
+     ],
+     "grammar": {
+      "point": "modals: should, must, mustn't",
+      "rule": "should (advice), must (strong obligation), mustn't (forbidden), don't have to (not necessary): You should bring a gift. You must remove your shoes. You don't have to tip.",
+      "examples": [
+       "You must remove your shoes inside the house.",
+       "You mustn't point at people."
+      ],
+      "exercises": [
+       {
+        "q": "You ___ remove your shoes inside the house.",
+        "options": [
+         "must",
+         "mustn't",
+         "don't have to",
+         "can"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "You ___ point at people. It's rude.",
+        "options": [
+         "must",
+         "should",
+         "mustn't",
+         "don't have to"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "You ___ tip. It's not expected.",
+        "options": [
+         "must",
+         "mustn't",
+         "should",
+         "don't have to"
+        ],
+        "answer": 3
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Local",
+        "t": "Welcome to Indonesia. When you visit a home, you must remove your shoes at the door."
+       },
+       {
+        "s": "Local",
+        "t": "You should bring a small gift, and you mustn't use your left hand to give or receive things."
+       },
+       {
+        "s": "Local",
+        "t": "You don't have to tip in most restaurants, but you should dress modestly in temples."
+       }
+      ],
+      "questions": [
+       {
+        "q": "What must visitors do at the door?",
+        "options": [
+         "Remove their shoes",
+         "Give a tip",
+         "Bow",
+         "Take photos"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What mustn't visitors use to give things?",
+        "options": [
+         "The right hand",
+         "The left hand",
+         "Both hands",
+         "A box"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Advise a visitor about etiquette in your country. Use should, must and mustn't.",
+      "model_answer": "When you visit someone's home, you should bring a small gift. You must remove your shoes. You mustn't point with your finger. You don't have to tip in most restaurants.",
+      "useful_phrases": [
+       "You should...",
+       "You must...",
+       "You mustn't...",
+       "You don't have to..."
+      ]
+     }
+    },
+    {
+     "n": 4,
+     "title": "Heritage and history",
+     "goal": "I can talk about historical places.",
+     "explanation": "To talk about heritage and history we use the past passive and the past simple: The temple was built in the 9th century. It was restored in 1990. Words like ancient, ruins, preserve and century help describe historical places.",
+     "vocabulary": [
+      {
+       "word": "heritage",
+       "meaning": "traditions and buildings from the past",
+       "example": "It is a World Heritage site.",
+       "id": "warisan"
+      },
+      {
+       "word": "built",
+       "meaning": "constructed (past participle)",
+       "example": "The temple was built in 800.",
+       "id": "dibangun"
+      },
+      {
+       "word": "ancient",
+       "meaning": "very old",
+       "example": "These are ancient ruins.",
+       "id": "kuno"
+      },
+      {
+       "word": "preserve",
+       "meaning": "to keep safe",
+       "example": "We must preserve our heritage.",
+       "id": "melestarikan"
+      },
+      {
+       "word": "ruins",
+       "meaning": "remains of an old building",
+       "example": "We visited the ruins.",
+       "id": "reruntuhan"
+      },
+      {
+       "word": "century",
+       "meaning": "one hundred years",
+       "example": "It dates from the 9th century.",
+       "id": "abad"
+      }
+     ],
+     "grammar": {
+      "point": "past passive; past simple",
+      "rule": "Past passive: was/were + past participle: The temple was built in 800. Past simple for events: Workers restored it in 1990. Use by + agent: It was built by the Sailendra kings.",
+      "examples": [
+       "The temple was built in the 9th century.",
+       "It was restored in 1990."
+      ],
+      "exercises": [
+       {
+        "q": "The temple ___ built in the 9th century.",
+        "options": [
+         "were",
+         "is",
+         "was",
+         "has"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Many ruins ___ discovered last year.",
+        "options": [
+         "were",
+         "was",
+         "are",
+         "is"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "It ___ restored by experts in 1990.",
+        "options": [
+         "were",
+         "was",
+         "is",
+         "had"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "listening": {
+      "dialogue": [
+       {
+        "s": "Audio guide",
+        "t": "You are standing in front of Borobudur. This temple was built in the 9th century by the Sailendra dynasty."
+       },
+       {
+        "s": "Audio guide",
+        "t": "For centuries it was hidden under volcanic ash and jungle. It was rediscovered in 1814."
+       },
+       {
+        "s": "Audio guide",
+        "t": "It was restored in the 1970s and is now preserved as a World Heritage site."
+       }
+      ],
+      "questions": [
+       {
+        "q": "When was the temple built?",
+        "options": [
+         "In 1814",
+         "In the 1970s",
+         "In the 15th century",
+         "In the 9th century"
+        ],
+        "answer": 3
+       },
+       {
+        "q": "What happened in 1814?",
+        "options": [
+         "It was rediscovered",
+         "It was built",
+         "It was restored",
+         "It was closed"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "speaking": {
+      "prompt": "Describe a historical place. Say when it was built, what happened to it and why it matters.",
+      "model_answer": "Prambanan is an ancient Hindu temple. It was built in the 9th century. It was damaged by an earthquake, but it was restored in the 20th century. It is important because it shows the heritage of our country.",
+      "useful_phrases": [
+       "It was built in...",
+       "It was damaged/restored...",
+       "It is important because...",
+       "Today it is..."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
